@@ -1,0 +1,18 @@
+PASS initial workspace markup & seed rules
+PASS offline review, idempotent finalization, task state, CSV and task markup
+PASS offline fixture, catalog/store/plan markup, manual upload state, persistence; image decoder stubbed
+PASS offline real-measurement replay and evaluation markup
+PASS actual Dify replay plus no batch approval
+PASS V1.3 gate replay, evaluation, manual confirmation guard
+PASS V1.4 reference replay, candidate-only selection, advisor and evaluation markup
+PASS confirmed-only analytics and dashboard markup
+PASS multi-view reference gallery markup and variant marker
+PASS settings markup; no actual browser pixel render or event dispatch
+PASS V1.5 actual replay, refusal and cited assistant markup
+PASS V1.5 knowledge and scenario calculation markup
+PASS SFA fixed simulated dataset, calculated KPI parity, visit evidence and recommendation markup
+PASS offline SFA complete lifecycle, evidence/role gates, review return, tasks remain open, persistence
+PASS DMS simulated dataset, metrics/ledger reconciliation parity, all four tab markup and detail evidence
+PASS offline DMS lifecycle, zero partial reservations on shortage, role/revision gate, cancellation release, no duplicate ship deduction, historical attribution, persistence
+PASS DMS channel evidence scope, no inventory mutation from photo, tamper detection and local evidence markup
+17 offline workflow checks passed

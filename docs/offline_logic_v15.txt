@@ -1,0 +1,13 @@
+PASS initial workspace markup & seed rules
+PASS offline review, idempotent finalization, task state, CSV and task markup
+PASS offline fixture, catalog/store/plan markup, manual upload state, persistence; image decoder stubbed
+PASS offline real-measurement replay and evaluation markup
+PASS actual Dify replay plus no batch approval
+PASS V1.3 gate replay, evaluation, manual confirmation guard
+PASS V1.4 reference replay, candidate-only selection, advisor and evaluation markup
+PASS confirmed-only analytics and dashboard markup
+PASS multi-view reference gallery markup and variant marker
+PASS settings markup; no actual browser pixel render or event dispatch
+PASS V1.5 actual replay, refusal and cited assistant markup
+PASS V1.5 knowledge and scenario calculation markup
+12 offline workflow checks passed

@@ -1,0 +1,159 @@
+{
+  "dataset": "固定原创虚构渠道场景；非实际经营数据",
+  "as_of": "2026-12-30T13:00:00.000000+08:00",
+  "metric_checks": 24,
+  "metric_checks_passed": 24,
+  "results": [
+    {
+      "metric": "distributors",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "unassigned_stores",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "assigned_stores",
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    {
+      "metric": "orders",
+      "expected": 7,
+      "actual": 7,
+      "passed": true
+    },
+    {
+      "metric": "non_cancelled_orders",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    {
+      "metric": "pending",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "confirmed",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "shipped",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "delivered",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "cancelled",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "open_orders",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "metric": "overdue_orders",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "shortage_orders",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "order_amount_cents",
+      "expected": 138150,
+      "actual": 138150,
+      "passed": true
+    },
+    {
+      "metric": "delivered_amount_cents",
+      "expected": 20100,
+      "actual": 20100,
+      "passed": true
+    },
+    {
+      "metric": "delivery_rate",
+      "expected": 16.7,
+      "actual": 16.7,
+      "passed": true
+    },
+    {
+      "metric": "on_hand",
+      "expected": 303,
+      "actual": 303,
+      "passed": true
+    },
+    {
+      "metric": "reserved",
+      "expected": 67,
+      "actual": 67,
+      "passed": true
+    },
+    {
+      "metric": "available",
+      "expected": 236,
+      "actual": 236,
+      "passed": true
+    },
+    {
+      "metric": "low_inventory_lines",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "confirmed_stores",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "open_shelf_tasks",
+      "expected": 17,
+      "actual": 17,
+      "passed": true
+    },
+    {
+      "metric": "visits",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    {
+      "metric": "approved_visits",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    }
+  ],
+  "reconciliation": {
+    "ok": true,
+    "movements_checked": 16,
+    "balance_lines": 5,
+    "issues": []
+  },
+  "note": "指标是业务规则验收，不是实际销量、客户试点或模型准确率。"
+}

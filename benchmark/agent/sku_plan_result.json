@@ -1,0 +1,26 @@
+{
+  "decision": {
+    "action": "call",
+    "calls": [
+      {
+        "tool": "catalog_lookup",
+        "query": "NOVA-ENERGY-330",
+        "store": "",
+        "period": "all",
+        "status": "all",
+        "sku": "",
+        "limit": 1
+      },
+      {
+        "tool": "knowledge_search",
+        "query": "同品牌多规格核对",
+        "store": "",
+        "period": "all",
+        "status": "all",
+        "sku": "",
+        "limit": 1
+      }
+    ],
+    "selected_ids": []
+  }
+}

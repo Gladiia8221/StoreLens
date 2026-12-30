@@ -1,0 +1,1 @@
+V1.9 browser smoke: NOT RUN. Chromium launcher on host lacks actual /usr/lib/chromium/chromium executable. Node workflow and HTML markup smoke only; no visual/browser acceptance claimed.

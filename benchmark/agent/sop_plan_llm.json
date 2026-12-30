@@ -1,0 +1,45 @@
+{
+  "text": "{\"action\":\"call\",\"calls\":[{\"tool\":\"knowledge_search\",\"query\":\"空位 认定 库存缺货 巡店规范\",\"store\":\"\",\"period\":\"all\",\"status\":\"all\",\"sku\":\"\",\"limit\":5},{\"tool\":\"audit_detail\",\"query\":\"巡检 空位 异常处理\",\"store\":\"\",\"period\":\"all\",\"status\":\"all\",\"sku\":\"\",\"limit\":5}],\"selected_ids\":[]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0000504",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 84,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 2.004,
+    "prompt_price": "0.000111",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 740,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 2.001,
+    "time_to_generate": 0.003,
+    "total_price": "0.0001614",
+    "total_tokens": 824
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "action": "call",
+    "calls": [
+      {
+        "limit": 5,
+        "period": "all",
+        "query": "空位 认定 库存缺货 巡店规范",
+        "sku": "",
+        "status": "all",
+        "store": "",
+        "tool": "knowledge_search"
+      },
+      {
+        "limit": 5,
+        "period": "all",
+        "query": "巡检 空位 异常处理",
+        "sku": "",
+        "status": "all",
+        "store": "",
+        "tool": "audit_detail"
+      }
+    ],
+    "selected_ids": []
+  }
+}

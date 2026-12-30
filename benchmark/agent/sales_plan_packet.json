@@ -1,0 +1,13 @@
+{
+  "phase": "plan",
+  "question": "本周哪个门店销售额最高，毛利是多少？",
+  "as_of": "2026-12-30",
+  "scope": "demo",
+  "tools": [
+    "store_ranking",
+    "task_summary",
+    "audit_detail",
+    "catalog_lookup",
+    "knowledge_search"
+  ]
+}

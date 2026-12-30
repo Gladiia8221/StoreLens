@@ -1,0 +1,121 @@
+{
+  "text": "{\"observations\":[{\"row\":1,\"col\":1,\"observation\":\"visible\",\"observed\":\"NOVA-ENERGY-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"},{\"row\":1,\"col\":2,\"observation\":\"visible\",\"observed\":\"NOVA-CLASSIC-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"},{\"row\":1,\"col\":3,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":1,\"col\":4,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"},{\"row\":1,\"col\":5,\"observation\":\"visible\",\"observed\":\"NOVA-ENERGY-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"},{\"row\":1,\"col\":6,\"observation\":\"unknown\",\"observed\":null,\"score\":0.0,\"reason\":\"规格无法确认\"},{\"row\":2,\"col\":1,\"observation\":\"visible\",\"observed\":\"NOVA-CLASSIC-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"},{\"row\":2,\"col\":2,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"},{\"row\":2,\"col\":3,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":2,\"col\":4,\"observation\":\"visible\",\"observed\":\"NOVA-ENERGY-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"},{\"row\":2,\"col\":5,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":2,\"col\":6,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面显示 SKU\"}]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0002802",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 467,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 8.134,
+    "prompt_price": "0.0056342",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 37561,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 2.384,
+    "time_to_generate": 5.75,
+    "total_price": "0.0059144",
+    "total_tokens": 38028
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "observations": [
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "NOVA-CLASSIC-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "unknown",
+        "observed": null,
+        "reason": "规格无法确认",
+        "row": 1,
+        "score": 0
+      },
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "NOVA-CLASSIC-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清楚辨识，正面显示 SKU",
+        "row": 2,
+        "score": 1
+      }
+    ]
+  }
+}

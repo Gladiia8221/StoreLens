@@ -1,0 +1,118 @@
+{
+  "version": "1.0.0",
+  "description": "自动生成验收快照，模拟货架/受控样本，与真实门店实测无关。",
+  "photo_replay": {
+    "source": "生成式模拟照片 · 标注回放",
+    "metrics": {
+      "total": 24,
+      "match": 19,
+      "misplaced": 3,
+      "gaps": 2,
+      "confirmed_gaps": 0,
+      "unknown": 0,
+      "reviewed": 0,
+      "observed": 22,
+      "compliance": 79.2,
+      "availability": 91.7,
+      "shares": [
+        {
+          "brand": "Minta",
+          "count": 5,
+          "percent": 22.7
+        },
+        {
+          "brand": "Sunva",
+          "count": 5,
+          "percent": 22.7
+        },
+        {
+          "brand": "Nova",
+          "count": 4,
+          "percent": 18.2
+        },
+        {
+          "brand": "Luma",
+          "count": 4,
+          "percent": 18.2
+        },
+        {
+          "brand": "Rubi",
+          "count": 4,
+          "percent": 18.2
+        }
+      ],
+      "share_denominator": 22
+    }
+  },
+  "calibration": {
+    "source": "原创合成样本 · 实时 HSV 基线",
+    "metrics": {
+      "total": 24,
+      "match": 20,
+      "misplaced": 1,
+      "gaps": 2,
+      "confirmed_gaps": 0,
+      "unknown": 1,
+      "reviewed": 0,
+      "observed": 21,
+      "compliance": 83.3,
+      "availability": 87.5,
+      "shares": [
+        {
+          "brand": "Minta",
+          "count": 5,
+          "percent": 22.7
+        },
+        {
+          "brand": "Rubi",
+          "count": 5,
+          "percent": 22.7
+        },
+        {
+          "brand": "Nova",
+          "count": 4,
+          "percent": 18.2
+        },
+        {
+          "brand": "Sunva",
+          "count": 4,
+          "percent": 18.2
+        },
+        {
+          "brand": "Luma",
+          "count": 3,
+          "percent": 13.6
+        },
+        {
+          "brand": "未识别/未确认",
+          "count": 1,
+          "percent": 4.5
+        }
+      ],
+      "share_denominator": 22
+    },
+    "ground_truth_agreement": {
+      "correct": 24,
+      "total": 24,
+      "scope": "single original synthetic calibrated photo only"
+    },
+    "elapsed_ms_this_run": 119
+  },
+  "finalize": {
+    "reviewed": 24,
+    "status": "已确认",
+    "tasks_count": 5,
+    "types": {
+      "restock": 2,
+      "reset": 3,
+      "recheck": 0
+    }
+  },
+  "verification": {
+    "python_unittest_passed": 23,
+    "offline_logic_suites_passed": 4,
+    "browser_ui": "not run to completion - missing Chromium executable",
+    "real_vision_api": "protocol test with MockTransport; actual service not called",
+    "field_pilot": "not conducted"
+  }
+}

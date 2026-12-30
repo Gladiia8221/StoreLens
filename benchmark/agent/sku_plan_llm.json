@@ -1,0 +1,45 @@
+{
+  "text": "{\"action\":\"call\",\"calls\":[{\"tool\":\"catalog_lookup\",\"query\":\"NOVA-ENERGY-330\",\"store\":\"\",\"period\":\"all\",\"status\":\"all\",\"sku\":\"\",\"limit\":1},{\"tool\":\"knowledge_search\",\"query\":\"同品牌多规格核对\",\"store\":\"\",\"period\":\"all\",\"status\":\"all\",\"sku\":\"\",\"limit\":1}],\"selected_ids\":[]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.000045",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 75,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 1.899,
+    "prompt_price": "0.0001109",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 739,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 1.895,
+    "time_to_generate": 0.003,
+    "total_price": "0.0001559",
+    "total_tokens": 814
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "action": "call",
+    "calls": [
+      {
+        "limit": 1,
+        "period": "all",
+        "query": "NOVA-ENERGY-330",
+        "sku": "",
+        "status": "all",
+        "store": "",
+        "tool": "catalog_lookup"
+      },
+      {
+        "limit": 1,
+        "period": "all",
+        "query": "同品牌多规格核对",
+        "sku": "",
+        "status": "all",
+        "store": "",
+        "tool": "knowledge_search"
+      }
+    ],
+    "selected_ids": []
+  }
+}

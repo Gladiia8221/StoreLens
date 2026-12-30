@@ -1,0 +1,880 @@
+{
+  "scope": "demo",
+  "as_of": "2026-12-30T13:00:00.000000+08:00",
+  "campaigns": [
+    {
+      "id": "tpm-demo-campaign-014",
+      "code": "TPM-JAN",
+      "name": "一月新品陈列草案",
+      "sku": "NOVA-ENERGY-330",
+      "product_name": "NOVA 能量饮料 330ml",
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-12",
+      "budget_cents": 120000,
+      "store_cap_cents": 40000,
+      "min_facings": 2,
+      "policy": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+      "targets": [
+        {
+          "store_id": "sfa-demo-1",
+          "store_name": "星桥便利 · 湖滨店",
+          "assignment_id": "dms-demo-assign-003",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-001",
+          "distributor_name": "华青商贸（模拟）",
+          "assignment_current": true,
+          "execution_id": null,
+          "execution_status": "missing",
+          "claim_id": null,
+          "claim_status": "none",
+          "eligible_audits": []
+        },
+        {
+          "store_id": "sfa-demo-3",
+          "store_name": "星桥便利 · 虹桥店",
+          "assignment_id": "dms-demo-assign-005",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-001",
+          "distributor_name": "华青商贸（模拟）",
+          "assignment_current": true,
+          "execution_id": null,
+          "execution_status": "missing",
+          "claim_id": null,
+          "claim_status": "none",
+          "eligible_audits": []
+        },
+        {
+          "store_id": "sfa-demo-5",
+          "store_name": "星桥便利 · 滨江店",
+          "assignment_id": "dms-demo-assign-008",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-002",
+          "distributor_name": "云帆配送（模拟）",
+          "assignment_current": true,
+          "execution_id": null,
+          "execution_status": "missing",
+          "claim_id": null,
+          "claim_status": "none",
+          "eligible_audits": []
+        }
+      ],
+      "status": "draft",
+      "created_at": "2026-12-30T12:20:00.000000+08:00",
+      "activated_at": null,
+      "closed_at": null,
+      "revision": 1,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-30T12:20:00.000000+08:00",
+          "note": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic",
+      "budget": {
+        "pending": 0,
+        "approved": 0,
+        "settled": 0,
+        "committed": 0,
+        "available": 120000,
+        "budget": 120000
+      },
+      "accepted_stores": 0,
+      "coverage_pct": 0.0,
+      "pending_executions": 0,
+      "overdue": false
+    },
+    {
+      "id": "tpm-demo-campaign-005",
+      "code": "TPM-MINTA",
+      "name": "气泡水终端曝光计划",
+      "sku": "MINTA-330",
+      "product_name": "薄荷气泡水 330ml",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-03",
+      "budget_cents": 100000,
+      "store_cap_cents": 50000,
+      "min_facings": 2,
+      "policy": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+      "targets": [
+        {
+          "store_id": "sfa-demo-1",
+          "store_name": "星桥便利 · 湖滨店",
+          "assignment_id": "dms-demo-assign-003",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-001",
+          "distributor_name": "华青商贸（模拟）",
+          "assignment_current": true,
+          "execution_id": "tpm-demo-execution-009",
+          "execution_status": "accepted",
+          "claim_id": "tpm-demo-claim-012",
+          "claim_status": "pending",
+          "eligible_audits": []
+        },
+        {
+          "store_id": "sfa-demo-4",
+          "store_name": "星桥便利 · 规格验证店",
+          "assignment_id": "dms-demo-assign-007",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-002",
+          "distributor_name": "云帆配送（模拟）",
+          "assignment_current": true,
+          "execution_id": "tpm-demo-execution-010",
+          "execution_status": "accepted",
+          "claim_id": "tpm-demo-claim-013",
+          "claim_status": "approved",
+          "eligible_audits": []
+        },
+        {
+          "store_id": "sfa-demo-5",
+          "store_name": "星桥便利 · 滨江店",
+          "assignment_id": "dms-demo-assign-008",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-002",
+          "distributor_name": "云帆配送（模拟）",
+          "assignment_current": true,
+          "execution_id": null,
+          "execution_status": "missing",
+          "claim_id": null,
+          "claim_status": "none",
+          "eligible_audits": []
+        }
+      ],
+      "status": "active",
+      "created_at": "2026-12-30T07:16:00.000000+08:00",
+      "activated_at": "2026-12-30T07:16:00.000000+08:00",
+      "closed_at": null,
+      "revision": 2,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-30T07:16:00.000000+08:00",
+          "note": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+          "reference": null
+        },
+        {
+          "action": "activate",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-30T07:16:00.000000+08:00",
+          "note": "模拟活动政策审批发布",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic",
+      "budget": {
+        "pending": 30000,
+        "approved": 40000,
+        "settled": 0,
+        "committed": 70000,
+        "available": 30000,
+        "budget": 100000
+      },
+      "accepted_stores": 2,
+      "coverage_pct": 66.7,
+      "pending_executions": 0,
+      "overdue": false
+    },
+    {
+      "id": "tpm-demo-campaign-004",
+      "code": "TPM-NOVA",
+      "name": "跨年可乐陈列激励",
+      "sku": "NOVA-330",
+      "product_name": "NOVA 经典可乐 330ml",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-05",
+      "budget_cents": 180000,
+      "store_cap_cents": 80000,
+      "min_facings": 4,
+      "policy": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+      "targets": [
+        {
+          "store_id": "sfa-demo-1",
+          "store_name": "星桥便利 · 湖滨店",
+          "assignment_id": "dms-demo-assign-003",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-001",
+          "distributor_name": "华青商贸（模拟）",
+          "assignment_current": true,
+          "execution_id": "tpm-demo-execution-006",
+          "execution_status": "accepted",
+          "claim_id": "tpm-demo-claim-011",
+          "claim_status": "settled",
+          "eligible_audits": []
+        },
+        {
+          "store_id": "sfa-demo-2",
+          "store_name": "星桥便利 · 徐汇店",
+          "assignment_id": "dms-demo-assign-004",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-001",
+          "distributor_name": "华青商贸（模拟）",
+          "assignment_current": true,
+          "execution_id": "tpm-demo-execution-007",
+          "execution_status": "rejected",
+          "claim_id": null,
+          "claim_status": "none",
+          "eligible_audits": []
+        },
+        {
+          "store_id": "sfa-demo-3",
+          "store_name": "星桥便利 · 虹桥店",
+          "assignment_id": "dms-demo-assign-005",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-001",
+          "distributor_name": "华青商贸（模拟）",
+          "assignment_current": true,
+          "execution_id": null,
+          "execution_status": "missing",
+          "claim_id": null,
+          "claim_status": "none",
+          "eligible_audits": []
+        },
+        {
+          "store_id": "sfa-demo-4",
+          "store_name": "星桥便利 · 规格验证店",
+          "assignment_id": "dms-demo-assign-007",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-002",
+          "distributor_name": "云帆配送（模拟）",
+          "assignment_current": true,
+          "execution_id": "tpm-demo-execution-008",
+          "execution_status": "pending",
+          "claim_id": null,
+          "claim_status": "none",
+          "eligible_audits": []
+        }
+      ],
+      "status": "active",
+      "created_at": "2026-12-30T07:15:00.000000+08:00",
+      "activated_at": "2026-12-30T07:15:00.000000+08:00",
+      "closed_at": null,
+      "revision": 2,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-30T07:15:00.000000+08:00",
+          "note": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+          "reference": null
+        },
+        {
+          "action": "activate",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-30T07:15:00.000000+08:00",
+          "note": "模拟活动政策审批发布",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic",
+      "budget": {
+        "pending": 0,
+        "approved": 0,
+        "settled": 60000,
+        "committed": 60000,
+        "available": 120000,
+        "budget": 180000
+      },
+      "accepted_stores": 1,
+      "coverage_pct": 25.0,
+      "pending_executions": 1,
+      "overdue": false
+    },
+    {
+      "id": "tpm-demo-campaign-001",
+      "code": "TPM-1229",
+      "name": "年末单店陈列试点",
+      "sku": "NOVA-330",
+      "product_name": "NOVA 经典可乐 330ml",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "budget_cents": 35000,
+      "store_cap_cents": 35000,
+      "min_facings": 4,
+      "policy": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+      "targets": [
+        {
+          "store_id": "sfa-demo-8",
+          "store_name": "星桥便利 · 明珠店",
+          "assignment_id": "dms-demo-assign-006",
+          "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+          "distributor_id": "dms-demo-dist-001",
+          "distributor_name": "华青商贸（模拟）",
+          "assignment_current": true,
+          "execution_id": "tpm-demo-execution-002",
+          "execution_status": "accepted",
+          "claim_id": "tpm-demo-claim-003",
+          "claim_status": "settled",
+          "eligible_audits": []
+        }
+      ],
+      "status": "closed",
+      "created_at": "2026-12-29T07:10:00.000000+08:00",
+      "activated_at": "2026-12-29T07:10:00.000000+08:00",
+      "closed_at": "2026-12-30T07:00:00.000000+08:00",
+      "revision": 3,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-29T07:10:00.000000+08:00",
+          "note": "每店按已确认照片中目标SKU可见货位验收，费用须审核。",
+          "reference": null
+        },
+        {
+          "action": "activate",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-29T07:10:00.000000+08:00",
+          "note": "模拟活动政策审批发布",
+          "reference": null
+        },
+        {
+          "action": "close",
+          "actor_id": "tpm-ops",
+          "at": "2026-12-30T07:00:00.000000+08:00",
+          "note": "活动期已结束，模拟核销全部处理完成",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic",
+      "budget": {
+        "pending": 0,
+        "approved": 0,
+        "settled": 20000,
+        "committed": 20000,
+        "available": 15000,
+        "budget": 35000
+      },
+      "accepted_stores": 1,
+      "coverage_pct": 100.0,
+      "pending_executions": 0,
+      "overdue": false
+    }
+  ],
+  "executions": [
+    {
+      "id": "tpm-demo-execution-007",
+      "campaign_id": "tpm-demo-campaign-004",
+      "store_id": "sfa-demo-2",
+      "store_name": "星桥便利 · 徐汇店",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "assignment_id": "dms-demo-assign-004",
+      "evidence": {
+        "audit_id": "sfa-demo-audit-2",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "created_at": "2026-12-30T10:25:00.000000+08:00",
+        "finalized_at": "2026-12-30T10:44:00.000000+08:00",
+        "visible_slots": [
+          "1-1",
+          "1-2",
+          "1-3"
+        ],
+        "facings": 3,
+        "total_slots": 12,
+        "unknown_slots": 1,
+        "minimum_facings": 4,
+        "rule_pass": false,
+        "visit_id": null
+      },
+      "status": "rejected",
+      "submitted_by": "rep-chen",
+      "created_at": "2026-12-30T11:30:00.000000+08:00",
+      "revision": 2,
+      "history": [
+        {
+          "action": "submit",
+          "actor_id": "rep-chen",
+          "at": "2026-12-30T11:30:00.000000+08:00",
+          "note": "原创模拟门店陈列执行记录",
+          "reference": null
+        },
+        {
+          "action": "reject",
+          "actor_id": "tpm-review",
+          "at": "2026-12-30T11:30:00.000000+08:00",
+          "note": "实际可见货位不足政策要求",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-execution-010",
+      "campaign_id": "tpm-demo-campaign-005",
+      "store_id": "sfa-demo-4",
+      "store_name": "星桥便利 · 规格验证店",
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "assignment_id": "dms-demo-assign-007",
+      "evidence": {
+        "audit_id": "sfa-demo-audit-4",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "created_at": "2026-12-30T08:59:00.000000+08:00",
+        "finalized_at": "2026-12-30T09:19:00.000000+08:00",
+        "visible_slots": [
+          "1-4",
+          "2-3"
+        ],
+        "facings": 2,
+        "total_slots": 12,
+        "unknown_slots": 1,
+        "minimum_facings": 2,
+        "rule_pass": true,
+        "visit_id": null
+      },
+      "status": "accepted",
+      "submitted_by": "rep-lin",
+      "created_at": "2026-12-30T09:35:00.000000+08:00",
+      "revision": 2,
+      "history": [
+        {
+          "action": "submit",
+          "actor_id": "rep-lin",
+          "at": "2026-12-30T09:35:00.000000+08:00",
+          "note": "原创模拟门店陈列执行记录",
+          "reference": null
+        },
+        {
+          "action": "accept",
+          "actor_id": "tpm-review",
+          "at": "2026-12-30T09:35:00.000000+08:00",
+          "note": "模拟主管确认货位证据",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-execution-008",
+      "campaign_id": "tpm-demo-campaign-004",
+      "store_id": "sfa-demo-4",
+      "store_name": "星桥便利 · 规格验证店",
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "assignment_id": "dms-demo-assign-007",
+      "evidence": {
+        "audit_id": "sfa-demo-audit-4",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "created_at": "2026-12-30T08:59:00.000000+08:00",
+        "finalized_at": "2026-12-30T09:19:00.000000+08:00",
+        "visible_slots": [
+          "1-1",
+          "1-2",
+          "1-3",
+          "2-6"
+        ],
+        "facings": 4,
+        "total_slots": 12,
+        "unknown_slots": 1,
+        "minimum_facings": 4,
+        "rule_pass": true,
+        "visit_id": null
+      },
+      "status": "pending",
+      "submitted_by": "rep-lin",
+      "created_at": "2026-12-30T09:30:00.000000+08:00",
+      "revision": 1,
+      "history": [
+        {
+          "action": "submit",
+          "actor_id": "rep-lin",
+          "at": "2026-12-30T09:30:00.000000+08:00",
+          "note": "原创模拟门店陈列执行记录",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-execution-009",
+      "campaign_id": "tpm-demo-campaign-005",
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "assignment_id": "dms-demo-assign-003",
+      "evidence": {
+        "audit_id": "sfa-demo-audit-1",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "created_at": "2026-12-30T08:37:00.000000+08:00",
+        "finalized_at": "2026-12-30T08:56:00.000000+08:00",
+        "visible_slots": [
+          "1-4",
+          "2-3"
+        ],
+        "facings": 2,
+        "total_slots": 12,
+        "unknown_slots": 1,
+        "minimum_facings": 2,
+        "rule_pass": true,
+        "visit_id": "sfa-demo-visit-1"
+      },
+      "status": "accepted",
+      "submitted_by": "rep-chen",
+      "created_at": "2026-12-30T09:25:00.000000+08:00",
+      "revision": 2,
+      "history": [
+        {
+          "action": "submit",
+          "actor_id": "rep-chen",
+          "at": "2026-12-30T09:25:00.000000+08:00",
+          "note": "原创模拟门店陈列执行记录",
+          "reference": null
+        },
+        {
+          "action": "accept",
+          "actor_id": "tpm-review",
+          "at": "2026-12-30T09:25:00.000000+08:00",
+          "note": "模拟主管确认货位证据",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-execution-006",
+      "campaign_id": "tpm-demo-campaign-004",
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "assignment_id": "dms-demo-assign-003",
+      "evidence": {
+        "audit_id": "sfa-demo-audit-1",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "created_at": "2026-12-30T08:37:00.000000+08:00",
+        "finalized_at": "2026-12-30T08:56:00.000000+08:00",
+        "visible_slots": [
+          "1-1",
+          "1-2",
+          "1-3",
+          "2-6"
+        ],
+        "facings": 4,
+        "total_slots": 12,
+        "unknown_slots": 1,
+        "minimum_facings": 4,
+        "rule_pass": true,
+        "visit_id": "sfa-demo-visit-1"
+      },
+      "status": "accepted",
+      "submitted_by": "rep-chen",
+      "created_at": "2026-12-30T09:20:00.000000+08:00",
+      "revision": 2,
+      "history": [
+        {
+          "action": "submit",
+          "actor_id": "rep-chen",
+          "at": "2026-12-30T09:20:00.000000+08:00",
+          "note": "原创模拟门店陈列执行记录",
+          "reference": null
+        },
+        {
+          "action": "accept",
+          "actor_id": "tpm-review",
+          "at": "2026-12-30T09:20:00.000000+08:00",
+          "note": "模拟主管确认货位证据",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-execution-002",
+      "campaign_id": "tpm-demo-campaign-001",
+      "store_id": "sfa-demo-8",
+      "store_name": "星桥便利 · 明珠店",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "assignment_id": "dms-demo-assign-006",
+      "evidence": {
+        "audit_id": "sfa-demo-prior-8",
+        "source": "原创模拟历史已确认巡检",
+        "created_at": "2026-12-29T09:10:00+08:00",
+        "finalized_at": "2026-12-29T09:30:00+08:00",
+        "visible_slots": [
+          "1-1",
+          "1-2",
+          "1-3",
+          "2-6"
+        ],
+        "facings": 4,
+        "total_slots": 12,
+        "unknown_slots": 1,
+        "minimum_facings": 4,
+        "rule_pass": true,
+        "visit_id": null
+      },
+      "status": "accepted",
+      "submitted_by": "rep-chen",
+      "created_at": "2026-12-29T10:00:00.000000+08:00",
+      "revision": 2,
+      "history": [
+        {
+          "action": "submit",
+          "actor_id": "rep-chen",
+          "at": "2026-12-29T10:00:00.000000+08:00",
+          "note": "原创模拟门店陈列执行记录",
+          "reference": null
+        },
+        {
+          "action": "accept",
+          "actor_id": "tpm-review",
+          "at": "2026-12-29T10:00:00.000000+08:00",
+          "note": "模拟主管确认货位证据",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic"
+    }
+  ],
+  "claims": [
+    {
+      "id": "tpm-demo-claim-013",
+      "campaign_id": "tpm-demo-campaign-005",
+      "execution_id": "tpm-demo-execution-010",
+      "store_id": "sfa-demo-4",
+      "store_name": "星桥便利 · 规格验证店",
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "amount_cents": 40000,
+      "reference": "CLAIM-M04",
+      "settlement_reference": null,
+      "status": "approved",
+      "created_at": "2026-12-30T10:02:00.000000+08:00",
+      "revision": 2,
+      "history": [
+        {
+          "action": "submit_claim",
+          "actor_id": "warehouse:dms-demo-dist-002",
+          "at": "2026-12-30T10:02:00.000000+08:00",
+          "note": "原创模拟陈列费用凭证",
+          "reference": "CLAIM-M04"
+        },
+        {
+          "action": "approve",
+          "actor_id": "tpm-finance",
+          "at": "2026-12-30T10:02:00.000000+08:00",
+          "note": "模拟财务核对申请与证据后核准",
+          "reference": null
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-claim-012",
+      "campaign_id": "tpm-demo-campaign-005",
+      "execution_id": "tpm-demo-execution-009",
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "amount_cents": 30000,
+      "reference": "CLAIM-M01",
+      "settlement_reference": null,
+      "status": "pending",
+      "created_at": "2026-12-30T10:01:00.000000+08:00",
+      "revision": 1,
+      "history": [
+        {
+          "action": "submit_claim",
+          "actor_id": "warehouse:dms-demo-dist-001",
+          "at": "2026-12-30T10:01:00.000000+08:00",
+          "note": "原创模拟陈列费用凭证",
+          "reference": "CLAIM-M01"
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-claim-011",
+      "campaign_id": "tpm-demo-campaign-004",
+      "execution_id": "tpm-demo-execution-006",
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "amount_cents": 60000,
+      "reference": "CLAIM-N01",
+      "settlement_reference": "SET-CLAIM-N01",
+      "status": "settled",
+      "created_at": "2026-12-30T10:00:00.000000+08:00",
+      "revision": 3,
+      "history": [
+        {
+          "action": "submit_claim",
+          "actor_id": "warehouse:dms-demo-dist-001",
+          "at": "2026-12-30T10:00:00.000000+08:00",
+          "note": "原创模拟陈列费用凭证",
+          "reference": "CLAIM-N01"
+        },
+        {
+          "action": "approve",
+          "actor_id": "tpm-finance",
+          "at": "2026-12-30T10:00:00.000000+08:00",
+          "note": "模拟财务核对申请与证据后核准",
+          "reference": null
+        },
+        {
+          "action": "settle",
+          "actor_id": "tpm-finance",
+          "at": "2026-12-30T10:00:00.000000+08:00",
+          "note": "模拟登记核销记录（非真实支付）",
+          "reference": "SET-CLAIM-N01"
+        }
+      ],
+      "origin": "synthetic"
+    },
+    {
+      "id": "tpm-demo-claim-003",
+      "campaign_id": "tpm-demo-campaign-001",
+      "execution_id": "tpm-demo-execution-002",
+      "store_id": "sfa-demo-8",
+      "store_name": "星桥便利 · 明珠店",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "amount_cents": 20000,
+      "reference": "CLAIM-1229",
+      "settlement_reference": "SET-CLAIM-1229",
+      "status": "settled",
+      "created_at": "2026-12-29T11:00:00.000000+08:00",
+      "revision": 3,
+      "history": [
+        {
+          "action": "submit_claim",
+          "actor_id": "warehouse:dms-demo-dist-001",
+          "at": "2026-12-29T11:00:00.000000+08:00",
+          "note": "原创模拟陈列费用凭证",
+          "reference": "CLAIM-1229"
+        },
+        {
+          "action": "approve",
+          "actor_id": "tpm-finance",
+          "at": "2026-12-29T11:00:00.000000+08:00",
+          "note": "模拟财务核对申请与证据后核准",
+          "reference": null
+        },
+        {
+          "action": "settle",
+          "actor_id": "tpm-finance",
+          "at": "2026-12-29T11:00:00.000000+08:00",
+          "note": "模拟登记核销记录（非真实支付）",
+          "reference": "SET-CLAIM-1229"
+        }
+      ],
+      "origin": "synthetic"
+    }
+  ],
+  "stores": [
+    {
+      "id": "sfa-demo-1",
+      "name": "星桥便利 · 湖滨店",
+      "distributor_name": "华青商贸（模拟）"
+    },
+    {
+      "id": "sfa-demo-2",
+      "name": "星桥便利 · 徐汇店",
+      "distributor_name": "华青商贸（模拟）"
+    },
+    {
+      "id": "sfa-demo-3",
+      "name": "星桥便利 · 虹桥店",
+      "distributor_name": "华青商贸（模拟）"
+    },
+    {
+      "id": "sfa-demo-4",
+      "name": "星桥便利 · 规格验证店",
+      "distributor_name": "云帆配送（模拟）"
+    },
+    {
+      "id": "sfa-demo-5",
+      "name": "星桥便利 · 滨江店",
+      "distributor_name": "云帆配送（模拟）"
+    },
+    {
+      "id": "sfa-demo-6",
+      "name": "星桥便利 · 东岸店",
+      "distributor_name": "云帆配送（模拟）"
+    },
+    {
+      "id": "sfa-demo-8",
+      "name": "星桥便利 · 明珠店",
+      "distributor_name": "华青商贸（模拟）"
+    }
+  ],
+  "products": [
+    {
+      "sku": "MINTA-330",
+      "name": "薄荷气泡水 330ml"
+    },
+    {
+      "sku": "NOVA-330",
+      "name": "NOVA 经典可乐 330ml"
+    },
+    {
+      "sku": "SUNVA-330",
+      "name": "橙味汽水 330ml"
+    },
+    {
+      "sku": "LUMA-330",
+      "name": "葡萄气泡水 330ml"
+    },
+    {
+      "sku": "RUBI-330",
+      "name": "莓果苏打 330ml"
+    },
+    {
+      "sku": "NOVA-ENERGY-330",
+      "name": "NOVA 能量饮料 330ml"
+    }
+  ],
+  "distributors": [
+    {
+      "id": "dms-demo-dist-001",
+      "code": "HQ-W",
+      "name": "华青商贸（模拟）",
+      "region": "示范西区",
+      "note": "饮料渠道配送",
+      "created_at": "2026-12-29T07:00:00.000000+08:00",
+      "actor_id": "dms-ops",
+      "origin": "synthetic"
+    },
+    {
+      "id": "dms-demo-dist-002",
+      "code": "YF-E",
+      "name": "云帆配送（模拟）",
+      "region": "示范东区",
+      "note": "便利店渠道配送",
+      "created_at": "2026-12-29T07:01:00.000000+08:00",
+      "actor_id": "dms-ops",
+      "origin": "synthetic"
+    }
+  ],
+  "summary": {
+    "campaigns": 4,
+    "active_campaigns": 2,
+    "closed_campaigns": 1,
+    "draft_campaigns": 1,
+    "target_store_campaigns": 8,
+    "accepted_store_campaigns": 4,
+    "coverage_pct": 50.0,
+    "budget_cents": 315000,
+    "pending_cents": 30000,
+    "approved_cents": 40000,
+    "settled_cents": 80000,
+    "available_cents": 150000,
+    "closed_unspent_cents": 15000,
+    "pending_executions": 1,
+    "pending_claims": 1
+  },
+  "reconciliation": {
+    "ok": true,
+    "campaigns_checked": 4,
+    "claims_checked": 4,
+    "issues": []
+  },
+  "warning": "仅已确认巡检的目标 SKU 正面货位作为陈列证据；不判断促销价格、物料真实性、实际销量或真实费用支付。预算占用含待审、核准、已登记核销。角色与凭证均为本地模拟；预算与陈列不改变 DMS 库存。"
+}

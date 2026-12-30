@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "method": "actual Uvicorn TCP loopback; synthetic fixture and temporary isolated DBs",
+  "check_count": 11,
+  "checks": {
+    "version": true,
+    "anonymous_blocked": true,
+    "admin_login": true,
+    "csrf_blocked": true,
+    "tenant_store_isolation": true,
+    "viewer_write_blocked": true,
+    "tenant_image_isolation": true,
+    "tenant_record_isolation": true,
+    "audit_log_scoped": true,
+    "external_disabled": true,
+    "logout": true
+  },
+  "model_calls": 0
+}

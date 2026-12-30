@@ -1,0 +1,92 @@
+{
+  "version": "2.2.0",
+  "date": "2026-12-30",
+  "actual_service_api": {
+    "source": "actual published Dify Service API through local ASGI routes; synthetic shelf and operational snapshot",
+    "timestamp_utc": "2026-12-29T23:24:54.992197+00:00",
+    "model_run_budget": 3,
+    "cost_usd": null,
+    "quote": "No billed monetary cost field supplied; token counts are provider-reported.",
+    "checks": {
+      "consent_gate": true,
+      "no_automatic_confirmation": true,
+      "no_bulk_approve": true,
+      "human_review_all": true,
+      "finalized": true,
+      "rectification_created": true,
+      "task_completed": true,
+      "decision_plan_select": true,
+      "write_refusal_no_model": true
+    },
+    "vision": {
+      "http_status": 200,
+      "wall_ms": 17252,
+      "elapsed_ms": 17048,
+      "total_tokens": 39455,
+      "host_empty_candidates": 0,
+      "cost_usd": null,
+      "binding": "unified",
+      "synthetic_cells": 24,
+      "correct_host_candidates_or_reject": 3,
+      "unreviewed": 24,
+      "model_empty_after_guard": 0,
+      "scope": "single synthetic calibration fixture; empty and unknown expected to be rejected pending human review",
+      "task_count_after_review": 4
+    },
+    "decision": {
+      "http_status": 200,
+      "wall_ms": 9576,
+      "status": "answer",
+      "model_phases": [
+        {
+          "kind": "Dify Workflow API",
+          "binding": "unified",
+          "phase": "plan",
+          "elapsed_ms": 5117,
+          "tokens": 702,
+          "cost_usd": null
+        },
+        {
+          "kind": "Dify Workflow API",
+          "binding": "unified",
+          "phase": "select",
+          "elapsed_ms": 4387,
+          "tokens": 760,
+          "cost_usd": null
+        }
+      ],
+      "evidence_count": 5,
+      "open_orders": 5
+    },
+    "errors": [],
+    "info_http": 200,
+    "app_match": true,
+    "status": "passed"
+  },
+  "authorized_photo_aggregate": {
+    "source": "one user-authorized real shelf photograph, same eight manually chosen crops previously tested; no independent holdout",
+    "scope": "packaging reference, not barcode SKU or full shelf recognition",
+    "cost_usd": null,
+    "upload_http": 201,
+    "workflow_http": 200,
+    "status": "completed",
+    "cells": 8,
+    "returned_cells": 8,
+    "correct_status_or_ref": 2,
+    "correct_refs": 0,
+    "visible_predictions": 0,
+    "unknown_after_host_guard": 8,
+    "empty_before_host_guard": 0,
+    "empty_after_host_guard": 0,
+    "expected_refs": 6,
+    "expected_unknown": 2,
+    "total_tokens": 38037,
+    "wall_ms": 10781
+  },
+  "limitations": [
+    "No independent holdout.",
+    "Not a customer pilot, production accuracy or commercial outcome.",
+    "API success is not vision accuracy.",
+    "No billed monetary cost supplied."
+  ]
+}

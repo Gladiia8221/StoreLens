@@ -1,0 +1,5 @@
+PASS initial workspace markup & seed rules
+PASS offline review, idempotent finalization, task state, CSV and task markup
+PASS offline fixture, catalog/store/plan markup, manual upload state, persistence; image decoder stubbed
+PASS settings markup; no actual browser pixel render or event dispatch
+4 offline workflow suites passed

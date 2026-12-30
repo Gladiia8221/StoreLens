@@ -1,0 +1,44 @@
+{
+  "variant_photo": {
+    "layout": {
+      "left": 0.005,
+      "top": 0.06,
+      "right": 0.995,
+      "bottom": 0.94
+    },
+    "axes": {
+      "x": {
+        "status": "inconsistent_seams",
+        "matched": 5,
+        "required": 4
+      },
+      "y": {
+        "status": "insufficient_internal_seams",
+        "matched": 0,
+        "required": 2
+      }
+    },
+    "warning": "仅在原网格附近寻找规则分隔线；弱证据保留原值。不识别倾斜、遮挡或透视；必须人工核对后使用。"
+  },
+  "variant_controlled": {
+    "layout": {
+      "left": 0.035,
+      "top": 0.04,
+      "right": 0.965,
+      "bottom": 0.96
+    },
+    "axes": {
+      "x": {
+        "status": "inconsistent_seams",
+        "matched": 5,
+        "required": 4
+      },
+      "y": {
+        "status": "insufficient_internal_seams",
+        "matched": 0,
+        "required": 2
+      }
+    },
+    "warning": "仅在原网格附近寻找规则分隔线；弱证据保留原值。不识别倾斜、遮挡或透视；必须人工核对后使用。"
+  }
+}

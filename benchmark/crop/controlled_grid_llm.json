@@ -1,0 +1,121 @@
+{
+  "text": "{\"observations\":[{\"row\":1,\"col\":1,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清晰可见 RUBI 330ml 商品\"},{\"row\":1,\"col\":2,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"该位置无商品\"},{\"row\":1,\"col\":3,\"observation\":\"visible\",\"observed\":\"NOVA-330\",\"score\":1.0,\"reason\":\"清晰可见 NOVA 330ml 商品\"},{\"row\":1,\"col\":4,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清晰可见 MINTA 330ml 商品\"},{\"row\":1,\"col\":5,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清晰可见 SUNVA 330ml 商品\"},{\"row\":1,\"col\":6,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"该位置无商品\"},{\"row\":2,\"col\":1,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清晰可见 LUMA 330ml 商品\"},{\"row\":2,\"col\":2,\"observation\":\"visible\",\"observed\":\"NOVA-330\",\"score\":1.0,\"reason\":\"清晰可见 NOVA 330ml 商品\"},{\"row\":2,\"col\":3,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"该位置无商品\"},{\"row\":2,\"col\":4,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清晰可见 RUBI 330ml 商品\"},{\"row\":2,\"col\":5,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清晰可见 MINTA 330ml 商品\"},{\"row\":2,\"col\":6,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清晰可见 SUNVA 330ml 商品\"}]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0002796",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 466,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 9.095,
+    "prompt_price": "0.0056256",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 37504,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 2.792,
+    "time_to_generate": 6.303,
+    "total_price": "0.0059052",
+    "total_tokens": 37970
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "observations": [
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清晰可见 RUBI 330ml 商品",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "empty",
+        "observed": null,
+        "reason": "该位置无商品",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "visible",
+        "observed": "NOVA-330",
+        "reason": "清晰可见 NOVA 330ml 商品",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清晰可见 MINTA 330ml 商品",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清晰可见 SUNVA 330ml 商品",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "empty",
+        "observed": null,
+        "reason": "该位置无商品",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清晰可见 LUMA 330ml 商品",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "NOVA-330",
+        "reason": "清晰可见 NOVA 330ml 商品",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "empty",
+        "observed": null,
+        "reason": "该位置无商品",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清晰可见 RUBI 330ml 商品",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清晰可见 MINTA 330ml 商品",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清晰可见 SUNVA 330ml 商品",
+        "row": 2,
+        "score": 1
+      }
+    ]
+  }
+}

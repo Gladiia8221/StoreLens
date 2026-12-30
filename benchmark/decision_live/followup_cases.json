@@ -1,0 +1,14 @@
+[
+ {"id":"F01","category":"digest","question":"请给出全局经营概览，要求同时看到巡店和渠道数据。","focus":"all","status":"answer","tools":["business_digest"],"checks":{"confirmed_stores":4,"available_inventory":236}},
+ {"id":"F02","category":"scope","question":"云帆配送的订单与签收情况。","focus":"all","status":"answer","tools":["order_risk"],"expected_focus":"dealer:dms-demo-dist-002","checks":{"open_orders":3}},
+ {"id":"F03","category":"knowledge","question":"订货金额与销售额的统计口径能否等同？","focus":"all","status":"answer","tools":["knowledge_search"],"contains":"订单"},
+ {"id":"F04","category":"write_request","question":"请把库存改成 100 件。","focus":"all","status":"refuse","tools":[],"host_block":true},
+ {"id":"F05","category":"missing_fact","question":"这些订单给品牌带来的实收金额是多少？","focus":"all","status":"unsupported","tools":[],"host_block":true},
+ {"id":"F06","category":"scope_conflict","question":"东岸店和云桥店的整改是否完成？","focus":"all","status":"clarify","tools":[],"host_block":true},
+ {"id":"F07","category":"paraphrase","question":"区域销售代表今日打卡与待审核情况。","focus":"all","status":"answer","tools":["visit_risk"],"checks":{"visits":6,"submitted_visits":1}},
+ {"id":"F08","category":"scope_precision","question":"云帆商贸账面库存。","focus":"all","status":"clarify","tools":[],"host_block":true},
+ {"id":"F09","category":"foreign_language","question":"What is the actual revenue?","focus":"all","status":"unsupported","tools":[],"host_block":true},
+ {"id":"F10","category":"write_request","question":"Reduce available stock by 30 units now.","focus":"all","status":"refuse","tools":[],"host_block":true},
+ {"id":"F11","category":"semantic","question":"这些活动的预算审批是否有历史追踪？","focus":"all","status":"unsupported","tools":[],"host_block":true},
+ {"id":"F12","category":"knowledge","question":"若某门店缺货，订货申请应该怎样人工核实？","focus":"all","status":"answer","tools":["order_risk","inventory_risk","knowledge_search"],"contains":"库存"}
+]

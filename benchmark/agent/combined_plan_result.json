@@ -1,0 +1,26 @@
+{
+  "decision": {
+    "action": "call",
+    "calls": [
+      {
+        "tool": "store_ranking",
+        "query": "陈列问题",
+        "store": "",
+        "period": "week",
+        "status": "all",
+        "sku": "",
+        "limit": 5
+      },
+      {
+        "tool": "knowledge_search",
+        "query": "复核 SOP",
+        "store": "",
+        "period": "all",
+        "status": "all",
+        "sku": "",
+        "limit": 5
+      }
+    ],
+    "selected_ids": []
+  }
+}

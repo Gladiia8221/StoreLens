@@ -1,0 +1,10 @@
+{
+  "decision": {
+    "action": "answer",
+    "calls": [],
+    "selected_ids": [
+      "E1",
+      "E2"
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "dataset": "原创虚构SFA业务验收场景，非真实门店或真实人员",
+  "as_of": "2026-12-30T13:00:00.000000+08:00",
+  "metric_checks": 19,
+  "metric_checks_passed": 19,
+  "results": [
+    {
+      "metric": "planned",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    {
+      "metric": "cancelled",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "checked_in",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "submitted_ever",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "metric": "approved",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "overdue",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "awaiting_review",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "returned",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "in_progress",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "coverage_stores",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "planned_stores",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    {
+      "metric": "visit_rate",
+      "expected": 66.7,
+      "actual": 66.7,
+      "passed": true
+    },
+    {
+      "metric": "acceptance_rate",
+      "expected": 16.7,
+      "actual": 16.7,
+      "passed": true
+    },
+    {
+      "metric": "on_time",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "on_time_rate",
+      "expected": 50.0,
+      "actual": 50.0,
+      "passed": true
+    },
+    {
+      "metric": "avg_minutes",
+      "expected": 21.3,
+      "actual": 21.3,
+      "passed": true
+    },
+    {
+      "metric": "duration_count",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "metric": "linked_tasks",
+      "expected": 13,
+      "actual": 13,
+      "passed": true
+    },
+    {
+      "metric": "open_tasks",
+      "expected": 12,
+      "actual": 12,
+      "passed": true
+    }
+  ],
+  "recommendations": [
+    {
+      "store_id": "sfa-demo-8",
+      "store_name": "星桥便利 · 明珠店",
+      "score": 18,
+      "open_tasks": 5,
+      "high_tasks": 2,
+      "gaps": 2,
+      "misplaced": 2,
+      "unknown": 1,
+      "latest_confirmed_audit_id": "sfa-demo-prior-8",
+      "latest_confirmed_at": "2026-12-29T09:30:00+08:00",
+      "task_ids": [
+        "sfa-demo-prior-8-2-2",
+        "sfa-demo-prior-8-2-3",
+        "sfa-demo-prior-8-2-4",
+        "sfa-demo-prior-8-2-5",
+        "sfa-demo-prior-8-2-6"
+      ],
+      "reason": "依据最新已确认陈列异常和当前未完成任务（不代表销售或库存）"
+    },
+    {
+      "store_id": "sfa-demo-7",
+      "store_name": "星桥便利 · 云桥店",
+      "score": 2,
+      "open_tasks": 0,
+      "high_tasks": 0,
+      "gaps": 0,
+      "misplaced": 0,
+      "unknown": 0,
+      "latest_confirmed_audit_id": null,
+      "latest_confirmed_at": null,
+      "task_ids": [],
+      "reason": "无已确认巡检，需现场建立基线"
+    },
+    {
+      "store_id": "sfa-demo-9",
+      "store_name": "星桥便利 · 枫林店",
+      "score": 2,
+      "open_tasks": 0,
+      "high_tasks": 0,
+      "gaps": 0,
+      "misplaced": 0,
+      "unknown": 0,
+      "latest_confirmed_audit_id": null,
+      "latest_confirmed_at": null,
+      "task_ids": [],
+      "reason": "无已确认巡检，需现场建立基线"
+    }
+  ],
+  "visits": 7,
+  "note": "只验证固定样本统计口径，未进行真实客户试点。"
+}

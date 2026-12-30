@@ -1,0 +1,987 @@
+{
+  "scope": "demo",
+  "date": "2026-12-30",
+  "as_of": "2026-12-30T13:00:00.000000+08:00",
+  "people": [
+    {
+      "id": "rep-chen",
+      "name": "陈晓（模拟）",
+      "role": "rep",
+      "region": "西区（示范）"
+    },
+    {
+      "id": "rep-lin",
+      "name": "林悦（模拟）",
+      "role": "rep",
+      "region": "东区（示范）"
+    },
+    {
+      "id": "mgr-west",
+      "name": "王主管（模拟）",
+      "role": "manager",
+      "region": "西区（示范）"
+    },
+    {
+      "id": "mgr-east",
+      "name": "周主管（模拟）",
+      "role": "manager",
+      "region": "东区（示范）"
+    }
+  ],
+  "stores": [
+    {
+      "id": "sfa-demo-1",
+      "name": "星桥便利 · 湖滨店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-2",
+      "name": "星桥便利 · 徐汇店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-3",
+      "name": "星桥便利 · 虹桥店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-4",
+      "name": "星桥便利 · 规格验证店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-5",
+      "name": "星桥便利 · 滨江店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-6",
+      "name": "星桥便利 · 东岸店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-7",
+      "name": "星桥便利 · 云桥店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-8",
+      "name": "星桥便利 · 明珠店",
+      "type": "便利店",
+      "location": "虚构门店"
+    },
+    {
+      "id": "sfa-demo-9",
+      "name": "星桥便利 · 枫林店",
+      "type": "便利店",
+      "location": "虚构门店"
+    }
+  ],
+  "visits": [
+    {
+      "id": "sfa-demo-visit-1",
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "rep_id": "rep-chen",
+      "rep_name": "陈晓（模拟）",
+      "region": "西区（示范）",
+      "date": "2026-12-30",
+      "planned_time": "08:30",
+      "objective": "标准陈列巡检与昨日问题复核",
+      "status": "approved",
+      "revision": 4,
+      "created_at": "2026-12-30T07:30:00.000000+08:00",
+      "checkin_at": "2026-12-30T08:36:00.000000+08:00",
+      "checkout_at": "2026-12-30T08:57:00.000000+08:00",
+      "submitted_at": "2026-12-30T08:57:00.000000+08:00",
+      "reviewed_at": "2026-12-30T09:12:00.000000+08:00",
+      "audit_id": "sfa-demo-audit-1",
+      "execution": {
+        "communicated": true,
+        "promotion": "none",
+        "note": "模拟记录：完成货位核对并和门店负责人沟通。",
+        "followup": "模拟：现场核查异常货位，后续跟踪整改证据。",
+        "audit_source": "原创模拟已确认巡检（非真实照片）",
+        "audit_metrics": {
+          "total": 12,
+          "match": 7,
+          "confirmed_gaps": 2,
+          "misplaced": 2,
+          "unknown": 1,
+          "compliance": 58.3
+        }
+      },
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "mgr-west",
+          "actor_name": "王主管（模拟）",
+          "at": "2026-12-30T07:30:00.000000+08:00",
+          "details": {
+            "objective": "标准陈列巡检与昨日问题复核"
+          }
+        },
+        {
+          "action": "checkin",
+          "actor_id": "rep-chen",
+          "actor_name": "陈晓（模拟）",
+          "at": "2026-12-30T08:36:00.000000+08:00",
+          "details": {
+            "method": "manual_self_report",
+            "location_verified": false
+          }
+        },
+        {
+          "action": "submit",
+          "actor_id": "rep-chen",
+          "actor_name": "陈晓（模拟）",
+          "at": "2026-12-30T08:57:00.000000+08:00",
+          "details": {
+            "audit_id": "sfa-demo-audit-1",
+            "execution": {
+              "communicated": true,
+              "promotion": "none",
+              "note": "模拟记录：完成货位核对并和门店负责人沟通。",
+              "followup": "模拟：现场核查异常货位，后续跟踪整改证据。",
+              "audit_source": "原创模拟已确认巡检（非真实照片）",
+              "audit_metrics": {
+                "total": 12,
+                "match": 7,
+                "confirmed_gaps": 2,
+                "misplaced": 2,
+                "unknown": 1,
+                "compliance": 58.3
+              }
+            },
+            "first_checkout_at": "2026-12-30T08:57:00.000000+08:00"
+          }
+        },
+        {
+          "action": "approve",
+          "actor_id": "mgr-west",
+          "actor_name": "王主管（模拟）",
+          "at": "2026-12-30T09:12:00.000000+08:00",
+          "details": {
+            "reason": "模拟验收：证据齐全，整改任务继续跟踪。",
+            "audit_id": "sfa-demo-audit-1"
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "evidence": {
+        "id": "sfa-demo-audit-1",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "metrics": {
+          "total": 12,
+          "match": 7,
+          "misplaced": 2,
+          "gaps": 2,
+          "confirmed_gaps": 2,
+          "unknown": 1,
+          "reviewed": 12,
+          "observed": 9,
+          "compliance": 58.3,
+          "availability": 75.0,
+          "shares": [
+            {
+              "brand": "Nova",
+              "count": 4,
+              "percent": 40.0
+            },
+            {
+              "brand": "Minta",
+              "count": 2,
+              "percent": 20.0
+            },
+            {
+              "brand": "Rubi",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Sunva",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Luma",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "未识别/未确认",
+              "count": 1,
+              "percent": 10.0
+            }
+          ],
+          "share_denominator": 10
+        },
+        "status": "已确认",
+        "confirmed_at": "2026-12-30T08:56:00.000000+08:00",
+        "tasks": [
+          {
+            "id": "sfa-demo-audit-1-2-2",
+            "audit_id": "sfa-demo-audit-1",
+            "store_name": "星桥便利 · 湖滨店",
+            "slot_id": "2-2",
+            "title": "补货复核",
+            "type": "restock",
+            "priority": "高",
+            "expected": "RUBI-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "已完成",
+            "created_at": "2026-12-30T08:37:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-1-2-3",
+            "audit_id": "sfa-demo-audit-1",
+            "store_name": "星桥便利 · 湖滨店",
+            "slot_id": "2-3",
+            "title": "恢复标准陈列",
+            "type": "reset",
+            "priority": "中",
+            "expected": "NOVA-ENERGY-330",
+            "observed": "MINTA-330",
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:37:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-1-2-4",
+            "audit_id": "sfa-demo-audit-1",
+            "store_name": "星桥便利 · 湖滨店",
+            "slot_id": "2-4",
+            "title": "现场重新确认",
+            "type": "recheck",
+            "priority": "中",
+            "expected": "NOVA-ENERGY-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:37:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-1-2-5",
+            "audit_id": "sfa-demo-audit-1",
+            "store_name": "星桥便利 · 湖滨店",
+            "slot_id": "2-5",
+            "title": "补货复核",
+            "type": "restock",
+            "priority": "高",
+            "expected": "SUNVA-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:37:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-1-2-6",
+            "audit_id": "sfa-demo-audit-1",
+            "store_name": "星桥便利 · 湖滨店",
+            "slot_id": "2-6",
+            "title": "恢复标准陈列",
+            "type": "reset",
+            "priority": "中",
+            "expected": "MINTA-330",
+            "observed": "NOVA-330",
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:37:00.000000+08:00"
+          }
+        ]
+      },
+      "historical_tasks": [],
+      "eligible_audits": []
+    },
+    {
+      "id": "sfa-demo-visit-4",
+      "store_id": "sfa-demo-4",
+      "store_name": "星桥便利 · 规格验证店",
+      "rep_id": "rep-lin",
+      "rep_name": "林悦（模拟）",
+      "region": "东区（示范）",
+      "date": "2026-12-30",
+      "planned_time": "09:00",
+      "objective": "新规格陈列与标签核对",
+      "status": "submitted",
+      "revision": 3,
+      "created_at": "2026-12-30T07:30:00.000000+08:00",
+      "checkin_at": "2026-12-30T08:58:00.000000+08:00",
+      "checkout_at": "2026-12-30T09:20:00.000000+08:00",
+      "submitted_at": "2026-12-30T09:20:00.000000+08:00",
+      "reviewed_at": null,
+      "audit_id": "sfa-demo-audit-4",
+      "execution": {
+        "communicated": true,
+        "promotion": "none",
+        "note": "模拟记录：完成货位核对并和门店负责人沟通。",
+        "followup": "模拟：现场核查异常货位，后续跟踪整改证据。",
+        "audit_source": "原创模拟已确认巡检（非真实照片）",
+        "audit_metrics": {
+          "total": 12,
+          "match": 7,
+          "confirmed_gaps": 2,
+          "misplaced": 2,
+          "unknown": 1,
+          "compliance": 58.3
+        }
+      },
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "mgr-east",
+          "actor_name": "周主管（模拟）",
+          "at": "2026-12-30T07:30:00.000000+08:00",
+          "details": {
+            "objective": "新规格陈列与标签核对"
+          }
+        },
+        {
+          "action": "checkin",
+          "actor_id": "rep-lin",
+          "actor_name": "林悦（模拟）",
+          "at": "2026-12-30T08:58:00.000000+08:00",
+          "details": {
+            "method": "manual_self_report",
+            "location_verified": false
+          }
+        },
+        {
+          "action": "submit",
+          "actor_id": "rep-lin",
+          "actor_name": "林悦（模拟）",
+          "at": "2026-12-30T09:20:00.000000+08:00",
+          "details": {
+            "audit_id": "sfa-demo-audit-4",
+            "execution": {
+              "communicated": true,
+              "promotion": "none",
+              "note": "模拟记录：完成货位核对并和门店负责人沟通。",
+              "followup": "模拟：现场核查异常货位，后续跟踪整改证据。",
+              "audit_source": "原创模拟已确认巡检（非真实照片）",
+              "audit_metrics": {
+                "total": 12,
+                "match": 7,
+                "confirmed_gaps": 2,
+                "misplaced": 2,
+                "unknown": 1,
+                "compliance": 58.3
+              }
+            },
+            "first_checkout_at": "2026-12-30T09:20:00.000000+08:00"
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "evidence": {
+        "id": "sfa-demo-audit-4",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "metrics": {
+          "total": 12,
+          "match": 7,
+          "misplaced": 2,
+          "gaps": 2,
+          "confirmed_gaps": 2,
+          "unknown": 1,
+          "reviewed": 12,
+          "observed": 9,
+          "compliance": 58.3,
+          "availability": 75.0,
+          "shares": [
+            {
+              "brand": "Nova",
+              "count": 4,
+              "percent": 40.0
+            },
+            {
+              "brand": "Minta",
+              "count": 2,
+              "percent": 20.0
+            },
+            {
+              "brand": "Rubi",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Sunva",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Luma",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "未识别/未确认",
+              "count": 1,
+              "percent": 10.0
+            }
+          ],
+          "share_denominator": 10
+        },
+        "status": "已确认",
+        "confirmed_at": "2026-12-30T09:19:00.000000+08:00",
+        "tasks": [
+          {
+            "id": "sfa-demo-audit-4-2-2",
+            "audit_id": "sfa-demo-audit-4",
+            "store_name": "星桥便利 · 规格验证店",
+            "slot_id": "2-2",
+            "title": "补货复核",
+            "type": "restock",
+            "priority": "高",
+            "expected": "RUBI-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:59:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-4-2-3",
+            "audit_id": "sfa-demo-audit-4",
+            "store_name": "星桥便利 · 规格验证店",
+            "slot_id": "2-3",
+            "title": "恢复标准陈列",
+            "type": "reset",
+            "priority": "中",
+            "expected": "NOVA-ENERGY-330",
+            "observed": "MINTA-330",
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:59:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-4-2-4",
+            "audit_id": "sfa-demo-audit-4",
+            "store_name": "星桥便利 · 规格验证店",
+            "slot_id": "2-4",
+            "title": "现场重新确认",
+            "type": "recheck",
+            "priority": "中",
+            "expected": "NOVA-ENERGY-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:59:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-4-2-5",
+            "audit_id": "sfa-demo-audit-4",
+            "store_name": "星桥便利 · 规格验证店",
+            "slot_id": "2-5",
+            "title": "补货复核",
+            "type": "restock",
+            "priority": "高",
+            "expected": "SUNVA-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:59:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-4-2-6",
+            "audit_id": "sfa-demo-audit-4",
+            "store_name": "星桥便利 · 规格验证店",
+            "slot_id": "2-6",
+            "title": "恢复标准陈列",
+            "type": "reset",
+            "priority": "中",
+            "expected": "MINTA-330",
+            "observed": "NOVA-330",
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T08:59:00.000000+08:00"
+          }
+        ]
+      },
+      "historical_tasks": [],
+      "eligible_audits": []
+    },
+    {
+      "id": "sfa-demo-visit-2",
+      "store_id": "sfa-demo-2",
+      "store_name": "星桥便利 · 徐汇店",
+      "rep_id": "rep-chen",
+      "rep_name": "陈晓（模拟）",
+      "region": "西区（示范）",
+      "date": "2026-12-30",
+      "planned_time": "10:00",
+      "objective": "重点规格复核与活动物料沟通",
+      "status": "returned",
+      "revision": 4,
+      "created_at": "2026-12-30T07:30:00.000000+08:00",
+      "checkin_at": "2026-12-30T10:24:00.000000+08:00",
+      "checkout_at": "2026-12-30T10:45:00.000000+08:00",
+      "submitted_at": "2026-12-30T10:45:00.000000+08:00",
+      "reviewed_at": "2026-12-30T11:15:00.000000+08:00",
+      "audit_id": "sfa-demo-audit-2",
+      "execution": {
+        "communicated": true,
+        "promotion": "pending",
+        "note": "模拟记录：完成货位核对并和门店负责人沟通。",
+        "followup": "模拟：现场核查异常货位，后续跟踪整改证据。",
+        "audit_source": "原创模拟已确认巡检（非真实照片）",
+        "audit_metrics": {
+          "total": 12,
+          "match": 9,
+          "confirmed_gaps": 1,
+          "misplaced": 1,
+          "unknown": 1,
+          "compliance": 75.0
+        }
+      },
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "mgr-west",
+          "actor_name": "王主管（模拟）",
+          "at": "2026-12-30T07:30:00.000000+08:00",
+          "details": {
+            "objective": "重点规格复核与活动物料沟通"
+          }
+        },
+        {
+          "action": "checkin",
+          "actor_id": "rep-chen",
+          "actor_name": "陈晓（模拟）",
+          "at": "2026-12-30T10:24:00.000000+08:00",
+          "details": {
+            "method": "manual_self_report",
+            "location_verified": false
+          }
+        },
+        {
+          "action": "submit",
+          "actor_id": "rep-chen",
+          "actor_name": "陈晓（模拟）",
+          "at": "2026-12-30T10:45:00.000000+08:00",
+          "details": {
+            "audit_id": "sfa-demo-audit-2",
+            "execution": {
+              "communicated": true,
+              "promotion": "pending",
+              "note": "模拟记录：完成货位核对并和门店负责人沟通。",
+              "followup": "模拟：现场核查异常货位，后续跟踪整改证据。",
+              "audit_source": "原创模拟已确认巡检（非真实照片）",
+              "audit_metrics": {
+                "total": 12,
+                "match": 9,
+                "confirmed_gaps": 1,
+                "misplaced": 1,
+                "unknown": 1,
+                "compliance": 75.0
+              }
+            },
+            "first_checkout_at": "2026-12-30T10:45:00.000000+08:00"
+          }
+        },
+        {
+          "action": "return",
+          "actor_id": "mgr-west",
+          "actor_name": "王主管（模拟）",
+          "at": "2026-12-30T11:15:00.000000+08:00",
+          "details": {
+            "reason": "活动物料信息还需补充核对。",
+            "audit_id": "sfa-demo-audit-2"
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "evidence": {
+        "id": "sfa-demo-audit-2",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "metrics": {
+          "total": 12,
+          "match": 9,
+          "misplaced": 1,
+          "gaps": 1,
+          "confirmed_gaps": 1,
+          "unknown": 1,
+          "reviewed": 12,
+          "observed": 10,
+          "compliance": 75.0,
+          "availability": 83.3,
+          "shares": [
+            {
+              "brand": "Nova",
+              "count": 4,
+              "percent": 36.4
+            },
+            {
+              "brand": "Minta",
+              "count": 2,
+              "percent": 18.2
+            },
+            {
+              "brand": "Rubi",
+              "count": 2,
+              "percent": 18.2
+            },
+            {
+              "brand": "Sunva",
+              "count": 1,
+              "percent": 9.1
+            },
+            {
+              "brand": "Luma",
+              "count": 1,
+              "percent": 9.1
+            },
+            {
+              "brand": "未识别/未确认",
+              "count": 1,
+              "percent": 9.1
+            }
+          ],
+          "share_denominator": 11
+        },
+        "status": "已确认",
+        "confirmed_at": "2026-12-30T10:44:00.000000+08:00",
+        "tasks": [
+          {
+            "id": "sfa-demo-audit-2-2-4",
+            "audit_id": "sfa-demo-audit-2",
+            "store_name": "星桥便利 · 徐汇店",
+            "slot_id": "2-4",
+            "title": "补货复核",
+            "type": "restock",
+            "priority": "高",
+            "expected": "NOVA-ENERGY-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T10:25:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-2-2-5",
+            "audit_id": "sfa-demo-audit-2",
+            "store_name": "星桥便利 · 徐汇店",
+            "slot_id": "2-5",
+            "title": "恢复标准陈列",
+            "type": "reset",
+            "priority": "中",
+            "expected": "SUNVA-330",
+            "observed": "MINTA-330",
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T10:25:00.000000+08:00"
+          },
+          {
+            "id": "sfa-demo-audit-2-2-6",
+            "audit_id": "sfa-demo-audit-2",
+            "store_name": "星桥便利 · 徐汇店",
+            "slot_id": "2-6",
+            "title": "现场重新确认",
+            "type": "recheck",
+            "priority": "中",
+            "expected": "MINTA-330",
+            "observed": null,
+            "note": "模拟人工确认",
+            "status": "待处理",
+            "created_at": "2026-12-30T10:25:00.000000+08:00"
+          }
+        ]
+      },
+      "historical_tasks": [],
+      "eligible_audits": [
+        {
+          "id": "sfa-demo-audit-2",
+          "source": "原创模拟已确认巡检（非真实照片）",
+          "created_at": "2026-12-30T10:25:00.000000+08:00",
+          "compliance": 75.0
+        }
+      ]
+    },
+    {
+      "id": "sfa-demo-visit-5",
+      "store_id": "sfa-demo-5",
+      "store_name": "星桥便利 · 滨江店",
+      "rep_id": "rep-lin",
+      "rep_name": "林悦（模拟）",
+      "region": "东区（示范）",
+      "date": "2026-12-30",
+      "planned_time": "11:00",
+      "objective": "门店正面货架巡检",
+      "status": "in_progress",
+      "revision": 2,
+      "created_at": "2026-12-30T07:30:00.000000+08:00",
+      "checkin_at": "2026-12-30T11:18:00.000000+08:00",
+      "checkout_at": null,
+      "submitted_at": null,
+      "reviewed_at": null,
+      "audit_id": null,
+      "execution": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "mgr-east",
+          "actor_name": "周主管（模拟）",
+          "at": "2026-12-30T07:30:00.000000+08:00",
+          "details": {
+            "objective": "门店正面货架巡检"
+          }
+        },
+        {
+          "action": "checkin",
+          "actor_id": "rep-lin",
+          "actor_name": "林悦（模拟）",
+          "at": "2026-12-30T11:18:00.000000+08:00",
+          "details": {
+            "method": "manual_self_report",
+            "location_verified": false
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "evidence": null,
+      "historical_tasks": [],
+      "eligible_audits": []
+    },
+    {
+      "id": "sfa-demo-visit-6",
+      "store_id": "sfa-demo-6",
+      "store_name": "星桥便利 · 东岸店",
+      "rep_id": "rep-lin",
+      "rep_name": "林悦（模拟）",
+      "region": "东区（示范）",
+      "date": "2026-12-30",
+      "planned_time": "11:30",
+      "objective": "拜访门店并记录活动线索",
+      "status": "planned",
+      "revision": 1,
+      "created_at": "2026-12-30T07:30:00.000000+08:00",
+      "checkin_at": null,
+      "checkout_at": null,
+      "submitted_at": null,
+      "reviewed_at": null,
+      "audit_id": null,
+      "execution": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "mgr-east",
+          "actor_name": "周主管（模拟）",
+          "at": "2026-12-30T07:30:00.000000+08:00",
+          "details": {
+            "objective": "拜访门店并记录活动线索"
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "evidence": null,
+      "historical_tasks": [],
+      "eligible_audits": []
+    },
+    {
+      "id": "sfa-demo-visit-3",
+      "store_id": "sfa-demo-3",
+      "store_name": "星桥便利 · 虹桥店",
+      "rep_id": "rep-chen",
+      "rep_name": "陈晓（模拟）",
+      "region": "西区（示范）",
+      "date": "2026-12-30",
+      "planned_time": "14:00",
+      "objective": "与店长沟通下期陈列计划",
+      "status": "planned",
+      "revision": 1,
+      "created_at": "2026-12-30T07:30:00.000000+08:00",
+      "checkin_at": null,
+      "checkout_at": null,
+      "submitted_at": null,
+      "reviewed_at": null,
+      "audit_id": null,
+      "execution": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "mgr-west",
+          "actor_name": "王主管（模拟）",
+          "at": "2026-12-30T07:30:00.000000+08:00",
+          "details": {
+            "objective": "与店长沟通下期陈列计划"
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "evidence": null,
+      "historical_tasks": [],
+      "eligible_audits": []
+    },
+    {
+      "id": "sfa-demo-visit-7",
+      "store_id": "sfa-demo-7",
+      "store_name": "星桥便利 · 云桥店",
+      "rep_id": "rep-lin",
+      "rep_name": "林悦（模拟）",
+      "region": "东区（示范）",
+      "date": "2026-12-30",
+      "planned_time": "15:00",
+      "objective": "门店常规巡检",
+      "status": "cancelled",
+      "revision": 2,
+      "created_at": "2026-12-30T07:30:00.000000+08:00",
+      "checkin_at": null,
+      "checkout_at": null,
+      "submitted_at": null,
+      "reviewed_at": null,
+      "audit_id": null,
+      "execution": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "mgr-east",
+          "actor_name": "周主管（模拟）",
+          "at": "2026-12-30T07:30:00.000000+08:00",
+          "details": {
+            "objective": "门店常规巡检"
+          }
+        },
+        {
+          "action": "cancel",
+          "actor_id": "mgr-east",
+          "actor_name": "周主管（模拟）",
+          "at": "2026-12-30T12:20:00.000000+08:00",
+          "details": {
+            "reason": "模拟门店临时调整，取消当日计划。"
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "evidence": null,
+      "historical_tasks": [],
+      "eligible_audits": []
+    }
+  ],
+  "summary": {
+    "planned": 6,
+    "cancelled": 1,
+    "checked_in": 4,
+    "submitted_ever": 3,
+    "approved": 1,
+    "overdue": 1,
+    "awaiting_review": 1,
+    "returned": 1,
+    "in_progress": 1,
+    "coverage_stores": 4,
+    "planned_stores": 6,
+    "visit_rate": 66.7,
+    "acceptance_rate": 16.7,
+    "on_time": 2,
+    "on_time_rate": 50.0,
+    "avg_minutes": 21.3,
+    "duration_count": 3,
+    "linked_tasks": 13,
+    "open_tasks": 12
+  },
+  "recommendations": [
+    {
+      "store_id": "sfa-demo-8",
+      "store_name": "星桥便利 · 明珠店",
+      "score": 18,
+      "open_tasks": 5,
+      "high_tasks": 2,
+      "gaps": 2,
+      "misplaced": 2,
+      "unknown": 1,
+      "latest_confirmed_audit_id": "sfa-demo-prior-8",
+      "latest_confirmed_at": "2026-12-29T09:30:00+08:00",
+      "task_ids": [
+        "sfa-demo-prior-8-2-2",
+        "sfa-demo-prior-8-2-3",
+        "sfa-demo-prior-8-2-4",
+        "sfa-demo-prior-8-2-5",
+        "sfa-demo-prior-8-2-6"
+      ],
+      "reason": "依据最新已确认陈列异常和当前未完成任务（不代表销售或库存）"
+    },
+    {
+      "store_id": "sfa-demo-7",
+      "store_name": "星桥便利 · 云桥店",
+      "score": 2,
+      "open_tasks": 0,
+      "high_tasks": 0,
+      "gaps": 0,
+      "misplaced": 0,
+      "unknown": 0,
+      "latest_confirmed_audit_id": null,
+      "latest_confirmed_at": null,
+      "task_ids": [],
+      "reason": "无已确认巡检，需现场建立基线"
+    },
+    {
+      "store_id": "sfa-demo-9",
+      "store_name": "星桥便利 · 枫林店",
+      "score": 2,
+      "open_tasks": 0,
+      "high_tasks": 0,
+      "gaps": 0,
+      "misplaced": 0,
+      "unknown": 0,
+      "latest_confirmed_audit_id": null,
+      "latest_confirmed_at": null,
+      "task_ids": [],
+      "reason": "无已确认巡检，需现场建立基线"
+    }
+  ],
+  "by_rep": [
+    {
+      "rep_id": "rep-chen",
+      "name": "陈晓（模拟）",
+      "region": "西区（示范）",
+      "planned": 3,
+      "cancelled": 0,
+      "checked_in": 2,
+      "submitted_ever": 2,
+      "approved": 1,
+      "overdue": 0,
+      "awaiting_review": 0,
+      "returned": 1,
+      "in_progress": 0,
+      "coverage_stores": 2,
+      "planned_stores": 3,
+      "visit_rate": 66.7,
+      "acceptance_rate": 33.3,
+      "on_time": 1,
+      "on_time_rate": 50.0,
+      "avg_minutes": 21.0,
+      "duration_count": 2,
+      "linked_tasks": 8,
+      "open_tasks": 7
+    },
+    {
+      "rep_id": "rep-lin",
+      "name": "林悦（模拟）",
+      "region": "东区（示范）",
+      "planned": 3,
+      "cancelled": 1,
+      "checked_in": 2,
+      "submitted_ever": 1,
+      "approved": 0,
+      "overdue": 1,
+      "awaiting_review": 1,
+      "returned": 0,
+      "in_progress": 1,
+      "coverage_stores": 2,
+      "planned_stores": 3,
+      "visit_rate": 66.7,
+      "acceptance_rate": 0.0,
+      "on_time": 1,
+      "on_time_rate": 50.0,
+      "avg_minutes": 22.0,
+      "duration_count": 1,
+      "linked_tasks": 5,
+      "open_tasks": 5
+    }
+  ],
+  "warning": "签到为操作身份的手工声明，不采集 GPS 或验证物理到店；验收为主管工作流模拟，未实现企业认证。整改任务未完成可继续跟踪，拜访验收不等于整改闭环。"
+}

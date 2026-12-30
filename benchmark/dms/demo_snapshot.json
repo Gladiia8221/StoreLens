@@ -1,0 +1,1515 @@
+{
+  "scope": "demo",
+  "as_of": "2026-12-30T13:00:00.000000+08:00",
+  "distributors": [
+    {
+      "id": "dms-demo-dist-001",
+      "code": "HQ-W",
+      "name": "华青商贸（模拟）",
+      "region": "示范西区",
+      "note": "饮料渠道配送",
+      "created_at": "2026-12-29T07:00:00.000000+08:00",
+      "actor_id": "dms-ops",
+      "origin": "synthetic",
+      "metrics": {
+        "assigned_stores": 4,
+        "orders": 4,
+        "non_cancelled_orders": 3,
+        "pending": 1,
+        "confirmed": 1,
+        "shipped": 0,
+        "delivered": 1,
+        "cancelled": 1,
+        "open_orders": 2,
+        "overdue_orders": 0,
+        "shortage_orders": 1,
+        "order_amount_cents": 65150,
+        "delivered_amount_cents": 20100,
+        "delivery_rate": 33.3,
+        "on_hand": 188,
+        "reserved": 37,
+        "available": 151,
+        "low_inventory_lines": 1,
+        "confirmed_stores": 3,
+        "open_shelf_tasks": 12,
+        "visits": 3,
+        "approved_visits": 1
+      }
+    },
+    {
+      "id": "dms-demo-dist-002",
+      "code": "YF-E",
+      "name": "云帆配送（模拟）",
+      "region": "示范东区",
+      "note": "便利店渠道配送",
+      "created_at": "2026-12-29T07:01:00.000000+08:00",
+      "actor_id": "dms-ops",
+      "origin": "synthetic",
+      "metrics": {
+        "assigned_stores": 3,
+        "orders": 3,
+        "non_cancelled_orders": 3,
+        "pending": 1,
+        "confirmed": 1,
+        "shipped": 1,
+        "delivered": 0,
+        "cancelled": 0,
+        "open_orders": 3,
+        "overdue_orders": 1,
+        "shortage_orders": 1,
+        "order_amount_cents": 73000,
+        "delivered_amount_cents": 0,
+        "delivery_rate": 0.0,
+        "on_hand": 115,
+        "reserved": 30,
+        "available": 85,
+        "low_inventory_lines": 0,
+        "confirmed_stores": 1,
+        "open_shelf_tasks": 5,
+        "visits": 3,
+        "approved_visits": 0
+      }
+    }
+  ],
+  "stores": [
+    {
+      "store_id": "sfa-demo-6",
+      "store_name": "星桥便利 · 东岸店",
+      "assignment": {
+        "id": "dms-demo-assign-009",
+        "seq": 7,
+        "store_id": "sfa-demo-6",
+        "store_name": "星桥便利 · 东岸店",
+        "distributor_id": "dms-demo-dist-002",
+        "previous_distributor_id": null,
+        "reason": "原创模拟渠道门店归属",
+        "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+        "actor_id": "dms-ops"
+      },
+      "distributor_name": "云帆配送（模拟）",
+      "confirmed_audit": null,
+      "open_tasks": [],
+      "visits": 1,
+      "approved_visits": 0,
+      "visit_ids": [
+        "sfa-demo-visit-6"
+      ]
+    },
+    {
+      "store_id": "sfa-demo-7",
+      "store_name": "星桥便利 · 云桥店",
+      "assignment": null,
+      "distributor_name": null,
+      "confirmed_audit": null,
+      "open_tasks": [],
+      "visits": 0,
+      "approved_visits": 0,
+      "visit_ids": []
+    },
+    {
+      "store_id": "sfa-demo-2",
+      "store_name": "星桥便利 · 徐汇店",
+      "assignment": {
+        "id": "dms-demo-assign-004",
+        "seq": 2,
+        "store_id": "sfa-demo-2",
+        "store_name": "星桥便利 · 徐汇店",
+        "distributor_id": "dms-demo-dist-001",
+        "previous_distributor_id": null,
+        "reason": "原创模拟渠道门店归属",
+        "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+        "actor_id": "dms-ops"
+      },
+      "distributor_name": "华青商贸（模拟）",
+      "confirmed_audit": {
+        "id": "sfa-demo-audit-2",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "metrics": {
+          "total": 12,
+          "match": 9,
+          "misplaced": 1,
+          "gaps": 1,
+          "confirmed_gaps": 1,
+          "unknown": 1,
+          "reviewed": 12,
+          "observed": 10,
+          "compliance": 75.0,
+          "availability": 83.3,
+          "shares": [
+            {
+              "brand": "Nova",
+              "count": 4,
+              "percent": 36.4
+            },
+            {
+              "brand": "Minta",
+              "count": 2,
+              "percent": 18.2
+            },
+            {
+              "brand": "Rubi",
+              "count": 2,
+              "percent": 18.2
+            },
+            {
+              "brand": "Sunva",
+              "count": 1,
+              "percent": 9.1
+            },
+            {
+              "brand": "Luma",
+              "count": 1,
+              "percent": 9.1
+            },
+            {
+              "brand": "未识别/未确认",
+              "count": 1,
+              "percent": 9.1
+            }
+          ],
+          "share_denominator": 11
+        },
+        "at": "2026-12-30T10:44:00.000000+08:00"
+      },
+      "open_tasks": [
+        {
+          "id": "sfa-demo-audit-2-2-4",
+          "audit_id": "sfa-demo-audit-2",
+          "priority": "高",
+          "title": "补货复核",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-2-2-5",
+          "audit_id": "sfa-demo-audit-2",
+          "priority": "中",
+          "title": "恢复标准陈列",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-2-2-6",
+          "audit_id": "sfa-demo-audit-2",
+          "priority": "中",
+          "title": "现场重新确认",
+          "status": "待处理"
+        }
+      ],
+      "visits": 1,
+      "approved_visits": 0,
+      "visit_ids": [
+        "sfa-demo-visit-2"
+      ]
+    },
+    {
+      "store_id": "sfa-demo-8",
+      "store_name": "星桥便利 · 明珠店",
+      "assignment": {
+        "id": "dms-demo-assign-006",
+        "seq": 4,
+        "store_id": "sfa-demo-8",
+        "store_name": "星桥便利 · 明珠店",
+        "distributor_id": "dms-demo-dist-001",
+        "previous_distributor_id": null,
+        "reason": "原创模拟渠道门店归属",
+        "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+        "actor_id": "dms-ops"
+      },
+      "distributor_name": "华青商贸（模拟）",
+      "confirmed_audit": {
+        "id": "sfa-demo-prior-8",
+        "source": "原创模拟历史已确认巡检",
+        "metrics": {
+          "total": 12,
+          "match": 7,
+          "misplaced": 2,
+          "gaps": 2,
+          "confirmed_gaps": 2,
+          "unknown": 1,
+          "reviewed": 12,
+          "observed": 9,
+          "compliance": 58.3,
+          "availability": 75.0,
+          "shares": [
+            {
+              "brand": "Nova",
+              "count": 4,
+              "percent": 40.0
+            },
+            {
+              "brand": "Minta",
+              "count": 2,
+              "percent": 20.0
+            },
+            {
+              "brand": "Rubi",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Sunva",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Luma",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "未识别/未确认",
+              "count": 1,
+              "percent": 10.0
+            }
+          ],
+          "share_denominator": 10
+        },
+        "at": "2026-12-29T09:30:00+08:00"
+      },
+      "open_tasks": [
+        {
+          "id": "sfa-demo-prior-8-2-2",
+          "audit_id": "sfa-demo-prior-8",
+          "priority": "高",
+          "title": "补货复核",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-prior-8-2-3",
+          "audit_id": "sfa-demo-prior-8",
+          "priority": "中",
+          "title": "恢复标准陈列",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-prior-8-2-4",
+          "audit_id": "sfa-demo-prior-8",
+          "priority": "中",
+          "title": "现场重新确认",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-prior-8-2-5",
+          "audit_id": "sfa-demo-prior-8",
+          "priority": "高",
+          "title": "补货复核",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-prior-8-2-6",
+          "audit_id": "sfa-demo-prior-8",
+          "priority": "中",
+          "title": "恢复标准陈列",
+          "status": "待处理"
+        }
+      ],
+      "visits": 0,
+      "approved_visits": 0,
+      "visit_ids": []
+    },
+    {
+      "store_id": "sfa-demo-9",
+      "store_name": "星桥便利 · 枫林店",
+      "assignment": null,
+      "distributor_name": null,
+      "confirmed_audit": null,
+      "open_tasks": [],
+      "visits": 0,
+      "approved_visits": 0,
+      "visit_ids": []
+    },
+    {
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "assignment": {
+        "id": "dms-demo-assign-003",
+        "seq": 1,
+        "store_id": "sfa-demo-1",
+        "store_name": "星桥便利 · 湖滨店",
+        "distributor_id": "dms-demo-dist-001",
+        "previous_distributor_id": null,
+        "reason": "原创模拟渠道门店归属",
+        "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+        "actor_id": "dms-ops"
+      },
+      "distributor_name": "华青商贸（模拟）",
+      "confirmed_audit": {
+        "id": "sfa-demo-audit-1",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "metrics": {
+          "total": 12,
+          "match": 7,
+          "misplaced": 2,
+          "gaps": 2,
+          "confirmed_gaps": 2,
+          "unknown": 1,
+          "reviewed": 12,
+          "observed": 9,
+          "compliance": 58.3,
+          "availability": 75.0,
+          "shares": [
+            {
+              "brand": "Nova",
+              "count": 4,
+              "percent": 40.0
+            },
+            {
+              "brand": "Minta",
+              "count": 2,
+              "percent": 20.0
+            },
+            {
+              "brand": "Rubi",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Sunva",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Luma",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "未识别/未确认",
+              "count": 1,
+              "percent": 10.0
+            }
+          ],
+          "share_denominator": 10
+        },
+        "at": "2026-12-30T08:56:00.000000+08:00"
+      },
+      "open_tasks": [
+        {
+          "id": "sfa-demo-audit-1-2-3",
+          "audit_id": "sfa-demo-audit-1",
+          "priority": "中",
+          "title": "恢复标准陈列",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-1-2-4",
+          "audit_id": "sfa-demo-audit-1",
+          "priority": "中",
+          "title": "现场重新确认",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-1-2-5",
+          "audit_id": "sfa-demo-audit-1",
+          "priority": "高",
+          "title": "补货复核",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-1-2-6",
+          "audit_id": "sfa-demo-audit-1",
+          "priority": "中",
+          "title": "恢复标准陈列",
+          "status": "待处理"
+        }
+      ],
+      "visits": 1,
+      "approved_visits": 1,
+      "visit_ids": [
+        "sfa-demo-visit-1"
+      ]
+    },
+    {
+      "store_id": "sfa-demo-5",
+      "store_name": "星桥便利 · 滨江店",
+      "assignment": {
+        "id": "dms-demo-assign-008",
+        "seq": 6,
+        "store_id": "sfa-demo-5",
+        "store_name": "星桥便利 · 滨江店",
+        "distributor_id": "dms-demo-dist-002",
+        "previous_distributor_id": null,
+        "reason": "原创模拟渠道门店归属",
+        "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+        "actor_id": "dms-ops"
+      },
+      "distributor_name": "云帆配送（模拟）",
+      "confirmed_audit": null,
+      "open_tasks": [],
+      "visits": 1,
+      "approved_visits": 0,
+      "visit_ids": [
+        "sfa-demo-visit-5"
+      ]
+    },
+    {
+      "store_id": "sfa-demo-3",
+      "store_name": "星桥便利 · 虹桥店",
+      "assignment": {
+        "id": "dms-demo-assign-005",
+        "seq": 3,
+        "store_id": "sfa-demo-3",
+        "store_name": "星桥便利 · 虹桥店",
+        "distributor_id": "dms-demo-dist-001",
+        "previous_distributor_id": null,
+        "reason": "原创模拟渠道门店归属",
+        "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+        "actor_id": "dms-ops"
+      },
+      "distributor_name": "华青商贸（模拟）",
+      "confirmed_audit": null,
+      "open_tasks": [],
+      "visits": 1,
+      "approved_visits": 0,
+      "visit_ids": [
+        "sfa-demo-visit-3"
+      ]
+    },
+    {
+      "store_id": "sfa-demo-4",
+      "store_name": "星桥便利 · 规格验证店",
+      "assignment": {
+        "id": "dms-demo-assign-007",
+        "seq": 5,
+        "store_id": "sfa-demo-4",
+        "store_name": "星桥便利 · 规格验证店",
+        "distributor_id": "dms-demo-dist-002",
+        "previous_distributor_id": null,
+        "reason": "原创模拟渠道门店归属",
+        "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+        "actor_id": "dms-ops"
+      },
+      "distributor_name": "云帆配送（模拟）",
+      "confirmed_audit": {
+        "id": "sfa-demo-audit-4",
+        "source": "原创模拟已确认巡检（非真实照片）",
+        "metrics": {
+          "total": 12,
+          "match": 7,
+          "misplaced": 2,
+          "gaps": 2,
+          "confirmed_gaps": 2,
+          "unknown": 1,
+          "reviewed": 12,
+          "observed": 9,
+          "compliance": 58.3,
+          "availability": 75.0,
+          "shares": [
+            {
+              "brand": "Nova",
+              "count": 4,
+              "percent": 40.0
+            },
+            {
+              "brand": "Minta",
+              "count": 2,
+              "percent": 20.0
+            },
+            {
+              "brand": "Rubi",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Sunva",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "Luma",
+              "count": 1,
+              "percent": 10.0
+            },
+            {
+              "brand": "未识别/未确认",
+              "count": 1,
+              "percent": 10.0
+            }
+          ],
+          "share_denominator": 10
+        },
+        "at": "2026-12-30T09:19:00.000000+08:00"
+      },
+      "open_tasks": [
+        {
+          "id": "sfa-demo-audit-4-2-2",
+          "audit_id": "sfa-demo-audit-4",
+          "priority": "高",
+          "title": "补货复核",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-4-2-3",
+          "audit_id": "sfa-demo-audit-4",
+          "priority": "中",
+          "title": "恢复标准陈列",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-4-2-4",
+          "audit_id": "sfa-demo-audit-4",
+          "priority": "中",
+          "title": "现场重新确认",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-4-2-5",
+          "audit_id": "sfa-demo-audit-4",
+          "priority": "高",
+          "title": "补货复核",
+          "status": "待处理"
+        },
+        {
+          "id": "sfa-demo-audit-4-2-6",
+          "audit_id": "sfa-demo-audit-4",
+          "priority": "中",
+          "title": "恢复标准陈列",
+          "status": "待处理"
+        }
+      ],
+      "visits": 1,
+      "approved_visits": 0,
+      "visit_ids": [
+        "sfa-demo-visit-4"
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "dms-demo-assign-009",
+      "seq": 7,
+      "store_id": "sfa-demo-6",
+      "store_name": "星桥便利 · 东岸店",
+      "distributor_id": "dms-demo-dist-002",
+      "previous_distributor_id": null,
+      "reason": "原创模拟渠道门店归属",
+      "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+      "actor_id": "dms-ops"
+    },
+    {
+      "id": "dms-demo-assign-008",
+      "seq": 6,
+      "store_id": "sfa-demo-5",
+      "store_name": "星桥便利 · 滨江店",
+      "distributor_id": "dms-demo-dist-002",
+      "previous_distributor_id": null,
+      "reason": "原创模拟渠道门店归属",
+      "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+      "actor_id": "dms-ops"
+    },
+    {
+      "id": "dms-demo-assign-007",
+      "seq": 5,
+      "store_id": "sfa-demo-4",
+      "store_name": "星桥便利 · 规格验证店",
+      "distributor_id": "dms-demo-dist-002",
+      "previous_distributor_id": null,
+      "reason": "原创模拟渠道门店归属",
+      "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+      "actor_id": "dms-ops"
+    },
+    {
+      "id": "dms-demo-assign-006",
+      "seq": 4,
+      "store_id": "sfa-demo-8",
+      "store_name": "星桥便利 · 明珠店",
+      "distributor_id": "dms-demo-dist-001",
+      "previous_distributor_id": null,
+      "reason": "原创模拟渠道门店归属",
+      "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+      "actor_id": "dms-ops"
+    },
+    {
+      "id": "dms-demo-assign-005",
+      "seq": 3,
+      "store_id": "sfa-demo-3",
+      "store_name": "星桥便利 · 虹桥店",
+      "distributor_id": "dms-demo-dist-001",
+      "previous_distributor_id": null,
+      "reason": "原创模拟渠道门店归属",
+      "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+      "actor_id": "dms-ops"
+    },
+    {
+      "id": "dms-demo-assign-004",
+      "seq": 2,
+      "store_id": "sfa-demo-2",
+      "store_name": "星桥便利 · 徐汇店",
+      "distributor_id": "dms-demo-dist-001",
+      "previous_distributor_id": null,
+      "reason": "原创模拟渠道门店归属",
+      "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+      "actor_id": "dms-ops"
+    },
+    {
+      "id": "dms-demo-assign-003",
+      "seq": 1,
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "distributor_id": "dms-demo-dist-001",
+      "previous_distributor_id": null,
+      "reason": "原创模拟渠道门店归属",
+      "assigned_at": "2026-12-29T07:05:00.000000+08:00",
+      "actor_id": "dms-ops"
+    }
+  ],
+  "inventory": [
+    {
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "sku": "MINTA-330",
+      "name": "薄荷气泡水 330ml",
+      "on_hand": 68,
+      "reserved": 0,
+      "available": 68
+    },
+    {
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "sku": "NOVA-330",
+      "name": "NOVA 经典可乐 330ml",
+      "on_hand": 90,
+      "reserved": 25,
+      "available": 65
+    },
+    {
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "sku": "NOVA-ENERGY-330",
+      "name": "NOVA 能量饮料 330ml",
+      "on_hand": 30,
+      "reserved": 12,
+      "available": 18
+    },
+    {
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "sku": "NOVA-330",
+      "name": "NOVA 经典可乐 330ml",
+      "on_hand": 50,
+      "reserved": 0,
+      "available": 50
+    },
+    {
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "sku": "SUNVA-330",
+      "name": "橙味汽水 330ml",
+      "on_hand": 65,
+      "reserved": 30,
+      "available": 35
+    }
+  ],
+  "orders": [
+    {
+      "id": "dms-demo-order-030",
+      "reference": "SO-1230-06",
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "store_id": "sfa-demo-5",
+      "store_name": "星桥便利 · 滨江店",
+      "assignment_id": "dms-demo-assign-008",
+      "due_date": "2026-12-30",
+      "lines": [
+        {
+          "sku": "SUNVA-330",
+          "name": "橙味汽水 330ml",
+          "quantity": 30,
+          "unit_price_cents": 500,
+          "amount_cents": 15000
+        }
+      ],
+      "quantity": 30,
+      "amount_cents": 15000,
+      "status": "confirmed",
+      "revision": 2,
+      "created_at": "2026-12-30T10:34:00.000000+08:00",
+      "confirmed_at": "2026-12-30T10:35:00.000000+08:00",
+      "shipped_at": null,
+      "delivered_at": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "store:sfa-demo-5",
+          "at": "2026-12-30T10:34:00.000000+08:00",
+          "note": "原创模拟订货申请",
+          "reference": "SO-1230-06"
+        },
+        {
+          "action": "confirm",
+          "actor_id": "warehouse:dms-demo-dist-002",
+          "at": "2026-12-30T10:35:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SO-1230-06"
+        }
+      ],
+      "origin": "synthetic",
+      "shortages": [],
+      "overdue": false
+    },
+    {
+      "id": "dms-demo-order-027",
+      "reference": "SO-1230-05",
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "store_id": "sfa-demo-4",
+      "store_name": "星桥便利 · 规格验证店",
+      "assignment_id": "dms-demo-assign-007",
+      "due_date": "2026-12-30",
+      "lines": [
+        {
+          "sku": "NOVA-330",
+          "name": "NOVA 经典可乐 330ml",
+          "quantity": 40,
+          "unit_price_cents": 450,
+          "amount_cents": 18000
+        }
+      ],
+      "quantity": 40,
+      "amount_cents": 18000,
+      "status": "shipped",
+      "revision": 3,
+      "created_at": "2026-12-30T09:30:00.000000+08:00",
+      "confirmed_at": "2026-12-30T09:31:00.000000+08:00",
+      "shipped_at": "2026-12-30T09:32:00.000000+08:00",
+      "delivered_at": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "store:sfa-demo-4",
+          "at": "2026-12-30T09:30:00.000000+08:00",
+          "note": "原创模拟订货申请",
+          "reference": "SO-1230-05"
+        },
+        {
+          "action": "confirm",
+          "actor_id": "warehouse:dms-demo-dist-002",
+          "at": "2026-12-30T09:31:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SO-1230-05"
+        },
+        {
+          "action": "ship",
+          "actor_id": "warehouse:dms-demo-dist-002",
+          "at": "2026-12-30T09:32:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SHIP-05"
+        }
+      ],
+      "origin": "synthetic",
+      "shortages": [],
+      "overdue": false
+    },
+    {
+      "id": "dms-demo-order-024",
+      "reference": "SO-1230-04",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "store_id": "sfa-demo-3",
+      "store_name": "星桥便利 · 虹桥店",
+      "assignment_id": "dms-demo-assign-005",
+      "due_date": "2026-12-30",
+      "lines": [
+        {
+          "sku": "MINTA-330",
+          "name": "薄荷气泡水 330ml",
+          "quantity": 10,
+          "unit_price_cents": 550,
+          "amount_cents": 5500
+        }
+      ],
+      "quantity": 10,
+      "amount_cents": 5500,
+      "status": "cancelled",
+      "revision": 3,
+      "created_at": "2026-12-30T09:26:00.000000+08:00",
+      "confirmed_at": "2026-12-30T09:27:00.000000+08:00",
+      "shipped_at": null,
+      "delivered_at": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "store:sfa-demo-3",
+          "at": "2026-12-30T09:26:00.000000+08:00",
+          "note": "原创模拟订货申请",
+          "reference": "SO-1230-04"
+        },
+        {
+          "action": "confirm",
+          "actor_id": "warehouse:dms-demo-dist-001",
+          "at": "2026-12-30T09:27:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SO-1230-04"
+        },
+        {
+          "action": "cancel",
+          "actor_id": "store:sfa-demo-3",
+          "at": "2026-12-30T09:28:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SO-1230-04"
+        }
+      ],
+      "origin": "synthetic",
+      "shortages": [],
+      "overdue": false
+    },
+    {
+      "id": "dms-demo-order-023",
+      "reference": "SO-1230-03",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "store_id": "sfa-demo-8",
+      "store_name": "星桥便利 · 明珠店",
+      "assignment_id": "dms-demo-assign-006",
+      "due_date": "2026-12-30",
+      "lines": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "name": "NOVA 能量饮料 330ml",
+          "quantity": 40,
+          "unit_price_cents": 650,
+          "amount_cents": 26000
+        }
+      ],
+      "quantity": 40,
+      "amount_cents": 26000,
+      "status": "pending",
+      "revision": 1,
+      "created_at": "2026-12-30T08:22:00.000000+08:00",
+      "confirmed_at": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "store:sfa-demo-8",
+          "at": "2026-12-30T08:22:00.000000+08:00",
+          "note": "原创模拟订货申请",
+          "reference": "SO-1230-03"
+        }
+      ],
+      "origin": "synthetic",
+      "shortages": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "requested": 40,
+          "available": 18,
+          "missing": 22,
+          "ledger_exists": true
+        }
+      ],
+      "overdue": false
+    },
+    {
+      "id": "dms-demo-order-020",
+      "reference": "SO-1230-02",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "store_id": "sfa-demo-2",
+      "store_name": "星桥便利 · 徐汇店",
+      "assignment_id": "dms-demo-assign-004",
+      "due_date": "2026-12-30",
+      "lines": [
+        {
+          "sku": "NOVA-330",
+          "name": "NOVA 经典可乐 330ml",
+          "quantity": 25,
+          "unit_price_cents": 450,
+          "amount_cents": 11250
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "name": "NOVA 能量饮料 330ml",
+          "quantity": 12,
+          "unit_price_cents": 650,
+          "amount_cents": 7800
+        }
+      ],
+      "quantity": 37,
+      "amount_cents": 19050,
+      "status": "confirmed",
+      "revision": 2,
+      "created_at": "2026-12-30T08:18:00.000000+08:00",
+      "confirmed_at": "2026-12-30T08:19:00.000000+08:00",
+      "shipped_at": null,
+      "delivered_at": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "store:sfa-demo-2",
+          "at": "2026-12-30T08:18:00.000000+08:00",
+          "note": "原创模拟订货申请",
+          "reference": "SO-1230-02"
+        },
+        {
+          "action": "confirm",
+          "actor_id": "warehouse:dms-demo-dist-001",
+          "at": "2026-12-30T08:19:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SO-1230-02"
+        }
+      ],
+      "origin": "synthetic",
+      "shortages": [],
+      "overdue": false
+    },
+    {
+      "id": "dms-demo-order-015",
+      "reference": "SO-1230-01",
+      "distributor_id": "dms-demo-dist-001",
+      "distributor_name": "华青商贸（模拟）",
+      "store_id": "sfa-demo-1",
+      "store_name": "星桥便利 · 湖滨店",
+      "assignment_id": "dms-demo-assign-003",
+      "due_date": "2026-12-30",
+      "lines": [
+        {
+          "sku": "NOVA-330",
+          "name": "NOVA 经典可乐 330ml",
+          "quantity": 30,
+          "unit_price_cents": 450,
+          "amount_cents": 13500
+        },
+        {
+          "sku": "MINTA-330",
+          "name": "薄荷气泡水 330ml",
+          "quantity": 12,
+          "unit_price_cents": 550,
+          "amount_cents": 6600
+        }
+      ],
+      "quantity": 42,
+      "amount_cents": 20100,
+      "status": "delivered",
+      "revision": 4,
+      "created_at": "2026-12-30T07:14:00.000000+08:00",
+      "confirmed_at": "2026-12-30T07:15:00.000000+08:00",
+      "shipped_at": "2026-12-30T07:16:00.000000+08:00",
+      "delivered_at": "2026-12-30T07:17:00.000000+08:00",
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "store:sfa-demo-1",
+          "at": "2026-12-30T07:14:00.000000+08:00",
+          "note": "原创模拟订货申请",
+          "reference": "SO-1230-01"
+        },
+        {
+          "action": "confirm",
+          "actor_id": "warehouse:dms-demo-dist-001",
+          "at": "2026-12-30T07:15:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SO-1230-01"
+        },
+        {
+          "action": "ship",
+          "actor_id": "warehouse:dms-demo-dist-001",
+          "at": "2026-12-30T07:16:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "SHIP-01"
+        },
+        {
+          "action": "deliver",
+          "actor_id": "store:sfa-demo-1",
+          "at": "2026-12-30T07:17:00.000000+08:00",
+          "note": "原创模拟订单操作凭证",
+          "reference": "REC-01"
+        }
+      ],
+      "origin": "synthetic",
+      "shortages": [],
+      "overdue": false
+    },
+    {
+      "id": "dms-demo-order-032",
+      "reference": "SO-1230-07",
+      "distributor_id": "dms-demo-dist-002",
+      "distributor_name": "云帆配送（模拟）",
+      "store_id": "sfa-demo-6",
+      "store_name": "星桥便利 · 东岸店",
+      "assignment_id": "dms-demo-assign-009",
+      "due_date": "2026-12-29",
+      "lines": [
+        {
+          "sku": "SUNVA-330",
+          "name": "橙味汽水 330ml",
+          "quantity": 80,
+          "unit_price_cents": 500,
+          "amount_cents": 40000
+        }
+      ],
+      "quantity": 80,
+      "amount_cents": 40000,
+      "status": "pending",
+      "revision": 1,
+      "created_at": "2026-12-29T09:00:00.000000+08:00",
+      "confirmed_at": null,
+      "shipped_at": null,
+      "delivered_at": null,
+      "history": [
+        {
+          "action": "create",
+          "actor_id": "store:sfa-demo-6",
+          "at": "2026-12-29T09:00:00.000000+08:00",
+          "note": "原创模拟订货申请",
+          "reference": "SO-1230-07"
+        }
+      ],
+      "origin": "synthetic",
+      "shortages": [
+        {
+          "sku": "SUNVA-330",
+          "requested": 80,
+          "available": 35,
+          "missing": 45,
+          "ledger_exists": true
+        }
+      ],
+      "overdue": true
+    }
+  ],
+  "ledger": [
+    {
+      "id": "dms-demo-move-031",
+      "seq": 16,
+      "distributor_id": "dms-demo-dist-002",
+      "sku": "SUNVA-330",
+      "kind": "reserve",
+      "delta_on_hand": 0,
+      "delta_reserved": 30,
+      "before": {
+        "on_hand": 65,
+        "reserved": 0,
+        "available": 65
+      },
+      "after": {
+        "on_hand": 65,
+        "reserved": 30,
+        "available": 35
+      },
+      "actor_id": "warehouse:dms-demo-dist-002",
+      "reference": "SO-1230-06",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-030",
+      "at": "2026-12-30T10:35:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-029",
+      "seq": 15,
+      "distributor_id": "dms-demo-dist-002",
+      "sku": "NOVA-330",
+      "kind": "ship",
+      "delta_on_hand": -40,
+      "delta_reserved": -40,
+      "before": {
+        "on_hand": 90,
+        "reserved": 40,
+        "available": 50
+      },
+      "after": {
+        "on_hand": 50,
+        "reserved": 0,
+        "available": 50
+      },
+      "actor_id": "warehouse:dms-demo-dist-002",
+      "reference": "SHIP-05",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-027",
+      "at": "2026-12-30T09:32:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-028",
+      "seq": 14,
+      "distributor_id": "dms-demo-dist-002",
+      "sku": "NOVA-330",
+      "kind": "reserve",
+      "delta_on_hand": 0,
+      "delta_reserved": 40,
+      "before": {
+        "on_hand": 90,
+        "reserved": 0,
+        "available": 90
+      },
+      "after": {
+        "on_hand": 90,
+        "reserved": 40,
+        "available": 50
+      },
+      "actor_id": "warehouse:dms-demo-dist-002",
+      "reference": "SO-1230-05",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-027",
+      "at": "2026-12-30T09:31:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-026",
+      "seq": 13,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "MINTA-330",
+      "kind": "release",
+      "delta_on_hand": 0,
+      "delta_reserved": -10,
+      "before": {
+        "on_hand": 68,
+        "reserved": 10,
+        "available": 58
+      },
+      "after": {
+        "on_hand": 68,
+        "reserved": 0,
+        "available": 68
+      },
+      "actor_id": "store:sfa-demo-3",
+      "reference": "SO-1230-04",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-024",
+      "at": "2026-12-30T09:28:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-025",
+      "seq": 12,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "MINTA-330",
+      "kind": "reserve",
+      "delta_on_hand": 0,
+      "delta_reserved": 10,
+      "before": {
+        "on_hand": 68,
+        "reserved": 0,
+        "available": 68
+      },
+      "after": {
+        "on_hand": 68,
+        "reserved": 10,
+        "available": 58
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "SO-1230-04",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-024",
+      "at": "2026-12-30T09:27:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-022",
+      "seq": 11,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "NOVA-ENERGY-330",
+      "kind": "reserve",
+      "delta_on_hand": 0,
+      "delta_reserved": 12,
+      "before": {
+        "on_hand": 30,
+        "reserved": 0,
+        "available": 30
+      },
+      "after": {
+        "on_hand": 30,
+        "reserved": 12,
+        "available": 18
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "SO-1230-02",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-020",
+      "at": "2026-12-30T08:19:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-021",
+      "seq": 10,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "NOVA-330",
+      "kind": "reserve",
+      "delta_on_hand": 0,
+      "delta_reserved": 25,
+      "before": {
+        "on_hand": 90,
+        "reserved": 0,
+        "available": 90
+      },
+      "after": {
+        "on_hand": 90,
+        "reserved": 25,
+        "available": 65
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "SO-1230-02",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-020",
+      "at": "2026-12-30T08:19:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-019",
+      "seq": 9,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "MINTA-330",
+      "kind": "ship",
+      "delta_on_hand": -12,
+      "delta_reserved": -12,
+      "before": {
+        "on_hand": 80,
+        "reserved": 12,
+        "available": 68
+      },
+      "after": {
+        "on_hand": 68,
+        "reserved": 0,
+        "available": 68
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "SHIP-01",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-015",
+      "at": "2026-12-30T07:16:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-018",
+      "seq": 8,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "NOVA-330",
+      "kind": "ship",
+      "delta_on_hand": -30,
+      "delta_reserved": -30,
+      "before": {
+        "on_hand": 120,
+        "reserved": 30,
+        "available": 90
+      },
+      "after": {
+        "on_hand": 90,
+        "reserved": 0,
+        "available": 90
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "SHIP-01",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-015",
+      "at": "2026-12-30T07:16:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-017",
+      "seq": 7,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "MINTA-330",
+      "kind": "reserve",
+      "delta_on_hand": 0,
+      "delta_reserved": 12,
+      "before": {
+        "on_hand": 80,
+        "reserved": 0,
+        "available": 80
+      },
+      "after": {
+        "on_hand": 80,
+        "reserved": 12,
+        "available": 68
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "SO-1230-01",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-015",
+      "at": "2026-12-30T07:15:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-016",
+      "seq": 6,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "NOVA-330",
+      "kind": "reserve",
+      "delta_on_hand": 0,
+      "delta_reserved": 30,
+      "before": {
+        "on_hand": 120,
+        "reserved": 0,
+        "available": 120
+      },
+      "after": {
+        "on_hand": 120,
+        "reserved": 30,
+        "available": 90
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "SO-1230-01",
+      "note": "原创模拟订单操作凭证",
+      "order_id": "dms-demo-order-015",
+      "at": "2026-12-30T07:15:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-014",
+      "seq": 5,
+      "distributor_id": "dms-demo-dist-002",
+      "sku": "SUNVA-330",
+      "kind": "receipt",
+      "delta_on_hand": 65,
+      "delta_reserved": 0,
+      "before": {
+        "on_hand": 0,
+        "reserved": 0,
+        "available": 0
+      },
+      "after": {
+        "on_hand": 65,
+        "reserved": 0,
+        "available": 65
+      },
+      "actor_id": "warehouse:dms-demo-dist-002",
+      "reference": "IN-1229-5",
+      "note": "原创模拟经销商入库记录",
+      "order_id": null,
+      "at": "2026-12-29T08:00:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-013",
+      "seq": 4,
+      "distributor_id": "dms-demo-dist-002",
+      "sku": "NOVA-330",
+      "kind": "receipt",
+      "delta_on_hand": 90,
+      "delta_reserved": 0,
+      "before": {
+        "on_hand": 0,
+        "reserved": 0,
+        "available": 0
+      },
+      "after": {
+        "on_hand": 90,
+        "reserved": 0,
+        "available": 90
+      },
+      "actor_id": "warehouse:dms-demo-dist-002",
+      "reference": "IN-1229-4",
+      "note": "原创模拟经销商入库记录",
+      "order_id": null,
+      "at": "2026-12-29T08:00:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-012",
+      "seq": 3,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "NOVA-ENERGY-330",
+      "kind": "receipt",
+      "delta_on_hand": 30,
+      "delta_reserved": 0,
+      "before": {
+        "on_hand": 0,
+        "reserved": 0,
+        "available": 0
+      },
+      "after": {
+        "on_hand": 30,
+        "reserved": 0,
+        "available": 30
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "IN-1229-3",
+      "note": "原创模拟经销商入库记录",
+      "order_id": null,
+      "at": "2026-12-29T08:00:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-011",
+      "seq": 2,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "MINTA-330",
+      "kind": "receipt",
+      "delta_on_hand": 80,
+      "delta_reserved": 0,
+      "before": {
+        "on_hand": 0,
+        "reserved": 0,
+        "available": 0
+      },
+      "after": {
+        "on_hand": 80,
+        "reserved": 0,
+        "available": 80
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "IN-1229-2",
+      "note": "原创模拟经销商入库记录",
+      "order_id": null,
+      "at": "2026-12-29T08:00:00.000000+08:00"
+    },
+    {
+      "id": "dms-demo-move-010",
+      "seq": 1,
+      "distributor_id": "dms-demo-dist-001",
+      "sku": "NOVA-330",
+      "kind": "receipt",
+      "delta_on_hand": 120,
+      "delta_reserved": 0,
+      "before": {
+        "on_hand": 0,
+        "reserved": 0,
+        "available": 0
+      },
+      "after": {
+        "on_hand": 120,
+        "reserved": 0,
+        "available": 120
+      },
+      "actor_id": "warehouse:dms-demo-dist-001",
+      "reference": "IN-1229-1",
+      "note": "原创模拟经销商入库记录",
+      "order_id": null,
+      "at": "2026-12-29T08:00:00.000000+08:00"
+    }
+  ],
+  "products": [
+    {
+      "sku": "MINTA-330",
+      "name": "薄荷气泡水 330ml"
+    },
+    {
+      "sku": "NOVA-330",
+      "name": "NOVA 经典可乐 330ml"
+    },
+    {
+      "sku": "SUNVA-330",
+      "name": "橙味汽水 330ml"
+    },
+    {
+      "sku": "LUMA-330",
+      "name": "葡萄气泡水 330ml"
+    },
+    {
+      "sku": "RUBI-330",
+      "name": "莓果苏打 330ml"
+    },
+    {
+      "sku": "NOVA-ENERGY-330",
+      "name": "NOVA 能量饮料 330ml"
+    }
+  ],
+  "summary": {
+    "distributors": 2,
+    "unassigned_stores": 2,
+    "assigned_stores": 7,
+    "orders": 7,
+    "non_cancelled_orders": 6,
+    "pending": 2,
+    "confirmed": 2,
+    "shipped": 1,
+    "delivered": 1,
+    "cancelled": 1,
+    "open_orders": 5,
+    "overdue_orders": 1,
+    "shortage_orders": 2,
+    "order_amount_cents": 138150,
+    "delivered_amount_cents": 20100,
+    "delivery_rate": 16.7,
+    "on_hand": 303,
+    "reserved": 67,
+    "available": 236,
+    "low_inventory_lines": 1,
+    "confirmed_stores": 4,
+    "open_shelf_tasks": 17,
+    "visits": 6,
+    "approved_visits": 1
+  },
+  "reconciliation": {
+    "ok": true,
+    "movements_checked": 16,
+    "balance_lines": 5,
+    "issues": []
+  },
+  "warning": "经销商库存由手工业务流水计算，不代表实际物理库存或门店库存；订单金额是申请价×件数，不是收入、GMV或回款。订单签收为人员自报。门店证据仅按当前归属生效后确认的巡检与拜访汇总，订单按历史归属保留。"
+}

@@ -1,0 +1,13 @@
+{
+  "phase": "plan",
+  "question": "查看最近7天尚未处理的整改任务，优先哪些门店？",
+  "as_of": "2026-12-30",
+  "scope": "demo",
+  "tools": [
+    "store_ranking",
+    "task_summary",
+    "audit_detail",
+    "catalog_lookup",
+    "knowledge_search"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "text": "{\"observations\":[{\"row\":1,\"col\":1,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 SUNVA，330ml\"},{\"row\":1,\"col\":2,\"observation\":\"visible\",\"observed\":\"NOVA-ENERGY-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 NOVA，ENERGY SPARKLING DRINK，330ml\"},{\"row\":1,\"col\":3,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":1,\"col\":4,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 MINTA，330ml\"},{\"row\":1,\"col\":5,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 RUBI，330ml\"},{\"row\":1,\"col\":6,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 LUMA，330ml\"},{\"row\":2,\"col\":1,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 LUMA，330ml\"},{\"row\":2,\"col\":2,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":2,\"col\":3,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 MINTA，330ml\"},{\"row\":2,\"col\":4,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":2,\"col\":5,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 SUNVA，330ml\"},{\"row\":2,\"col\":6,\"observation\":\"visible\",\"observed\":\"NOVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为 NOVA，330ml\"}]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0003072",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 512,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 9.209,
+    "prompt_price": "0.0056357",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 37571,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 3.354,
+    "time_to_generate": 5.855,
+    "total_price": "0.0059429",
+    "total_tokens": 38083
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "observations": [
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识，正面为 SUNVA，330ml",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "reason": "清楚辨识，正面为 NOVA，ENERGY SPARKLING DRINK，330ml",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清楚辨识，正面为 MINTA，330ml",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清楚辨识，正面为 RUBI，330ml",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清楚辨识，正面为 LUMA，330ml",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清楚辨识，正面为 LUMA，330ml",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清楚辨识，正面为 MINTA，330ml",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识，正面为 SUNVA，330ml",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "visible",
+        "observed": "NOVA-330",
+        "reason": "清楚辨识，正面为 NOVA，330ml",
+        "row": 2,
+        "score": 1
+      }
+    ]
+  }
+}

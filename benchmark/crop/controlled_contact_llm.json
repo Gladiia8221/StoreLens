@@ -1,0 +1,121 @@
+{
+  "text": "{\"observations\":[{\"row\":1,\"col\":1,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 RUBI\"},{\"row\":1,\"col\":2,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"明显为空\"},{\"row\":1,\"col\":3,\"observation\":\"visible\",\"observed\":\"NOVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 NOVA\"},{\"row\":1,\"col\":4,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 MINTA\"},{\"row\":1,\"col\":5,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 SUNVA\"},{\"row\":1,\"col\":6,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"明显为空\"},{\"row\":2,\"col\":1,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 LUMA\"},{\"row\":2,\"col\":2,\"observation\":\"visible\",\"observed\":\"NOVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 NOVA\"},{\"row\":2,\"col\":3,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"明显为空\"},{\"row\":2,\"col\":4,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 RUBI\"},{\"row\":2,\"col\":5,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 MINTA\"},{\"row\":2,\"col\":6,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面 SUNVA\"}]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0002706",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 451,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 5.435,
+    "prompt_price": "0.0056256",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 37504,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 2.066,
+    "time_to_generate": 3.369,
+    "total_price": "0.0058962",
+    "total_tokens": 37955
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "observations": [
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清楚辨识，正面 RUBI",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "empty",
+        "observed": null,
+        "reason": "明显为空",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "visible",
+        "observed": "NOVA-330",
+        "reason": "清楚辨识，正面 NOVA",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清楚辨识，正面 MINTA",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识，正面 SUNVA",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "empty",
+        "observed": null,
+        "reason": "明显为空",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清楚辨识，正面 LUMA",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "NOVA-330",
+        "reason": "清楚辨识，正面 NOVA",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "empty",
+        "observed": null,
+        "reason": "明显为空",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清楚辨识，正面 RUBI",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清楚辨识，正面 MINTA",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识，正面 SUNVA",
+        "row": 2,
+        "score": 1
+      }
+    ]
+  }
+}

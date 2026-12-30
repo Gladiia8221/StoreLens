@@ -1,0 +1,306 @@
+{
+  "dataset": "两张新增原创模拟样本，24格；分别为生成照片、受控渲染，4张独立商品参考图。",
+  "warning": "V1.3 与 V1.4 共用同一次 Dify 输出；严格策略预设，建议策略根据本轮样本观察决定，属于探索性开发比较，不能外推真实门店。",
+  "methods": {
+    "v13": "V1.3 裁切+拒识",
+    "strict": "严格规格门",
+    "advisory": "参考辅助建议（默认）"
+  },
+  "cases": [
+    {
+      "case": "variant_photo",
+      "name": "新品模拟照片",
+      "group": "generated_holdout",
+      "rows": [
+        {
+          "method": "v13",
+          "slots": 12,
+          "correct": 10,
+          "agreement": 83.3,
+          "sku_predicted": 7,
+          "sku_truth": 9,
+          "sku_correct": 7,
+          "sku_precision": 100.0,
+          "sku_recall": 77.8,
+          "empty_predicted": 2,
+          "empty_truth": 2,
+          "empty_correct": 2,
+          "empty_precision": 100.0,
+          "empty_recall": 100.0,
+          "false_empty": 0,
+          "unknown": 3,
+          "accepted": 9,
+          "accepted_precision": 100.0,
+          "unknown_correct": 1,
+          "gate_changes": 0
+        },
+        {
+          "method": "strict",
+          "slots": 12,
+          "correct": 8,
+          "agreement": 66.7,
+          "sku_predicted": 5,
+          "sku_truth": 9,
+          "sku_correct": 5,
+          "sku_precision": 100.0,
+          "sku_recall": 55.6,
+          "empty_predicted": 2,
+          "empty_truth": 2,
+          "empty_correct": 2,
+          "empty_precision": 100.0,
+          "empty_recall": 100.0,
+          "false_empty": 0,
+          "unknown": 5,
+          "accepted": 7,
+          "accepted_precision": 100.0,
+          "unknown_correct": 1,
+          "gate_changes": 0
+        },
+        {
+          "method": "advisory",
+          "slots": 12,
+          "correct": 10,
+          "agreement": 83.3,
+          "sku_predicted": 7,
+          "sku_truth": 9,
+          "sku_correct": 7,
+          "sku_precision": 100.0,
+          "sku_recall": 77.8,
+          "empty_predicted": 2,
+          "empty_truth": 2,
+          "empty_correct": 2,
+          "empty_precision": 100.0,
+          "empty_recall": 100.0,
+          "false_empty": 0,
+          "unknown": 3,
+          "accepted": 9,
+          "accepted_precision": 100.0,
+          "unknown_correct": 1,
+          "gate_changes": 0
+        }
+      ],
+      "reference_stats": {
+        "reference_skus": [
+          "NOVA-330",
+          "NOVA-ENERGY-330"
+        ],
+        "reference_images": 4,
+        "elapsed_ms": 144
+      },
+      "dify": {
+        "elapsed_s": 9.48,
+        "tokens": 38073,
+        "cost_usd": 0.0059414
+      },
+      "suggestions": {
+        "count": 1,
+        "correct": 1,
+        "unknown_known_variant": 2,
+        "items": [
+          {
+            "case": "variant_photo",
+            "row": 2,
+            "col": 4,
+            "truth": "NOVA-330",
+            "suggested_sku": "NOVA-330",
+            "correct": true
+          }
+        ]
+      },
+      "rank_variant": {
+        "total": 4,
+        "correct": 4
+      }
+    },
+    {
+      "case": "variant_controlled",
+      "name": "独立受控渲染",
+      "group": "controlled_renderer",
+      "rows": [
+        {
+          "method": "v13",
+          "slots": 12,
+          "correct": 9,
+          "agreement": 75.0,
+          "sku_predicted": 6,
+          "sku_truth": 9,
+          "sku_correct": 6,
+          "sku_precision": 100.0,
+          "sku_recall": 66.7,
+          "empty_predicted": 2,
+          "empty_truth": 2,
+          "empty_correct": 2,
+          "empty_precision": 100.0,
+          "empty_recall": 100.0,
+          "false_empty": 0,
+          "unknown": 4,
+          "accepted": 8,
+          "accepted_precision": 100.0,
+          "unknown_correct": 1,
+          "gate_changes": 0
+        },
+        {
+          "method": "strict",
+          "slots": 12,
+          "correct": 6,
+          "agreement": 50.0,
+          "sku_predicted": 3,
+          "sku_truth": 9,
+          "sku_correct": 3,
+          "sku_precision": 100.0,
+          "sku_recall": 33.3,
+          "empty_predicted": 2,
+          "empty_truth": 2,
+          "empty_correct": 2,
+          "empty_precision": 100.0,
+          "empty_recall": 100.0,
+          "false_empty": 0,
+          "unknown": 7,
+          "accepted": 5,
+          "accepted_precision": 100.0,
+          "unknown_correct": 1,
+          "gate_changes": 0
+        },
+        {
+          "method": "advisory",
+          "slots": 12,
+          "correct": 9,
+          "agreement": 75.0,
+          "sku_predicted": 6,
+          "sku_truth": 9,
+          "sku_correct": 6,
+          "sku_precision": 100.0,
+          "sku_recall": 66.7,
+          "empty_predicted": 2,
+          "empty_truth": 2,
+          "empty_correct": 2,
+          "empty_precision": 100.0,
+          "empty_recall": 100.0,
+          "false_empty": 0,
+          "unknown": 4,
+          "accepted": 8,
+          "accepted_precision": 100.0,
+          "unknown_correct": 1,
+          "gate_changes": 0
+        }
+      ],
+      "reference_stats": {
+        "reference_skus": [
+          "NOVA-330",
+          "NOVA-ENERGY-330"
+        ],
+        "reference_images": 4,
+        "elapsed_ms": 81
+      },
+      "dify": {
+        "elapsed_s": 8.538,
+        "tokens": 38028,
+        "cost_usd": 0.0059144
+      },
+      "suggestions": {
+        "count": 2,
+        "correct": 2,
+        "unknown_known_variant": 2,
+        "items": [
+          {
+            "case": "variant_controlled",
+            "row": 1,
+            "col": 2,
+            "truth": "NOVA-330",
+            "suggested_sku": "NOVA-330",
+            "correct": true
+          },
+          {
+            "case": "variant_controlled",
+            "row": 2,
+            "col": 1,
+            "truth": "NOVA-330",
+            "suggested_sku": "NOVA-330",
+            "correct": true
+          }
+        ]
+      },
+      "rank_variant": {
+        "total": 5,
+        "correct": 5
+      }
+    }
+  ],
+  "aggregate": [
+    {
+      "method": "v13",
+      "slots": 24,
+      "correct": 19,
+      "agreement": 79.2,
+      "sku_predicted": 13,
+      "sku_truth": 18,
+      "sku_correct": 13,
+      "sku_precision": 100.0,
+      "sku_recall": 72.2,
+      "empty_predicted": 4,
+      "empty_truth": 4,
+      "empty_correct": 4,
+      "empty_precision": 100.0,
+      "empty_recall": 100.0,
+      "false_empty": 0,
+      "unknown": 7,
+      "accepted": 17,
+      "accepted_precision": 100.0,
+      "unknown_correct": 2,
+      "gate_changes": 0
+    },
+    {
+      "method": "strict",
+      "slots": 24,
+      "correct": 14,
+      "agreement": 58.3,
+      "sku_predicted": 8,
+      "sku_truth": 18,
+      "sku_correct": 8,
+      "sku_precision": 100.0,
+      "sku_recall": 44.4,
+      "empty_predicted": 4,
+      "empty_truth": 4,
+      "empty_correct": 4,
+      "empty_precision": 100.0,
+      "empty_recall": 100.0,
+      "false_empty": 0,
+      "unknown": 12,
+      "accepted": 12,
+      "accepted_precision": 100.0,
+      "unknown_correct": 2,
+      "gate_changes": 0
+    },
+    {
+      "method": "advisory",
+      "slots": 24,
+      "correct": 19,
+      "agreement": 79.2,
+      "sku_predicted": 13,
+      "sku_truth": 18,
+      "sku_correct": 13,
+      "sku_precision": 100.0,
+      "sku_recall": 72.2,
+      "empty_predicted": 4,
+      "empty_truth": 4,
+      "empty_correct": 4,
+      "empty_precision": 100.0,
+      "empty_recall": 100.0,
+      "false_empty": 0,
+      "unknown": 7,
+      "accepted": 17,
+      "accepted_precision": 100.0,
+      "unknown_correct": 2,
+      "gate_changes": 0
+    }
+  ],
+  "suggestions": {
+    "count": 3,
+    "correct": 3,
+    "unknown_known_variant": 4
+  },
+  "rank_variant": {
+    "total": 9,
+    "correct": 9
+  }
+}

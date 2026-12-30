@@ -1,0 +1,45 @@
+{
+  "text": "{\"action\":\"call\",\"calls\":[{\"tool\":\"store_ranking\",\"query\":\"陈列问题\",\"store\":\"\",\"period\":\"week\",\"status\":\"all\",\"sku\":\"\",\"limit\":5},{\"tool\":\"knowledge_search\",\"query\":\"复核 SOP\",\"store\":\"\",\"period\":\"all\",\"status\":\"all\",\"sku\":\"\",\"limit\":5}],\"selected_ids\":[]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0000414",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 69,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 3.178,
+    "prompt_price": "0.0001112",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 741,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 3.175,
+    "time_to_generate": 0.003,
+    "total_price": "0.0001526",
+    "total_tokens": 810
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "action": "call",
+    "calls": [
+      {
+        "limit": 5,
+        "period": "week",
+        "query": "陈列问题",
+        "sku": "",
+        "status": "all",
+        "store": "",
+        "tool": "store_ranking"
+      },
+      {
+        "limit": 5,
+        "period": "all",
+        "query": "复核 SOP",
+        "sku": "",
+        "status": "all",
+        "store": "",
+        "tool": "knowledge_search"
+      }
+    ],
+    "selected_ids": []
+  }
+}

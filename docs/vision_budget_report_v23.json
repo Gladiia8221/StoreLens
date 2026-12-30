@@ -1,0 +1,149 @@
+{
+  "version": "2.3.0",
+  "date": "2026-12-30",
+  "scope": "same user-authorized photo, eight previously selected packaging-reference regions, dependent development regression only; actual SKU and full shelf accuracy not evaluated",
+  "baseline_v22": {
+    "cost_usd": null,
+    "upload_http": 201,
+    "workflow_http": 200,
+    "status": "completed",
+    "cells": 8,
+    "returned_cells": 8,
+    "correct_status_or_ref": 2,
+    "correct_refs": 0,
+    "visible_predictions": 0,
+    "unknown_after_host_guard": 8,
+    "empty_before_host_guard": 0,
+    "empty_after_host_guard": 0,
+    "expected_refs": 6,
+    "expected_unknown": 2,
+    "total_tokens": 38037,
+    "wall_ms": 10781
+  },
+  "v23_compact_old_prompt": {
+    "metrics": {
+      "cells": 8,
+      "correct_status_or_reference": 3,
+      "expected_known": 6,
+      "known_correct": 1,
+      "expected_unknown": 2,
+      "unknown_correct": 2,
+      "visible_predictions": 1,
+      "unknown_predictions": 7,
+      "empty_predictions": 0,
+      "reference_precision": 1.0,
+      "reference_recall": 0.16666666666666666
+    },
+    "image": {
+      "width": 691,
+      "height": 438,
+      "bytes": 30230,
+      "jpeg_quality": 60
+    },
+    "catalog_bytes": 1388,
+    "workflow_calls": 1,
+    "elapsed_ms": 11383,
+    "total_tokens": 15362,
+    "cost_usd": null,
+    "diagnostics": {
+      "gate_counts": {
+        "model_unknown": 7,
+        "candidate": 1
+      },
+      "out_of_grid": 0,
+      "raw_gate_counts": {
+        "model_unknown": 7,
+        "candidate": 1
+      },
+      "raw_out_of_grid": 0
+    }
+  },
+  "v23_compact_published_dual_scope": {
+    "metrics": {
+      "cells": 8,
+      "correct_status_or_reference": 3,
+      "expected_known": 6,
+      "known_correct": 1,
+      "expected_unknown": 2,
+      "unknown_correct": 2,
+      "visible_predictions": 1,
+      "unknown_predictions": 7,
+      "empty_predictions": 0,
+      "reference_precision": 1.0,
+      "reference_recall": 0.16666666666666666
+    },
+    "image": {
+      "width": 691,
+      "height": 438,
+      "bytes": 30230,
+      "jpeg_quality": 60
+    },
+    "catalog_bytes": 1388,
+    "workflow_calls": 1,
+    "elapsed_ms": 10087,
+    "total_tokens": 15612,
+    "cost_usd": null,
+    "diagnostics": {
+      "gate_counts": {
+        "model_unknown": 7,
+        "candidate": 1
+      },
+      "out_of_grid": 0,
+      "raw_gate_counts": {
+        "model_unknown": 7,
+        "candidate": 1
+      },
+      "raw_out_of_grid": 0
+    }
+  },
+  "local_gallery": {
+    "source": "10 manually selected adjacent exemplars from the same photograph; six reference categories; dependent not independent; thresholds development heuristic",
+    "stats": {
+      "reference_images": 10,
+      "gallery_complete": true,
+      "elapsed_ms": 67,
+      "external_calls": 0,
+      "algorithm": "HSV spatial histogram intersection"
+    },
+    "local_only": {
+      "cells": 8,
+      "correct_status_or_reference": 7,
+      "expected_known": 6,
+      "known_correct": 5,
+      "expected_unknown": 2,
+      "unknown_correct": 2,
+      "visible_predictions": 5,
+      "unknown_predictions": 3,
+      "empty_predictions": 0,
+      "reference_precision": 1.0,
+      "reference_recall": 0.8333333333333334
+    },
+    "model_plus_advisory": {
+      "cells": 8,
+      "correct_status_or_reference": 7,
+      "expected_known": 6,
+      "known_correct": 5,
+      "expected_unknown": 2,
+      "unknown_correct": 2,
+      "visible_predictions": 5,
+      "unknown_predictions": 3,
+      "empty_predictions": 0,
+      "reference_precision": 1.0,
+      "reference_recall": 0.8333333333333334
+    },
+    "additional_suggestions": 4,
+    "confirmed_skus": 0,
+    "model_unchanged": true
+  },
+  "actual_model_cost_observed_usd": null,
+  "actual_workflow_calls_this_iteration": 2,
+  "total_reported_tokens_this_iteration": 30974,
+  "final_per_image_token_reduction_pct": 58.96,
+  "compact_payload_reduction_pct": 70.63,
+  "limits": [
+    "Repeated trials on one photograph, labels selected previously; reference gallery adjacent same-photo examples; no independent holdout.",
+    "Local hint does not upgrade unknown into confirmed observation or inventory.",
+    "No actual billed monetary value from Dify.",
+    "Visual prompt update #2 published on same application; no new app, no public Web App or MCP."
+  ]
+}

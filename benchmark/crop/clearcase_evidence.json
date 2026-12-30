@@ -1,0 +1,175 @@
+{
+  "evidence": [
+    {
+      "row": 1,
+      "col": 1,
+      "ocr_text": "SU.\n\nORANGE DRINK\n\n330ml",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.1338,
+      "color": 0.7904,
+      "edge": 0.1348,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "ocr_text": "NOVA\n\nLZ\n\n&\n\nENERGY\n\nSPARKLING DRINK\n\n330ml",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.3949,
+      "color": 0.7288,
+      "edge": 0.1676,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "ocr_text": "it\n\nBey.\n\nadh\n\na\n\nig\n\ntt\n\nee\n\na\n\ni\n\nse\n\noa\n\nee\n\ndtr\n\nEne. ones\n\nKs\n\n‘\n\nCe\n\nPe’.\n\ne\n\nbe\n\ne\n\nSes\n\nfeat\n\n‘",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 1.0,
+      "color": 0.0,
+      "edge": 0.0,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "ocr_text": "SS\n\nTZ\n\n_.\n\n: Fe FLAVOURED\n\nSPARKLING DRINK\n\n330ml",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.2419,
+      "color": 0.7188,
+      "edge": 0.1559,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "ocr_text": "Pie\n\neA\n\nP\n\nRUBI\n\nBERRY\n\nSPARKLING DRINK\n\n330ml",
+      "ocr_ok": true,
+      "brands": [
+        "Rubi"
+      ],
+      "skus": [],
+      "dark": 0.2344,
+      "color": 0.7332,
+      "edge": 0.1386,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "ocr_text": "~ 330ml",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.325,
+      "color": 0.6987,
+      "edge": 0.1461,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "ocr_text": "LUMA\n\nSPARKLING * DRINK\n\nie\n\n330ml",
+      "ocr_ok": true,
+      "brands": [
+        "Luma"
+      ],
+      "skus": [],
+      "dark": 0.2407,
+      "color": 0.7629,
+      "edge": 0.15,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.9995,
+      "color": 0.0,
+      "edge": 0.0061,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "ocr_text": "A\n\na.\n\nMINT FLAVOURED\n\nSPARKLING DHINK\n\n—\n\n330ml © Be\n\nve",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.1364,
+      "color": 0.8113,
+      "edge": 0.1571,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "ocr_text": "R\n\nqe\n\nA\n\nSPARKLING DRINK\n\nUNREGISTERED\n\n_ Sen\n\n330ml\n\n~ ae",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.2705,
+      "color": 0.0591,
+      "edge": 0.147,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "ocr_text": "SUNVA\n\nORANGE DRINK\n\nSPARKLING\n\n330ml",
+      "ocr_ok": true,
+      "brands": [
+        "Sunva"
+      ],
+      "skus": [],
+      "dark": 0.0588,
+      "color": 0.8356,
+      "edge": 0.1372,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "ocr_text": "aS\n\na\n\nNOVA\n\n’\n\nSPARKLING | DRINK\n\n330ml",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.5026,
+      "color": 0.724,
+      "edge": 0.1662,
+      "empty_support": false,
+      "readable_text": true
+    }
+  ],
+  "meta": {
+    "ocr_available": true,
+    "ocr_ok_cells": 12,
+    "elapsed_ms": 694
+  }
+}

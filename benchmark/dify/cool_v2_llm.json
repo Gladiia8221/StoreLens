@@ -1,0 +1,121 @@
+{
+  "text": "{\"observations\":[{\"row\":1,\"col\":1,\"observation\":\"visible\",\"observed\":\"NOVA-330\",\"score\":1.0,\"reason\":\"清楚辨识且能对应目录中确切 SKU\"},{\"row\":1,\"col\":2,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清楚辨识且能对应目录中确切 SKU\"},{\"row\":1,\"col\":3,\"observation\":\"unknown\",\"observed\":null,\"score\":0.0,\"reason\":\"规格无法确认\"},{\"row\":1,\"col\":4,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识且能对应目录中确切 SKU\"},{\"row\":1,\"col\":5,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":1,\"col\":6,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":2,\"col\":1,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清楚辨识且能对应目录中确切 SKU\"},{\"row\":2,\"col\":2,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识且能对应目录中确切 SKU\"},{\"row\":2,\"col\":3,\"observation\":\"unknown\",\"observed\":null,\"score\":0.0,\"reason\":\"规格无法确认\"},{\"row\":2,\"col\":4,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":2,\"col\":5,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"},{\"row\":2,\"col\":6,\"observation\":\"empty\",\"observed\":null,\"score\":1.0,\"reason\":\"正面可见区域明确为空\"}]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0002688",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 448,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 9.188,
+    "prompt_price": "0.0056198",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 37465,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 3.015,
+    "time_to_generate": 6.174,
+    "total_price": "0.0058886",
+    "total_tokens": 37913
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "observations": [
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "NOVA-330",
+        "reason": "清楚辨识且能对应目录中确切 SKU",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清楚辨识且能对应目录中确切 SKU",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "unknown",
+        "observed": null,
+        "reason": "规格无法确认",
+        "row": 1,
+        "score": 0
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识且能对应目录中确切 SKU",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清楚辨识且能对应目录中确切 SKU",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识且能对应目录中确切 SKU",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "unknown",
+        "observed": null,
+        "reason": "规格无法确认",
+        "row": 2,
+        "score": 0
+      },
+      {
+        "col": 4,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 6,
+        "observation": "empty",
+        "observed": null,
+        "reason": "正面可见区域明确为空",
+        "row": 2,
+        "score": 1
+      }
+    ]
+  }
+}

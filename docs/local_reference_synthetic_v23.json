@@ -1,0 +1,27 @@
+{
+  "scope": "existing original synthetic calibration fixture; distinct from real photo, historical fixture not independent production data",
+  "candidate_kind": "local-only advisory; no confirmed SKU",
+  "known": 21,
+  "known_correct": 21,
+  "unknown": 3,
+  "unknown_correct": 3,
+  "visible_suggestions": 21,
+  "correct_status_or_reference": 24,
+  "cells": 24,
+  "precision": 1.0,
+  "recall": 1.0,
+  "stats": {
+    "reference_skus": [
+      "LUMA-330",
+      "MINTA-330",
+      "NOVA-330",
+      "RUBI-330",
+      "SUNVA-330"
+    ],
+    "reference_images": 5,
+    "gallery_complete": true,
+    "elapsed_ms": 83,
+    "external_calls": 0,
+    "algorithm": "HSV spatial histogram intersection"
+  }
+}

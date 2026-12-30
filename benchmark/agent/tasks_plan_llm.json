@@ -1,0 +1,45 @@
+{
+  "text": "{\"action\":\"call\",\"calls\":[{\"tool\":\"task_summary\",\"query\":\"整改任务\",\"store\":\"\",\"period\":\"last7\",\"status\":\"pending\",\"sku\":\"\",\"limit\":5},{\"tool\":\"store_ranking\",\"query\":\"门店合规率\",\"store\":\"\",\"period\":\"last7\",\"status\":\"all\",\"sku\":\"\",\"limit\":5}],\"selected_ids\":[]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0000432",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 72,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 1.691,
+    "prompt_price": "0.0001104",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 736,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 1.689,
+    "time_to_generate": 0.003,
+    "total_price": "0.0001536",
+    "total_tokens": 808
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "action": "call",
+    "calls": [
+      {
+        "limit": 5,
+        "period": "last7",
+        "query": "整改任务",
+        "sku": "",
+        "status": "pending",
+        "store": "",
+        "tool": "task_summary"
+      },
+      {
+        "limit": 5,
+        "period": "last7",
+        "query": "门店合规率",
+        "sku": "",
+        "status": "all",
+        "store": "",
+        "tool": "store_ranking"
+      }
+    ],
+    "selected_ids": []
+  }
+}

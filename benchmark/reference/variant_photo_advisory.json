@@ -1,0 +1,805 @@
+{
+  "observations": [
+    {
+      "row": 1,
+      "col": 1,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型拒识；原始观察：目录外或低置信 SKU，需复核；清楚辨识为 NOVA CLASSIC 330ml",
+      "ocr_text": "—\n\ns\n\nNO\n\nCLASSIC\n\n\\/\n\n-",
+      "brand_hint": "",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.2424；彩色区 0.5481；边缘 0.1184",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "同品牌模型候选尚未获得独立规格证实，须逐格人工复核",
+      "ocr_text": "4 a.\n\nNOVA\n\nENERGY",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.2826；彩色区 0.6521；边缘 0.108；规格门：unverified_review_only；相似差 0.0283",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "=\n\na\n\n4\n\nee\n\na\n\n&\n\n&\n\nee\n\nM4\n\ne\n\n8",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 1.0；彩色区 0.0；边缘 0.0",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "observation": "visible",
+      "observed": "MINTA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 薄荷气泡水 330ml",
+      "ocr_text": "rs: N\n\nMINTA\n\nZS",
+      "brand_hint": "Minta",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.4575；彩色区 0.5578；边缘 0.139",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "observation": "visible",
+      "observed": "RUBI-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 莓果苏打 330ml",
+      "ocr_text": "=\n\n—\n\nRUBI\n\nXG\n\nf@~\n\n6e,\n\n@-r\n\n(ee",
+      "brand_hint": "Rubi",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.4702；彩色区 0.505；边缘 0.1266",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "observation": "visible",
+      "observed": "SUNVA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 橙味汽水 330ml",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.1445；彩色区 0.7045；边缘 0.1078",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "observation": "visible",
+      "observed": "LUMA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 葡萄气泡水 330ml",
+      "ocr_text": "ak\n\nLUMA\n\na",
+      "brand_hint": "Luma",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.4499；彩色区 0.5156；边缘 0.132",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "observation": "unknown",
+      "observed": null,
+      "score": null,
+      "reason": "模型拒识；原始观察：目录外或低置信 SKU，需复核；品牌可辨，但规格无法确认",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.345；彩色区 0.0；边缘 0.0734",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "同品牌模型候选尚未获得独立规格证实，须逐格人工复核",
+      "ocr_text": "hn J\n\nENERGY",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.2926；彩色区 0.6133；边缘 0.1124；规格门：unverified_review_only；相似差 0.027",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "独立参考图与 OCR 支持候选 NOVA-330；保持未知，须人工确认",
+      "ocr_text": "—\n\ni\n\n—\n\na\\\n\nNOVA\n\nCLASSIC\n\n_",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.2616；彩色区 0.5411；边缘 0.1248；规格门：suggest_for_human；相似差 0.0808",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.994；彩色区 0.0；边缘 0.0039",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "observation": "visible",
+      "observed": "MINTA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 薄荷气泡水 330ml",
+      "ocr_text": "jAl®\n\nMINTA\n\nZz\n\nLag\n\nSN",
+      "brand_hint": "Minta",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.546；彩色区 0.5；边缘 0.1473",
+      "gate": "pass"
+    }
+  ],
+  "reference_details": [
+    {
+      "row": 1,
+      "col": 1,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8744
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.7952
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "prior_sku": "NOVA-ENERGY-330",
+      "decision": "unverified_review_only",
+      "ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.9023
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.874
+        }
+      ],
+      "variant_ocr": "NOVA-ENERGY-330",
+      "suggested_sku": null,
+      "family_ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.9023
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.874
+        }
+      ],
+      "margin": 0.0283,
+      "visual_top_sku": "NOVA-ENERGY-330",
+      "reference_complete": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "prior_sku": "MINTA-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.1176
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.1061
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "prior_sku": "RUBI-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.1276
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.1153
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "prior_sku": "SUNVA-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.205
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.1223
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "prior_sku": "LUMA-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.129
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.1035
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "prior_sku": "NOVA-ENERGY-330",
+      "decision": "unverified_review_only",
+      "ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8973
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8703
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null,
+      "family_ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8973
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8703
+        }
+      ],
+      "margin": 0.027,
+      "visual_top_sku": "NOVA-ENERGY-330",
+      "reference_complete": true
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "prior_sku": null,
+      "decision": "suggest_for_human",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.873
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.7922
+        }
+      ],
+      "variant_ocr": "NOVA-330",
+      "suggested_sku": "NOVA-330",
+      "family_ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.873
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.7922
+        }
+      ],
+      "margin": 0.0808,
+      "visual_top_sku": "NOVA-330",
+      "reference_complete": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "prior_sku": "MINTA-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.1154
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.1025
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    }
+  ],
+  "reference_stats": {
+    "reference_skus": [
+      "NOVA-330",
+      "NOVA-ENERGY-330"
+    ],
+    "reference_images": 4,
+    "elapsed_ms": 144
+  },
+  "local_evidence": [
+    {
+      "row": 1,
+      "col": 1,
+      "ocr_text": "—\n\ns\n\nNO\n\nCLASSIC\n\n\\/\n\n-",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.2424,
+      "color": 0.5481,
+      "edge": 0.1184,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "ocr_text": "4 a.\n\nNOVA\n\nENERGY",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.2826,
+      "color": 0.6521,
+      "edge": 0.108,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "ocr_text": "=\n\na\n\n4\n\nee\n\na\n\n&\n\n&\n\nee\n\nM4\n\ne\n\n8",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 1.0,
+      "color": 0.0,
+      "edge": 0.0,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "ocr_text": "rs: N\n\nMINTA\n\nZS",
+      "ocr_ok": true,
+      "brands": [
+        "Minta"
+      ],
+      "skus": [],
+      "dark": 0.4575,
+      "color": 0.5578,
+      "edge": 0.139,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "ocr_text": "=\n\n—\n\nRUBI\n\nXG\n\nf@~\n\n6e,\n\n@-r\n\n(ee",
+      "ocr_ok": true,
+      "brands": [
+        "Rubi"
+      ],
+      "skus": [],
+      "dark": 0.4702,
+      "color": 0.505,
+      "edge": 0.1266,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.1445,
+      "color": 0.7045,
+      "edge": 0.1078,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "ocr_text": "ak\n\nLUMA\n\na",
+      "ocr_ok": true,
+      "brands": [
+        "Luma"
+      ],
+      "skus": [],
+      "dark": 0.4499,
+      "color": 0.5156,
+      "edge": 0.132,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.345,
+      "color": 0.0,
+      "edge": 0.0734,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "ocr_text": "hn J\n\nENERGY",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.2926,
+      "color": 0.6133,
+      "edge": 0.1124,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "ocr_text": "—\n\ni\n\n—\n\na\\\n\nNOVA\n\nCLASSIC\n\n_",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.2616,
+      "color": 0.5411,
+      "edge": 0.1248,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.994,
+      "color": 0.0,
+      "edge": 0.0039,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "ocr_text": "jAl®\n\nMINTA\n\nZz\n\nLag\n\nSN",
+      "ocr_ok": true,
+      "brands": [
+        "Minta"
+      ],
+      "skus": [],
+      "dark": 0.546,
+      "color": 0.5,
+      "edge": 0.1473,
+      "empty_support": false,
+      "readable_text": true
+    }
+  ],
+  "evidence_stats": {
+    "ocr_available": true,
+    "ocr_ok_cells": 12,
+    "elapsed_ms": 705
+  },
+  "pre_fusion_observations": [
+    {
+      "row": 1,
+      "col": 1,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "目录外或低置信 SKU，需复核；清楚辨识为 NOVA CLASSIC 330ml"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "清楚辨识为 NOVA 能量饮料 330ml"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "正面可见区域明确为空"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "observation": "visible",
+      "observed": "MINTA-330",
+      "score": 1.0,
+      "reason": "清楚辨识为 薄荷气泡水 330ml"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "observation": "visible",
+      "observed": "RUBI-330",
+      "score": 1.0,
+      "reason": "清楚辨识为 莓果苏打 330ml"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "observation": "visible",
+      "observed": "SUNVA-330",
+      "score": 1.0,
+      "reason": "清楚辨识为 橙味汽水 330ml"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "observation": "visible",
+      "observed": "LUMA-330",
+      "score": 1.0,
+      "reason": "清楚辨识为 葡萄气泡水 330ml"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "observation": "unknown",
+      "observed": null,
+      "score": 0.5,
+      "reason": "目录外或低置信 SKU，需复核；品牌可辨，但规格无法确认"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "清楚辨识为 NOVA 能量饮料 330ml"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "目录外或低置信 SKU，需复核；清楚辨识为 NOVA CLASSIC 330ml"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "正面可见区域明确为空"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "observation": "visible",
+      "observed": "MINTA-330",
+      "score": 1.0,
+      "reason": "清楚辨识为 薄荷气泡水 330ml"
+    }
+  ],
+  "pre_reference_observations": [
+    {
+      "row": 1,
+      "col": 1,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型拒识；原始观察：目录外或低置信 SKU，需复核；清楚辨识为 NOVA CLASSIC 330ml",
+      "ocr_text": "—\n\ns\n\nNO\n\nCLASSIC\n\n\\/\n\n-",
+      "brand_hint": "",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.2424；彩色区 0.5481；边缘 0.1184",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 NOVA 能量饮料 330ml",
+      "ocr_text": "4 a.\n\nNOVA\n\nENERGY",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.2826；彩色区 0.6521；边缘 0.108",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "=\n\na\n\n4\n\nee\n\na\n\n&\n\n&\n\nee\n\nM4\n\ne\n\n8",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 1.0；彩色区 0.0；边缘 0.0",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "observation": "visible",
+      "observed": "MINTA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 薄荷气泡水 330ml",
+      "ocr_text": "rs: N\n\nMINTA\n\nZS",
+      "brand_hint": "Minta",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.4575；彩色区 0.5578；边缘 0.139",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "observation": "visible",
+      "observed": "RUBI-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 莓果苏打 330ml",
+      "ocr_text": "=\n\n—\n\nRUBI\n\nXG\n\nf@~\n\n6e,\n\n@-r\n\n(ee",
+      "brand_hint": "Rubi",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.4702；彩色区 0.505；边缘 0.1266",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "observation": "visible",
+      "observed": "SUNVA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 橙味汽水 330ml",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.1445；彩色区 0.7045；边缘 0.1078",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "observation": "visible",
+      "observed": "LUMA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 葡萄气泡水 330ml",
+      "ocr_text": "ak\n\nLUMA\n\na",
+      "brand_hint": "Luma",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.4499；彩色区 0.5156；边缘 0.132",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "observation": "unknown",
+      "observed": null,
+      "score": null,
+      "reason": "模型拒识；原始观察：目录外或低置信 SKU，需复核；品牌可辨，但规格无法确认",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.345；彩色区 0.0；边缘 0.0734",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 NOVA 能量饮料 330ml",
+      "ocr_text": "hn J\n\nENERGY",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.2926；彩色区 0.6133；边缘 0.1124",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型拒识；原始观察：目录外或低置信 SKU，需复核；清楚辨识为 NOVA CLASSIC 330ml",
+      "ocr_text": "—\n\ni\n\n—\n\na\\\n\nNOVA\n\nCLASSIC\n\n_",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.2616；彩色区 0.5411；边缘 0.1248",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.994；彩色区 0.0；边缘 0.0039",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "observation": "visible",
+      "observed": "MINTA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识为 薄荷气泡水 330ml",
+      "ocr_text": "jAl®\n\nMINTA\n\nZz\n\nLag\n\nSN",
+      "brand_hint": "Minta",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.546；彩色区 0.5；边缘 0.1473",
+      "gate": "pass"
+    }
+  ]
+}

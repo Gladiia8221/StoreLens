@@ -1,0 +1,3 @@
+Browser smoke test: NOT RUN.
+System chromium launcher exists at /usr/bin/chromium, but actual /usr/lib/chromium/chromium executable is absent; no other Chrome/Chromium browser binary found. Therefore no actual browser pixel/layout, mouse/keyboard, file input or storage claims.
+Reproducible smoke script tests/browser_smoke.py includes V1.8 campaign detail and scenario checks before older flows. Node VM equivalent tests check markup and offline state transitions; image decode is stubbed.

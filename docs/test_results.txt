@@ -1,0 +1,30 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_batch_preserves_manual_note (test_storelens.ApiTests.test_batch_preserves_manual_note) ... ok
+test_complete_review_tasks_idempotency_and_lock (test_storelens.ApiTests.test_complete_review_tasks_idempotency_and_lock) ... ok
+test_corrupt_image (test_storelens.ApiTests.test_corrupt_image) ... ok
+test_csv_formula_guard (test_storelens.ApiTests.test_csv_formula_guard) ... ok
+test_demo_calibration_actual (test_storelens.ApiTests.test_demo_calibration_actual) ... ok
+test_invalid_layout (test_storelens.ApiTests.test_invalid_layout) ... ok
+test_invalid_sku_rejected (test_storelens.ApiTests.test_invalid_sku_rejected) ... ok
+test_manual_upload (test_storelens.ApiTests.test_manual_upload) ... ok
+test_mock_vision_adapter (test_storelens.ApiTests.test_mock_vision_adapter) ... ok
+test_no_tasks_before_finalize (test_storelens.ApiTests.test_no_tasks_before_finalize) ... ok
+test_reference_image_and_edit_preserve (test_storelens.ApiTests.test_reference_image_and_edit_preserve) ... ok
+test_startup_and_static (test_storelens.ApiTests.test_startup_and_static) ... ok
+test_store_plan_catalog_snapshot (test_storelens.ApiTests.test_store_plan_catalog_snapshot) ... ok
+test_vision_consent_required (test_storelens.ApiTests.test_vision_consent_required) ... ok
+test_vision_without_key_no_fake_result (test_storelens.ApiTests.test_vision_without_key_no_fake_result) ... ok
+test_calibration_matches_fixture (test_storelens.RulesTests.test_calibration_matches_fixture) ... ok
+test_gap_requires_review (test_storelens.RulesTests.test_gap_requires_review) ... ok
+test_malformed_model_observations (test_storelens.RulesTests.test_malformed_model_observations) ... ok
+test_missing_unknown_and_duplicate (test_storelens.RulesTests.test_missing_unknown_and_duplicate) ... ok
+test_photo_compliance (test_storelens.RulesTests.test_photo_compliance) ... ok
+test_unknown_not_restock (test_storelens.RulesTests.test_unknown_not_restock) ... ok
+test_unreviewed_prevents_task (test_storelens.RulesTests.test_unreviewed_prevents_task) ... ok
+test_unsupported_plan (test_storelens.RulesTests.test_unsupported_plan) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.258s
+
+OK

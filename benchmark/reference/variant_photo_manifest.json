@@ -1,0 +1,104 @@
+{
+  "case": "variant_photo",
+  "file": "v14/variant_shelf.png",
+  "group": "generated_holdout",
+  "actual": [
+    [
+      "NOVA-330",
+      "NOVA-ENERGY-330",
+      null,
+      "MINTA-330",
+      "RUBI-330",
+      "SUNVA-330"
+    ],
+    [
+      "LUMA-330",
+      "UNKNOWN",
+      "NOVA-ENERGY-330",
+      "NOVA-330",
+      null,
+      "MINTA-330"
+    ]
+  ],
+  "plan": [
+    [
+      "NOVA-330",
+      "NOVA-330",
+      "NOVA-330",
+      "MINTA-330",
+      "RUBI-330",
+      "SUNVA-330"
+    ],
+    [
+      "LUMA-330",
+      "RUBI-330",
+      "NOVA-ENERGY-330",
+      "NOVA-ENERGY-330",
+      "SUNVA-330",
+      "MINTA-330"
+    ]
+  ],
+  "layout": {
+    "left": 0.005,
+    "top": 0.06,
+    "right": 0.995,
+    "bottom": 0.94
+  },
+  "catalog": [
+    {
+      "sku": "MINTA-330",
+      "name": "薄荷气泡水 330ml",
+      "brand": "Minta",
+      "color": "#25A891",
+      "price": 5.5,
+      "description": "青绿色包装，正面 MINTA"
+    },
+    {
+      "sku": "NOVA-330",
+      "name": "NOVA 经典可乐 330ml",
+      "brand": "Nova",
+      "color": "#225DA2",
+      "price": 4.5,
+      "description": "蓝罐，CLASSIC 字样，白色波浪",
+      "variant_terms": [
+        "CLASSIC"
+      ]
+    },
+    {
+      "sku": "SUNVA-330",
+      "name": "橙味汽水 330ml",
+      "brand": "Sunva",
+      "color": "#E79935",
+      "price": 5.0,
+      "description": "橙色包装，正面 SUNVA"
+    },
+    {
+      "sku": "LUMA-330",
+      "name": "葡萄气泡水 330ml",
+      "brand": "Luma",
+      "color": "#8756A9",
+      "price": 5.5,
+      "description": "紫色包装，正面 LUMA"
+    },
+    {
+      "sku": "RUBI-330",
+      "name": "莓果苏打 330ml",
+      "brand": "Rubi",
+      "color": "#CB485F",
+      "price": 5.0,
+      "description": "红色包装，正面 RUBI"
+    },
+    {
+      "sku": "NOVA-ENERGY-330",
+      "name": "NOVA 能量饮料 330ml",
+      "brand": "Nova",
+      "color": "#225DA2",
+      "price": 5.8,
+      "description": "蓝罐，ENERGY 字样，黄色闪电",
+      "variant_terms": [
+        "ENERGY"
+      ]
+    }
+  ],
+  "annotation": "人工核对生成图：上排 CLASSIC、ENERGY、空、MINTA、RUBI、SUNVA；下排 LUMA、银色 AURA、ENERGY、CLASSIC、空、MINTA。"
+}

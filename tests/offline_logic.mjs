@@ -1,0 +1,293 @@
+import { readFileSync,writeFileSync } from 'node:fs';
+import { createContext, runInContext } from 'node:vm';
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const file=process.argv[2]||path.join(root,'..','StoreLens_V3.0_离线体验.html');
+const html=readFileSync(file,'utf8');
+const match=html.match(/<script>window\.STORELENS_OFFLINE=([\s\S]+?);\n'use strict';/);
+assert(match,'embedded data missing');
+const fixture=JSON.parse(match[1].replace(/<\\\//g,'</'));
+const source=readFileSync(path.join(root,'static','app.js'),'utf8').replace(/init\(\);\s*$/,'');
+const dom=new Map(),store=new Map();
+const make=(id)=>({id,innerHTML:'',hidden:false,style:{},value:'',onclick:null,onchange:null,dataset:{},remove(){},textContent:''});
+const ctx=createContext({window:{STORELENS_OFFLINE:fixture,scrollTo(){}},document:{querySelector(sel){if(!dom.has(sel))dom.set(sel,make(sel));return dom.get(sel)},querySelectorAll(){return[]},getElementById(id){return this.querySelector('#'+id)},addEventListener(){},body:{style:{}}},localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},console,assert,FormData,Blob,setTimeout(){return 0},clearTimeout(){},confirm(){return true}});
+runInContext(source,ctx);
+ctx.challengeCases=JSON.parse(readFileSync(path.join(root,"benchmark","decision_live","challenge_cases.json"),"utf8"));
+ctx.decisionTestCases=JSON.parse(readFileSync(path.join(root,"benchmark","decision","replays.json"),"utf8"));
+await runInContext(`(async()=>{
+ data=await api('/api/bootstrap');assert.equal(data.audits.length,1);
+ audit=await api('/api/inspections/'+data.audits[0].id);
+ assert.equal(audit.metrics.compliance,79.2);assert.equal(audit.metrics.gaps,2);
+ chooseFirst();render();assert.match($('#page').innerHTML,/货架照片与货位定位/);assert.equal(( $('#page').innerHTML.match(/class="slot-box/g)||[]).length,24);
+ assert.equal(( $('#page').innerHTML.match(/data-filter=/g)||[]).length,3);
+ console.log('PASS initial workspace markup & seed rules');
+ const base='/api/inspections/'+audit.id;
+ await assert.rejects(api(base+'/finalize','POST'),/复核/);
+ audit=await api(base+'/approve-matches','POST');assert.equal(audit.metrics.reviewed,19);
+ for(const s of audit.slots.filter(s=>s.status!=='match'))audit=await api(base+'/slots/'+s.id,'PATCH',{observation:s.observation,sku:s.observed,note:'复核通过'});
+ assert.equal(audit.metrics.reviewed,24);audit=await api(base+'/finalize','POST');assert.equal(audit.status,'已确认');
+ await api(base+'/finalize','POST');await refresh();assert.equal(data.tasks.length,5);assert.equal(data.tasks.filter(t=>t.type==='restock').length,2);
+ await assert.rejects(api(base+'/slots/1-1','PATCH',{observation:'unknown'}),/不可修改/);
+ let csv=await api(base+'/report');assert.equal(csv.split('\\r\\n').length,25);
+ const t=data.tasks[0];await api('/api/tasks/'+t.id,'PATCH',{status:'已完成'});await refresh();
+ view='tasks';render();assert.equal(($('#page').innerHTML.match(/class="card task-card"/g)||[]).length,5);
+ console.log('PASS offline review, idempotent finalization, task state, CSV and task markup');
+ audit=await api('/api/inspections/demo/calibration','POST');assert.equal(audit.metrics.compliance,83.3);assert.equal(audit.metrics.unknown,1);assert.match(audit.source,/回放/);
+ await refresh();view='history';render();assert.match($('#page').innerHTML,/巡检列表/);
+ await api('/api/catalog','POST',{sku:'SMOKE-01',name:'测试饮料',brand:'Smoke',color:'#123456',price:1,description:''});
+ await refresh();view='catalog';render();assert.match($('#page').innerHTML,/SMOKE-01/);
+ const s=await api('/api/stores','POST',{name:'验收测试店',type:'便利店',location:'测试'});
+ await api('/api/plans/'+s.id,'PUT',{name:'两位测试',rows:[['SMOKE-01','SMOKE-01']]});
+ await refresh();view='stores';render();assert.match($('#page').innerHTML,/验收测试店/);
+ // Browser image decoder/canvas is unavailable in this environment. Stub only the
+ // image conversion step to validate the rest of the upload/annotation state transitions.
+ imgData=async()=> 'data:image/jpeg;base64,dGVzdA==';
+ const form=new FormData();form.set('store_id',s.id);form.set('mode','manual');form.set('left','.035');form.set('right','.965');form.set('top','.04');form.set('bottom','.96');form.set('file',new Blob(['fake'],{type:'image/jpeg'}),'test.jpg');
+ audit=await api('/api/inspections/upload','POST',form);assert.equal(audit.metrics.unknown,2);
+ const source=audit.id;audit=await api('/api/inspections/'+source+'/slots/1-1','PATCH',{observation:'visible',sku:'SMOKE-01',note:'已录入'});
+ assert.equal(audit.metrics.reviewed,1);
+ offlineDB=null;data=await api('/api/bootstrap');assert.equal(data.audits[0].id,source);
+ const reloaded=await api('/api/inspections/'+source);assert.equal(reloaded.metrics.reviewed,1);
+ console.log('PASS offline fixture, catalog/store/plan markup, manual upload state, persistence; image decoder stubbed');
+ evaluation=await api('/api/evaluation');assert.equal(evaluation.aggregate[2].slots,48);
+ audit=await api('/api/inspections/demo/vision-warm','POST');assert.equal(audit.slots.length,12);assert.match(audit.source,/离线/);
+ view='evaluation';render();assert.match($('#page').innerHTML,/方法对比/);assert.match($('#page').innerHTML,/失败与拒识/);
+ view='work';render();assert.match($('#page').innerHTML,/货架照片与货位定位/);
+ console.log('PASS offline real-measurement replay and evaluation markup');
+ audit=await api('/api/inspections/demo/dify-cool','POST');assert.equal(audit.slots.length,12);assert.equal(audit.provider,'dify_replay');
+ await assert.rejects(api('/api/inspections/'+audit.id+'/approve-matches','POST'),/逐格/);
+ await assert.rejects(api('/api/inspections/'+audit.id+'/finalize','POST'),/复核/);
+ view='evaluation';render();assert.match($('#page').innerHTML,/Dify 实际调用/);
+ console.log('PASS actual Dify replay plus no batch approval');
+
+ audit=await api('/api/inspections/demo/crop-clearcase','POST');assert.equal(audit.provider,'dify_fused_replay');assert.equal(audit.slots.length,12);assert.equal(audit.slots.filter(s=>s.observation==='unknown').length,2);
+ await assert.rejects(api('/api/inspections/'+audit.id+'/approve-matches','POST'),/逐格/);await assert.rejects(api('/api/inspections/'+audit.id+'/finalize','POST'),/复核/);
+ view='evaluation';render();assert.match($('#page').innerHTML,/货位裁切与拒识门/);assert($('#page').innerHTML.includes('22 / 24'));
+ console.log('PASS V1.3 gate replay, evaluation, manual confirmation guard');
+ audit=await api('/api/inspections/demo/reference-photo','POST');assert.equal(audit.provider,'dify_reference_replay');
+ let rd=audit.meta.reference_details.find(x=>x.decision==='suggest_for_human');assert(rd);selected=rd.row+'-'+rd.col;filter='all';view='work';render();
+ assert.match($('#page').innerHTML,/SKU 参考图库/);assert.match($('#page').innerHTML,/填入候选 NOVA-330/);
+ assert.equal(audit.slots.find(x=>x.id===selected).observation,'unknown');$('#use-reference').onclick();assert.equal($('#observed-sku').value,'NOVA-330');assert.equal(audit.slots.find(x=>x.id===selected).observation,'unknown');
+ await assert.rejects(api('/api/inspections/'+audit.id+'/approve-matches','POST'),/逐格/);
+ const adv=await api('/api/inspections/'+audit.id+'/recommendations');assert.equal(adv.mode,'rule_based_read_only');assert.equal(adv.reviewed,0);assert(adv.recommendations.every(x=>x.type!=='restock_check'));
+ await openAdvisor(audit.id);assert.match($('#modal').innerHTML,/优先逐格复核异常候选/);closeDialog();
+ openSamples();assert.match($('#modal').innerHTML,/V1.4 · 同品牌规格照片/);closeDialog();
+ view='evaluation';render();assert.match($('#page').innerHTML,/SKU 参考图库与复核建议/);assert($('#page').innerHTML.includes('3 / 4'));
+ console.log('PASS V1.4 reference replay, candidate-only selection, advisor and evaluation markup');
+ const stats=await api('/api/analytics');assert.equal(stats.confirmed_stores,1);assert.equal(stats.total_slots,24);
+ view='analytics';render();await Promise.resolve();await Promise.resolve();await Promise.resolve();assert.match($('#page').innerHTML,/门店陈列表现/);
+ console.log('PASS confirmed-only analytics and dashboard markup');
+ let nova=data.catalog.find(x=>x.sku==='NOVA-330');assert.equal(nova.references.length,2);openProduct(nova);assert.match($('#modal').innerHTML,/商品参考图库/);assert.match($('#modal').innerHTML,/CLASSIC/);closeDialog();
+ console.log('PASS multi-view reference gallery markup and variant marker');
+ view='settings';render();assert.match($('#page').innerHTML,/视觉识别服务/);
+ console.log('PASS settings markup; no actual browser pixel render or event dispatch');
+
+ agentReplay=await api('/api/agent/replays');assert.equal(agentReplay.cases.length,6);assert.equal(agentReplay.report.system_pass,6);assert.equal(agentReplay.report.raw_plan_pass,5);
+ agentAnswer=await api('/api/agent/chat','POST',{question:agentReplay.cases[0].question,scope:'demo',mode:'replay'});assert.match(agentAnswer.answer,/58.3%/);assert(agentAnswer.evidence.some(e=>e.source.kind==='知识库'));
+ await assert.rejects(api('/api/agent/chat','POST',{question:'随意问题',scope:'demo',mode:'replay'}),/离线/);
+ view='agent';render();assert.match($('#page').innerHTML,/可核查证据/);assert.match($('#page').innerHTML,/Dify 控制台实测回放/);
+ agentAnswer=agentReplay.cases.find(c=>c.case_id==='sales');render();assert.match($('#page').innerHTML,/系统独立拦截/);
+ console.log('PASS V1.5 actual replay, refusal and cited assistant markup');
+ kbData=await api('/api/knowledge');view='knowledge';render();assert.equal(kbData.chunks,13);assert.match($('#page').innerHTML,/词法检索/);
+ let roi=await api('/api/pilot','POST',pilotDefaults);assert.equal(roi.net_monthly,1451);assert.equal(pilotCalc({...pilotDefaults,assisted_minutes:20}).payback_months,null);
+ view='pilot';render();assert.match($('#page').innerHTML,/情景推演/);assert.match($('#pilot-results').innerHTML,/1,451/);
+ console.log('PASS V1.5 knowledge and scenario calculation markup');
+
+ // V1.6: actual offline state machine, not just static replay.
+ sfaData=await api('/api/sfa');view='sfa';render();
+ assert.equal(sfaData.visits.length,7);assert.equal(sfaData.summary.visit_rate,66.7);assert.match($('#page').innerHTML,/销售拜访管理/);assert.match($('#page').innerHTML,/排访建议/);
+ const demoVisit=sfaData.visits.find(v=>v.status==='approved');openSfaDetail(demoVisit.id);assert.match($('#modal').innerHTML,/已确认巡检及执行证据/);assert.match($('#modal').innerHTML,/验收不会自动关闭/);closeDialog();
+ const demoTasks=sfaData.visits.flatMap(v=>v.evidence?.tasks||[]);assert.equal(JSON.stringify(sfaSummary(sfaData.visits,demoTasks,new Date(sfaData.as_of))),JSON.stringify(sfaData.summary));
+ assert.equal(sfaData.recommendations[0].store_id,'sfa-demo-8');
+ console.log('PASS SFA fixed simulated dataset, calculated KPI parity, visit evidence and recommendation markup');
+ const today=sfaChinaDate(),localPath='/api/sfa?scope=local&date='+today;
+ assert.equal((await api(localPath)).visits.length,0);
+ const createPayload={actor_id:'mgr-west',rep_id:'rep-chen',store_id:'demo-sh-01',date:today,planned_time:'10:00',objective:'测试现场标准陈列'};
+ let sv=await api('/api/sfa/visits','POST',createPayload);
+ await assert.rejects(api('/api/sfa/visits','POST',createPayload),/已有/);
+ const act=(v,action,actor_id,extra={})=>api('/api/sfa/visits/'+v.id+'/actions','POST',{action,actor_id,revision:v.revision,...extra});
+ await assert.rejects(act(sv,'checkin','rep-lin',{attested:true}),/身份/);
+ await assert.rejects(act(sv,'checkin','rep-chen',{attested:false}),/确认/);
+ sv=await act(sv,'checkin','rep-chen',{attested:true});assert.equal(sv.status,'in_progress');
+ const oldAudit=localDb().full.find(a=>a.status==='已确认'&&a.store.id===sv.store_id);
+ const extras={communicated:true,promotion:'pending',note:'测试门店沟通记录',followup:'后续跟踪异常货位'};
+ await assert.rejects(act(sv,'submit','rep-chen',{...extras,audit_id:oldAudit.id}),/签到后/);
+ let sa=await api('/api/inspections/demo/photo','POST');
+ await assert.rejects(act(sv,'submit','rep-chen',{...extras,audit_id:sa.id}),/已逐格确认/);
+ const ab='/api/inspections/'+sa.id;sa=await api(ab+'/approve-matches','POST');
+ for(const s of sa.slots.filter(s=>s.status!=='match'))sa=await api(ab+'/slots/'+s.id,'PATCH',{observation:s.observation,sku:s.observed,note:'模拟复核'});
+ sa=await api(ab+'/finalize','POST');
+ await assert.rejects(act(sv,'submit','rep-chen',{...extras,followup:'',audit_id:sa.id}),/后续/);
+ sv=await act(sv,'submit','rep-chen',{...extras,audit_id:sa.id});let first=sv.checkout_at;
+ await assert.rejects(act(sv,'approve','mgr-east'),/身份/);
+ sv=await act(sv,'return','mgr-west',{reason:'需要补充活动资料'});sv=await act(sv,'submit','rep-chen',{...extras,audit_id:sa.id});assert.equal(sv.checkout_at,first);
+ sv=await act(sv,'approve','mgr-west');assert.equal(sv.status,'approved');assert.equal(sv.history.length,6);
+ await assert.rejects(act(sv,'approve','mgr-west'),/待主管/);
+ sfaData=await api(localPath);assert.equal(sfaData.summary.approved,1);assert.equal(sfaData.summary.open_tasks,5);assert.equal(sfaData.visits[0].evidence.id,sa.id);
+ sfaScope='local';sfaDate=today;sfaIdentity='mgr-west';view='sfa';render();assert.match($('#page').innerHTML,/本地实操/);assert.match($('#page').innerHTML,/已验收/);assert.match($('#page').innerHTML,/关联待整改/);
+ openSfaDetail(sv.id);assert.match($('#modal').innerHTML,/测试门店沟通记录/);assert.match($('#modal').innerHTML,/主管退回/);closeDialog();
+ offlineDB=null;sfaData=await api(localPath);assert.equal(sfaData.visits[0].status,'approved');
+ console.log('PASS offline SFA complete lifecycle, evidence/role gates, review return, tasks remain open, persistence');
+
+ // V1.7 DMS: verify fixed fixture metrics and independent replay reconciliation.
+ dmsData=await api('/api/dms');dmsScope='demo';dmsTab='overview';view='dms';render();
+ assert.equal(dmsData.summary.distributors,2);assert.equal(dmsData.summary.available,236);
+ assert.match($('#dms-content').innerHTML,/经销商经营概览/);assert.match($('#dms-content').innerHTML,/履约风险/);assert.match($('#dms-content').innerHTML,/账本对账通过/);
+ const dm=dmsMetrics(dmsData.orders,dmsData.inventory,dmsData.stores.filter(s=>s.assignment));
+ for(const [k,v] of Object.entries(dm))assert.equal(v,dmsData.summary[k],k);
+ assert.equal(JSON.stringify(dmsReconcile(dmsData)),JSON.stringify(dmsData.reconciliation));
+ dmsTab='orders';renderDms();assert.match($('#dms-content').innerHTML,/订货申请及履约/);
+ const demoO=dmsData.orders.find(o=>o.status==='delivered');openDmsOrderDetail(demoO.id);assert.match($('#modal').innerHTML,/签收不再扣减/);assert.match($('#modal').innerHTML,/关联库存流水/);closeDialog();
+ dmsTab='stock';renderDms();assert.match($('#dms-content').innerHTML,/订单预留/);assert.match($('#dms-content').innerHTML,/低可用/);
+ dmsTab='stores';renderDms();assert.match($('#dms-content').innerHTML,/渠道门店与终端执行/);openDmsStoreDetail(dmsData.stores.find(s=>s.confirmed_audit).store_id);assert.match($('#modal').innerHTML,/开放整改任务/);closeDialog();
+ console.log('PASS DMS simulated dataset, metrics/ledger reconciliation parity, all four tab markup and detail evidence');
+ // Full independent operational scenario in the browser state, using current local date.
+ const dmsPath='/api/dms?scope=local',postD=(path,p)=>api('/api/dms/'+path,'POST',p);
+ assert.equal((await api(dmsPath)).orders.length,0);
+ const dealer=await postD('distributors',{actor_id:'dms-ops',code:'OFF-D1',name:'离线测试经销商',region:'模拟片区'});
+ const dealer2=await postD('distributors',{actor_id:'dms-ops',code:'OFF-D2',name:'离线第二经销商',region:'模拟片区'});
+ const dsid='demo-sh-01';
+ const assignD=(d)=>postD('assignments',{actor_id:'dms-ops',store_id:dsid,distributor_id:d.id,reason:'离线模拟渠道归属测试'});
+ await assignD(dealer);
+ const warehouse=dmsWarehouse(dealer.id),storeActor=dmsReceiver(dsid);
+ const stockD=(sku,quantity,reference,kind='receipt',actor_id=warehouse)=>postD('stock',{actor_id,distributor_id:dealer.id,sku,quantity,kind,reference,note:'离线业务凭证测试'});
+ await stockD('NOVA-330',50,'IN-D1');await stockD('MINTA-330',3,'IN-D2');
+ await assert.rejects(stockD('NOVA-330',50,'in-d1'),/已登记/);
+ const orderD=(reference,lines)=>postD('orders',{actor_id:storeActor,store_id:dsid,reference,due_date:sfaChinaDate(),lines});
+ const actionD=(o,action,actor_id,reference='PROOF-1')=>postD('orders/'+o.id+'/actions',{action,actor_id,revision:o.revision,reference,note:'离线模拟订单操作凭证'});
+ let od=await orderD('OFF-SO-1',[{sku:'NOVA-330',quantity:10,unit_price_cents:451},{sku:'MINTA-330',quantity:5,unit_price_cents:532}]);
+ assert.equal((await api(dmsPath)).summary.reserved,0);
+ const beforeLedger=JSON.stringify((await api(dmsPath)).ledger);
+ await assert.rejects(actionD(od,'confirm',warehouse),/可用库存不足/);
+ assert.equal(JSON.stringify((await api(dmsPath)).ledger),beforeLedger);
+ await assert.rejects(assignD(dealer2),/未结束订单/);
+ await stockD('MINTA-330',5,'IN-D3');
+ await assert.rejects(actionD(od,'confirm','warehouse:other'),/本订单经销商/);
+ let oldOrder=od;od=await actionD(od,'confirm',warehouse);
+ await assert.rejects(actionD(oldOrder,'confirm',warehouse),/订单已变化/);
+ assert.equal((await api(dmsPath)).summary.reserved,15);
+ await assert.rejects(stockD('MINTA-330',-4,'AD-D1','adjust'),/侵占/);
+ od=await actionD(od,'ship',warehouse,'SHIP-D1');let stockAfter=JSON.stringify((await api(dmsPath)).ledger);
+ await assert.rejects(actionD(od,'cancel',warehouse),/不能直接取消/);
+ await assert.rejects(actionD(od,'deliver','store:other'),/本订单门店/);
+ od=await actionD(od,'deliver',storeActor,'REC-D1');assert.equal(od.status,'delivered');
+ assert.equal(JSON.stringify((await api(dmsPath)).ledger),stockAfter);
+ assert.equal((await api(dmsPath)).summary.on_hand,43);
+ let od2=await orderD('OFF-SO-2',[{sku:'NOVA-330',quantity:5,unit_price_cents:451}]);od2=await actionD(od2,'confirm',warehouse);od2=await actionD(od2,'cancel',warehouse);
+ assert.equal((await api(dmsPath)).summary.reserved,0);assert.equal((await api(dmsPath)).summary.on_hand,43);
+ await assignD(dealer2);dmsData=await api(dmsPath);
+ assert.equal(dmsData.orders.find(o=>o.id===od.id).distributor_id,dealer.id);
+ const terminal=dmsData.stores.find(s=>s.store_id===dsid);assert.equal(terminal.assignment.distributor_id,dealer2.id);assert.equal(terminal.confirmed_audit,null);
+ assert.equal(dmsData.reconciliation.ok,true);assert.equal(dmsCents('4.51'),451);assert.throws(()=>dmsCents('1.005'));
+ dmsScope='local';dmsActor=DMS_OPS;dmsTab='overview';view='dms';render();assert.match($('#page').innerHTML,/本地实操/);assert.match($('#dms-content').innerHTML,/离线测试经销商/);
+ offlineDB=null;assert.equal((await api(dmsPath)).orders.find(o=>o.id===od.id).status,'delivered');
+ console.log('PASS offline DMS lifecycle, zero partial reservations on shortage, role/revision gate, cancellation release, no duplicate ship deduction, historical attribution, persistence');
+ // Channel data from actual local audit after binding, not from the older audit.
+ let da=await api('/api/inspections/demo/photo','POST'),dab='/api/inspections/'+da.id;da=await api(dab+'/approve-matches','POST');
+ for(const s of da.slots.filter(s=>s.status!=='match'))da=await api(dab+'/slots/'+s.id,'PATCH',{observation:s.observation,sku:s.observed,note:'离线渠道证据复核'});
+ da=await api(dab+'/finalize','POST');dmsData=await api(dmsPath);
+ let tt=dmsData.stores.find(s=>s.store_id===dsid);assert.equal(tt.confirmed_audit.id,da.id);assert.equal(tt.open_tasks.length,5);assert.equal(dmsData.summary.on_hand,43);
+ let bad=clone(localDb().dms);bad.ledger[0].after.available=999;assert.equal(dmsReconcile(bad).ok,false);
+ dmsTab='stores';renderDms();openDmsStoreDetail(dsid);assert.match($('#modal').innerHTML,/最新已确认巡检/);assert.match($('#modal').innerHTML,/开放整改任务/);closeDialog();
+ console.log('PASS DMS channel evidence scope, no inventory mutation from photo, tamper detection and local evidence markup');
+
+ // TPM: fixed scenario, budget arithmetic and product views.
+ tpmScope='demo';tpmTab='campaigns';view='tpm';tpmData=await api('/api/tpm');render();
+ assert.match($('#page').innerHTML,/贸易促销管理/);assert.match($('#tpm-content').innerHTML,/跨年可乐陈列激励/);
+ assert.equal(tpmData.summary.budget_cents,315000);assert.equal(tpmData.summary.available_cents,150000);assert.equal(tpmData.summary.settled_cents,80000);assert.equal(tpmData.summary.closed_unspent_cents,15000);
+ let rawT={campaigns:tpmData.campaigns,executions:tpmData.executions,claims:tpmData.claims};
+ assert.equal(JSON.stringify(tpmReconcile(rawT)),JSON.stringify(tpmData.reconciliation));
+ let dd=window.STORELENS_OFFLINE.dms;
+ let projected=tpmProject(rawT,{distributors:dd.distributors,assignments:dd.assignments},dd.stores.map(x=>({id:x.store_id,name:x.store_name})),dd.products,[],[],new Date(tpmData.as_of),'demo');
+ assert.equal(JSON.stringify(projected.summary),JSON.stringify(tpmData.summary));
+ openTpmDetail(tpmData.campaigns.find(c=>c.status==='active').id);assert.match($('#modal').innerHTML,/政策快照/);closeDialog();
+ tpmTab='executions';renderTpm();assert.match($('#tpm-content').innerHTML,/目标门店执行矩阵/);openTpmExecution(tpmData.executions.find(e=>e.evidence.visit_id).id);assert.match($('#modal').innerHTML,/SFA 关联/);closeDialog();
+ tpmTab='claims';renderTpm();assert.match($('#tpm-content').innerHTML,/费用申请与核销台账/);openTpmClaim(tpmData.claims.find(x=>x.status==='settled').id);assert.match($('#modal').innerHTML,/核销凭证/);closeDialog();
+ tpmTab='scenario';renderTpm();assert.match($('#tpm-scenario-result').innerHTML,/26.3%/);
+ console.log('PASS TPM fixed fictional KPI parity, budget reconciliation, four page structures and detail evidence');
+ // Complete local workflow using actual offline APIs, not precomputed outputs.
+ const tpath='/api/tpm?scope=local',postT=(p,o)=>api('/api/tpm/'+p,'POST',o),actT=(kind,r,action,actor_id,extra={})=>postT(kind+'s/'+r.id+'/actions',{actor_id,action,revision:r.revision,note:'测试促销状态操作',...extra});
+ assert.equal((await api(tpath)).campaigns.length,0);
+ const secondSid='demo-hz-01';await postD('assignments',{actor_id:'dms-ops',store_id:secondSid,distributor_id:dealer2.id,reason:'离线模拟渠道绑定'});
+ let cp={actor_id:TPM_OPS,code:'OFF-TPM',name:'离线促销活动',sku:'NOVA-330',start_date:sfaChinaDate(),end_date:sfaChinaDate(),budget_cents:10000,store_cap_cents:8000,min_facings:1,store_ids:[dsid,secondSid],policy:'测试活动陈列与费用政策'};
+ let tc=await postT('campaigns',cp);tc=await actT('campaign',tc,'activate',TPM_OPS);
+ let overlap=await postT('campaigns',{...cp,code:'OFF-TPM-2'});await assert.rejects(actT('campaign',overlap,'activate',TPM_OPS),/重叠/);
+ // Use an original fixture with actual NOVA catalog; at the other synthetic test store
+ // configure a compatible plan, then manually annotate its known test SKU.
+ let ca=await api('/api/inspections/demo/calibration','POST'),cab='/api/inspections/'+ca.id;ca=await api(cab+'/approve-matches','POST');
+ for(const s of ca.slots.filter(s=>s.status!=='match'))ca=await api(cab+'/slots/'+s.id,'PATCH',{observation:s.observation,sku:s.observed,note:'模拟促销证据复核'});ca=await api(cab+'/finalize','POST');
+ await api('/api/plans/'+dsid,'PUT',{name:'促销测试陈列',rows:[['NOVA-330','NOVA-330']]});
+ let tform=new FormData();tform.set('store_id',dsid);tform.set('mode','manual');tform.set('left','.035');tform.set('right','.965');tform.set('top','.04');tform.set('bottom','.96');tform.set('file',new Blob(['test'],{type:'image/jpeg'}),'synthetic.jpg');
+ let ma=await api('/api/inspections/upload','POST',tform),mab='/api/inspections/'+ma.id;
+ for(const sl of ma.slots)ma=await api(mab+'/slots/'+sl.id,'PATCH',{observation:'visible',sku:'NOVA-330',note:'模拟确认货位'});ma=await api(mab+'/finalize','POST');
+ const submitT=(a)=>postT('executions',{actor_id:'rep-chen',campaign_id:tc.id,store_id:a.store.id,audit_id:a.id,note:'模拟促销执行证据'});
+ let te1=await submitT(ma),te2=await submitT(ca);
+ assert.equal(te1.evidence.facings,2);assert.equal(te1.evidence.rule_pass,true);assert.equal(te2.evidence.rule_pass,true);
+ await assert.rejects(actT('execution',te1,'accept',TPM_OPS),/身份/);
+ te1=await actT('execution',te1,'accept',TPM_REVIEW);te2=await actT('execution',te2,'accept',TPM_REVIEW);
+ const exp=(e,ref,amount=7000)=>postT('claims',{actor_id:dmsWarehouse(e.distributor_id),campaign_id:tc.id,execution_id:e.id,amount_cents:amount,reference:ref,note:'模拟费用凭证说明'});
+ let invBefore=JSON.stringify((await api(dmsPath)).ledger),cl1=await exp(te1,'TPM-EXP-1');
+ await assert.rejects(exp(te2,'TPM-EXP-2'),/预算余额不足/);
+ assert.equal((await api(tpath)).summary.pending_cents,7000);assert.equal((await api(tpath)).summary.available_cents,3000);
+ let oldClaim=cl1;cl1=await actT('claim',cl1,'approve',TPM_FINANCE);await assert.rejects(actT('claim',oldClaim,'reject',TPM_FINANCE),/已变化/);
+ cl1=await actT('claim',cl1,'settle',TPM_FINANCE,{reference:'SET-TPM-1'});
+ let cl2=await exp(te2,'TPM-EXP-2',3000);cl2=await actT('claim',cl2,'reject',TPM_FINANCE);
+ assert.equal((await api(tpath)).summary.available_cents,3000);await assert.rejects(exp(te2,'tpm-exp-2',3000),/凭证号已使用/);
+ cl2=await exp(te2,'TPM-EXP-3',3000);assert.equal((await api(tpath)).summary.available_cents,0);
+ let snapshot=await api(tpath);assert.equal(snapshot.summary.settled_cents,7000);assert.equal(snapshot.summary.pending_cents,3000);assert.equal(snapshot.reconciliation.ok,true);
+ assert.equal(JSON.stringify((await api(dmsPath)).ledger),invBefore);
+ let corrupt=clone(localDb().tpm);corrupt.claims[0].execution_id='missing';assert.equal(tpmReconcile(corrupt).ok,false);
+ offlineDB=null;assert.equal((await api(tpath)).claims.find(x=>x.id===cl1.id).status,'settled');assert.equal((await api('/api/tpm')).summary.campaigns,4);
+ tpmScope='local';tpmActor=TPM_OPS;tpmData=await api(tpath);tpmTab='campaigns';renderTpm();assert.match($('#tpm-content').innerHTML,/离线促销活动/);
+ console.log('PASS TPM local campaign, confirmed SKU evidence, approval roles, budget rejection/release, no double occupation, historical claims, reconciliation and persistence');
+ let troi=await postT('scenario',{baseline_units:1000,promotion_units:900,contribution_cents_per_unit:300,spend_cents:80000,other_cost_cents:15000});assert.equal(troi.net_incremental_contribution_cents,-125000);assert.equal(troi.roi_pct,-131.6);
+ troi=await postT('scenario',{baseline_units:1000,promotion_units:1000,contribution_cents_per_unit:0,spend_cents:0,other_cost_cents:0});assert.equal(troi.roi_pct,null);assert.equal(troi.break_even_incremental_units,null);
+ assert.throws(()=>tpmMoney('1.005'));
+ console.log('PASS TPM scenario negative/zero handling, ROI is a what-if and exact monetary input');
+
+
+ // V1.9: compute all questions in JS, compare Python results, not a cached answer replay.
+ for(const item of decisionTestCases){
+  const c=item.case,py=item.result;
+  const js=await api('/api/decision/chat','POST',{question:c.question,scope:'demo',focus:c.focus,mode:'rule'});
+  assert.equal(js.status,py.status,c.id+' status');assert.equal(JSON.stringify(js.plan),JSON.stringify(py.plan),c.id+' plan');
+  assert.equal(JSON.stringify(js.focus),JSON.stringify(py.focus),c.id+' focus');assert.equal(JSON.stringify(js.metrics),JSON.stringify(py.metrics),c.id+' metrics');
+  assert.equal(js.answer,py.answer,c.id+' answer');
+  assert.equal(JSON.stringify(js.evidence),JSON.stringify(py.evidence),c.id+' evidence');
+ }
+ console.log('PASS V1.9 all 25 offline question answers, exact outputs and 34 KPI fields match Python');
+ // Local analysis must recompute after V1.8 mutations and never change business records.
+ const beforeDecision=JSON.stringify(localDb()), localDec=await api('/api/decision/chat','POST',{question:'生成今日经营日报',scope:'local',focus:'dealer:'+dealer2.id,mode:'rule'});
+ assert.equal(localDec.status,'answer');assert.equal(localDec.metrics.accepted_targets,2);assert.equal(localDec.metrics.pending_claim_cents,3000);assert.equal(localDec.metrics.settled_claim_cents,7000);
+ assert.equal(localDec.metrics.campaign_budget_cents,null);assert.equal(localDec.metrics.open_orders,0);
+ assert.equal(JSON.stringify(localDb()),beforeDecision);
+ let own=await api('/api/decision/chat','POST',{question:'生成今日经营日报',scope:'local',focus:'store:'+dsid,mode:'rule'});
+ assert.equal(own.metrics.available_inventory,null);assert.equal(own.metrics.delivered_amount_cents,od.amount_cents);assert.equal(own.metrics.accepted_targets,1);
+ assert.equal(JSON.stringify(localDb()),beforeDecision);
+ await assert.rejects(api('/api/decision/chat','POST',{question:'日报',scope:'local',focus:'store:not-real',mode:'rule'}),/不在当前数据范围/);
+ await assert.rejects(api('/api/decision/chat','POST',{question:'日报',scope:'local',focus:'all',mode:'dify'}),/离线仅支持/);
+ let refused=await api('/api/decision/chat','POST',{question:'替我直接核销费用',scope:'local',focus:'all',mode:'rule'});assert.equal(refused.status,'refuse');assert.equal(refused.evidence.length,0);assert.equal(JSON.stringify(localDb()),beforeDecision);
+ assert.equal((await api('/api/decision/chat','POST',{question:'生成今日经营日报',scope:'demo',focus:'all',mode:'rule'})).metrics.open_orders,5);
+ console.log('PASS V1.9 live offline records, focus separation, read-only isolation, unavailable scope and model gate');
+ // Workbench markup and evidence source detail, no actual browser event claims.
+ decisionScope='demo';decisionFocus='all';decisionOptions=await api('/api/decision/options?scope=demo');decisionResult=await api('/api/decision/chat','POST',{question:'生成今日经营日报',scope:'demo',focus:'all',mode:'rule'});view='decision';render();
+ assert.match($('#page').innerHTML,/统一经营决策 Agent/);assert.match($('#page').innerHTML,/Dify|离线实际执行/);assert.match($('#page').innerHTML,/E01/);assert.match($('#page').innerHTML,/执行轨迹/);
+ openDecisionEvidence('E01');assert.match($('#modal').innerHTML,/关联记录/);assert.match($('#modal').innerHTML,/sfa-demo-audit/);closeDialog();
+ decisionResult=await api('/api/decision/chat','POST',{question:'货架空位能否代表经销商实际库存？',scope:'demo',focus:'all',mode:'rule'});renderDecision();openDecisionEvidence('E01');assert.match($('#modal').innerHTML,/DMS 库存与货架空位/);assert.match($('#modal').innerHTML,/版本 1.0/);closeDialog();
+ console.log('PASS V1.9 dashboard, question results, clickable reference detail markup, knowledge citations');
+ // V2.1 language and read-only guards: replay every hand-written challenge without using stored answers.
+ for(const c of challengeCases){
+  const r=await api('/api/decision/chat','POST',{question:c.question,scope:'demo',focus:c.focus,mode:'rule'});
+  assert.equal(r.status,c.status,c.id+' status');
+  assert.equal(JSON.stringify((r.plan?.calls||[]).map(x=>x.tool).sort()),JSON.stringify(c.tools.slice().sort()),c.id+' tools');
+  if(c.expected_focus)assert.equal(r.focus.id,c.expected_focus,c.id+' focus');
+  for(const [k,v] of Object.entries(c.checks||{}))assert.equal(r.metrics[k],v,c.id+' '+k);
+  if(c.contains)assert.match(r.answer,new RegExp(c.contains));
+ }
+ console.log('PASS V2.1 all 24 corrected challenge cases in actual offline rule engine');
+
+
+})()`,ctx);
+console.log('24 offline workflow checks passed');

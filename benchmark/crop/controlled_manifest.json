@@ -1,0 +1,90 @@
+{
+  "case": "controlled",
+  "file": "v13/controlled.jpg",
+  "group": "controlled_renderer",
+  "actual": [
+    [
+      "RUBI-330",
+      null,
+      "NOVA-330",
+      "MINTA-330",
+      "SUNVA-330",
+      "UNKNOWN"
+    ],
+    [
+      "LUMA-330",
+      "NOVA-330",
+      null,
+      "RUBI-330",
+      "MINTA-330",
+      "SUNVA-330"
+    ]
+  ],
+  "plan": [
+    [
+      "RUBI-330",
+      "NOVA-330",
+      "NOVA-330",
+      "MINTA-330",
+      "SUNVA-330",
+      "LUMA-330"
+    ],
+    [
+      "LUMA-330",
+      "NOVA-330",
+      "SUNVA-330",
+      "MINTA-330",
+      "RUBI-330",
+      "SUNVA-330"
+    ]
+  ],
+  "layout": {
+    "left": 0.035,
+    "top": 0.04,
+    "right": 0.965,
+    "bottom": 0.96
+  },
+  "catalog": [
+    {
+      "sku": "MINTA-330",
+      "name": "薄荷气泡水 330ml",
+      "brand": "Minta",
+      "color": "#25A891",
+      "price": 5.5,
+      "description": "青绿色包装，正面 MINTA"
+    },
+    {
+      "sku": "NOVA-330",
+      "name": "经典可乐 330ml",
+      "brand": "Nova",
+      "color": "#225DA2",
+      "price": 4.5,
+      "description": "蓝色包装，正面 NOVA"
+    },
+    {
+      "sku": "SUNVA-330",
+      "name": "橙味汽水 330ml",
+      "brand": "Sunva",
+      "color": "#E79935",
+      "price": 5.0,
+      "description": "橙色包装，正面 SUNVA"
+    },
+    {
+      "sku": "LUMA-330",
+      "name": "葡萄气泡水 330ml",
+      "brand": "Luma",
+      "color": "#8756A9",
+      "price": 5.5,
+      "description": "紫色包装，正面 LUMA"
+    },
+    {
+      "sku": "RUBI-330",
+      "name": "莓果苏打 330ml",
+      "brand": "Rubi",
+      "color": "#CB485F",
+      "price": 5.0,
+      "description": "红色包装，正面 RUBI"
+    }
+  ],
+  "annotation": "脚本明确生成的已知标签；非真实门店。暗色 NOVA 在 2-2，目录外 AURA 在 1-6。"
+}

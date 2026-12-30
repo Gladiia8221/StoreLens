@@ -1,0 +1,103 @@
+{
+  "result_json": "{\"observations\": [{\"row\": 1, \"col\": 1, \"observation\": \"visible\", \"observed\": \"NOVA-330\", \"score\": 1.0, \"reason\": \"清楚辨识且能对应目录中确切 SKU\"}, {\"row\": 1, \"col\": 2, \"observation\": \"visible\", \"observed\": \"LUMA-330\", \"score\": 1.0, \"reason\": \"清楚辨识且能对应目录中确切 SKU\"}, {\"row\": 1, \"col\": 3, \"observation\": \"unknown\", \"observed\": null, \"score\": 0.0, \"reason\": \"规格无法确认\"}, {\"row\": 1, \"col\": 4, \"observation\": \"visible\", \"observed\": \"SUNVA-330\", \"score\": 1.0, \"reason\": \"清楚辨识且能对应目录中确切 SKU\"}, {\"row\": 1, \"col\": 5, \"observation\": \"empty\", \"observed\": null, \"score\": 1.0, \"reason\": \"正面可见区域明确为空\"}, {\"row\": 1, \"col\": 6, \"observation\": \"empty\", \"observed\": null, \"score\": 1.0, \"reason\": \"正面可见区域明确为空\"}, {\"row\": 2, \"col\": 1, \"observation\": \"visible\", \"observed\": \"RUBI-330\", \"score\": 1.0, \"reason\": \"清楚辨识且能对应目录中确切 SKU\"}, {\"row\": 2, \"col\": 2, \"observation\": \"visible\", \"observed\": \"SUNVA-330\", \"score\": 1.0, \"reason\": \"清楚辨识且能对应目录中确切 SKU\"}, {\"row\": 2, \"col\": 3, \"observation\": \"unknown\", \"observed\": null, \"score\": 0.0, \"reason\": \"规格无法确认\"}, {\"row\": 2, \"col\": 4, \"observation\": \"empty\", \"observed\": null, \"score\": 1.0, \"reason\": \"正面可见区域明确为空\"}, {\"row\": 2, \"col\": 5, \"observation\": \"empty\", \"observed\": null, \"score\": 1.0, \"reason\": \"正面可见区域明确为空\"}, {\"row\": 2, \"col\": 6, \"observation\": \"empty\", \"observed\": null, \"score\": 1.0, \"reason\": \"正面可见区域明确为空\"}], \"validation_summary\": {\"visible\": 5, \"empty\": 5, \"unknown\": 2, \"total\": 12, \"discarded_out_of_grid\": 0, \"duplicate_cells\": 0, \"missing_cells\": 0, \"human_review_required\": true}}",
+  "raw_observations": {
+    "observations": [
+      {
+        "row": 1,
+        "col": 1,
+        "observation": "visible",
+        "observed": "NOVA-330",
+        "score": 1,
+        "reason": "清楚辨识且能对应目录中确切 SKU"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "score": 1,
+        "reason": "清楚辨识且能对应目录中确切 SKU"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "observation": "unknown",
+        "observed": null,
+        "score": 0,
+        "reason": "规格无法确认"
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "score": 1,
+        "reason": "清楚辨识且能对应目录中确切 SKU"
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "observation": "empty",
+        "observed": null,
+        "score": 1,
+        "reason": "正面可见区域明确为空"
+      },
+      {
+        "row": 1,
+        "col": 6,
+        "observation": "empty",
+        "observed": null,
+        "score": 1,
+        "reason": "正面可见区域明确为空"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "score": 1,
+        "reason": "清楚辨识且能对应目录中确切 SKU"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "score": 1,
+        "reason": "清楚辨识且能对应目录中确切 SKU"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "observation": "unknown",
+        "observed": null,
+        "score": 0,
+        "reason": "规格无法确认"
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "observation": "empty",
+        "observed": null,
+        "score": 1,
+        "reason": "正面可见区域明确为空"
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "observation": "empty",
+        "observed": null,
+        "score": 1,
+        "reason": "正面可见区域明确为空"
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "observation": "empty",
+        "observed": null,
+        "score": 1,
+        "reason": "正面可见区域明确为空"
+      }
+    ]
+  }
+}

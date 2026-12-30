@@ -1,0 +1,13 @@
+{
+  "phase": "plan",
+  "question": "本周哪些门店陈列问题最严重？结合复核 SOP 告诉我如何处理。",
+  "as_of": "2026-12-30",
+  "scope": "demo",
+  "tools": [
+    "store_ranking",
+    "task_summary",
+    "audit_detail",
+    "catalog_lookup",
+    "knowledge_search"
+  ]
+}

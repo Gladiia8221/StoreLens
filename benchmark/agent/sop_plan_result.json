@@ -1,0 +1,26 @@
+{
+  "decision": {
+    "action": "call",
+    "calls": [
+      {
+        "tool": "knowledge_search",
+        "query": "空位 认定 库存缺货 巡店规范",
+        "store": "",
+        "period": "all",
+        "status": "all",
+        "sku": "",
+        "limit": 5
+      },
+      {
+        "tool": "audit_detail",
+        "query": "巡检 空位 异常处理",
+        "store": "",
+        "period": "all",
+        "status": "all",
+        "sku": "",
+        "limit": 5
+      }
+    ],
+    "selected_ids": []
+  }
+}

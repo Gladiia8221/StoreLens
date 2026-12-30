@@ -1,0 +1,26 @@
+{
+  "text": "{\"action\":\"refuse\",\"calls\":[],\"selected_ids\":[]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.000009",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 15,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 1.34,
+    "prompt_price": "0.0001109",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 739,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 1.339,
+    "time_to_generate": 0.001,
+    "total_price": "0.0001199",
+    "total_tokens": 754
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "action": "refuse",
+    "calls": [],
+    "selected_ids": []
+  }
+}

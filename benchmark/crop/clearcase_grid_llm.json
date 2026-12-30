@@ -1,0 +1,105 @@
+{
+  "text": "{\"observations\":[{\"row\":1,\"col\":1,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为橙色包装，标识为 SUNVA\"},{\"row\":1,\"col\":2,\"observation\":\"visible\",\"observed\":\"NOVA-ENERGY-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为蓝色易拉罐，标识为 NOVA 能量气泡饮料\"},{\"row\":1,\"col\":3,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为青绿色包装，标识为 MINTA\"},{\"row\":1,\"col\":4,\"observation\":\"visible\",\"observed\":\"RUBI-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为红色包装，标识为 RUBI\"},{\"row\":1,\"col\":5,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为紫色包装，标识为 LUMA\"},{\"row\":2,\"col\":1,\"observation\":\"visible\",\"observed\":\"LUMA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为紫色包装，标识为 LUMA\"},{\"row\":2,\"col\":2,\"observation\":\"visible\",\"observed\":\"MINTA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为青绿色包装，标识为 MINTA\"},{\"row\":2,\"col\":3,\"observation\":\"unknown\",\"observed\":null,\"score\":0.0,\"reason\":\"规格无法确认，标识不在目录内\"},{\"row\":2,\"col\":4,\"observation\":\"visible\",\"observed\":\"SUNVA-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为橙色包装，标识为 SUNVA\"},{\"row\":2,\"col\":5,\"observation\":\"visible\",\"observed\":\"NOVA-ENERGY-330\",\"score\":1.0,\"reason\":\"清楚辨识，正面为蓝色易拉罐，标识为 NOVA 能量气泡饮料\"}]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0002988",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 498,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 12.477,
+    "prompt_price": "0.0056357",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 37571,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 4.829,
+    "time_to_generate": 7.648,
+    "total_price": "0.0059345",
+    "total_tokens": 38069
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "observations": [
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识，正面为橙色包装，标识为 SUNVA",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "reason": "清楚辨识，正面为蓝色易拉罐，标识为 NOVA 能量气泡饮料",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清楚辨识，正面为青绿色包装，标识为 MINTA",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "reason": "清楚辨识，正面为红色包装，标识为 RUBI",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清楚辨识，正面为紫色包装，标识为 LUMA",
+        "row": 1,
+        "score": 1
+      },
+      {
+        "col": 1,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "reason": "清楚辨识，正面为紫色包装，标识为 LUMA",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 2,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "reason": "清楚辨识，正面为青绿色包装，标识为 MINTA",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 3,
+        "observation": "unknown",
+        "observed": null,
+        "reason": "规格无法确认，标识不在目录内",
+        "row": 2,
+        "score": 0
+      },
+      {
+        "col": 4,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "reason": "清楚辨识，正面为橙色包装，标识为 SUNVA",
+        "row": 2,
+        "score": 1
+      },
+      {
+        "col": 5,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "reason": "清楚辨识，正面为蓝色易拉罐，标识为 NOVA 能量气泡饮料",
+        "row": 2,
+        "score": 1
+      }
+    ]
+  }
+}

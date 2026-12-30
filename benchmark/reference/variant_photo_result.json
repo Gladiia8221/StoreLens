@@ -1,0 +1,103 @@
+{
+  "result_json": "{\"observations\": [{\"row\": 1, \"col\": 1, \"observation\": \"unknown\", \"observed\": null, \"score\": 1.0, \"reason\": \"目录外或低置信 SKU，需复核；清楚辨识为 NOVA CLASSIC 330ml\"}, {\"row\": 1, \"col\": 2, \"observation\": \"visible\", \"observed\": \"NOVA-ENERGY-330\", \"score\": 1.0, \"reason\": \"清楚辨识为 NOVA 能量饮料 330ml\"}, {\"row\": 1, \"col\": 3, \"observation\": \"empty\", \"observed\": null, \"score\": 1.0, \"reason\": \"正面可见区域明确为空\"}, {\"row\": 1, \"col\": 4, \"observation\": \"visible\", \"observed\": \"MINTA-330\", \"score\": 1.0, \"reason\": \"清楚辨识为 薄荷气泡水 330ml\"}, {\"row\": 1, \"col\": 5, \"observation\": \"visible\", \"observed\": \"RUBI-330\", \"score\": 1.0, \"reason\": \"清楚辨识为 莓果苏打 330ml\"}, {\"row\": 1, \"col\": 6, \"observation\": \"visible\", \"observed\": \"SUNVA-330\", \"score\": 1.0, \"reason\": \"清楚辨识为 橙味汽水 330ml\"}, {\"row\": 2, \"col\": 1, \"observation\": \"visible\", \"observed\": \"LUMA-330\", \"score\": 1.0, \"reason\": \"清楚辨识为 葡萄气泡水 330ml\"}, {\"row\": 2, \"col\": 2, \"observation\": \"unknown\", \"observed\": null, \"score\": 0.5, \"reason\": \"目录外或低置信 SKU，需复核；品牌可辨，但规格无法确认\"}, {\"row\": 2, \"col\": 3, \"observation\": \"visible\", \"observed\": \"NOVA-ENERGY-330\", \"score\": 1.0, \"reason\": \"清楚辨识为 NOVA 能量饮料 330ml\"}, {\"row\": 2, \"col\": 4, \"observation\": \"unknown\", \"observed\": null, \"score\": 1.0, \"reason\": \"目录外或低置信 SKU，需复核；清楚辨识为 NOVA CLASSIC 330ml\"}, {\"row\": 2, \"col\": 5, \"observation\": \"empty\", \"observed\": null, \"score\": 1.0, \"reason\": \"正面可见区域明确为空\"}, {\"row\": 2, \"col\": 6, \"observation\": \"visible\", \"observed\": \"MINTA-330\", \"score\": 1.0, \"reason\": \"清楚辨识为 薄荷气泡水 330ml\"}], \"validation_summary\": {\"visible\": 7, \"empty\": 2, \"unknown\": 3, \"total\": 12, \"discarded_out_of_grid\": 0, \"duplicate_cells\": 0, \"missing_cells\": 0, \"human_review_required\": true}}",
+  "raw_observations": {
+    "observations": [
+      {
+        "row": 1,
+        "col": 1,
+        "observation": "visible",
+        "observed": "NOVA-CLASSIC",
+        "score": 1,
+        "reason": "清楚辨识为 NOVA CLASSIC 330ml"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "score": 1,
+        "reason": "清楚辨识为 NOVA 能量饮料 330ml"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "observation": "empty",
+        "observed": null,
+        "score": 1,
+        "reason": "正面可见区域明确为空"
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "score": 1,
+        "reason": "清楚辨识为 薄荷气泡水 330ml"
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "observation": "visible",
+        "observed": "RUBI-330",
+        "score": 1,
+        "reason": "清楚辨识为 莓果苏打 330ml"
+      },
+      {
+        "row": 1,
+        "col": 6,
+        "observation": "visible",
+        "observed": "SUNVA-330",
+        "score": 1,
+        "reason": "清楚辨识为 橙味汽水 330ml"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "observation": "visible",
+        "observed": "LUMA-330",
+        "score": 1,
+        "reason": "清楚辨识为 葡萄气泡水 330ml"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "observation": "visible",
+        "observed": "unknown",
+        "score": 0.5,
+        "reason": "品牌可辨，但规格无法确认"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "observation": "visible",
+        "observed": "NOVA-ENERGY-330",
+        "score": 1,
+        "reason": "清楚辨识为 NOVA 能量饮料 330ml"
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "observation": "visible",
+        "observed": "NOVA-CLASSIC",
+        "score": 1,
+        "reason": "清楚辨识为 NOVA CLASSIC 330ml"
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "observation": "empty",
+        "observed": null,
+        "score": 1,
+        "reason": "正面可见区域明确为空"
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "observation": "visible",
+        "observed": "MINTA-330",
+        "score": 1,
+        "reason": "清楚辨识为 薄荷气泡水 330ml"
+      }
+    ]
+  }
+}

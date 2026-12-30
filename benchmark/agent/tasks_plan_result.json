@@ -1,0 +1,26 @@
+{
+  "decision": {
+    "action": "call",
+    "calls": [
+      {
+        "tool": "task_summary",
+        "query": "整改任务",
+        "store": "",
+        "period": "last7",
+        "status": "pending",
+        "sku": "",
+        "limit": 5
+      },
+      {
+        "tool": "store_ranking",
+        "query": "门店合规率",
+        "store": "",
+        "period": "last7",
+        "status": "all",
+        "sku": "",
+        "limit": 5
+      }
+    ],
+    "selected_ids": []
+  }
+}

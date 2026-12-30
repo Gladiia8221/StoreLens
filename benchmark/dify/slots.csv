@@ -1,0 +1,49 @@
+﻿case,version,row,col,observation,observed,score,reason,truth_status,truth_sku,brand_hint,raw_observation,raw_sku,raw_score,correct,outside_catalog
+warm,original,1,1,visible,MINTA-330,1.0,清楚辨识，正面 MINTA,visible,MINTA-330,,visible,MINTA-330,1,True,False
+warm,original,1,2,visible,NOVA-330,1.0,清楚辨识，正面 NOVA,visible,NOVA-330,,visible,NOVA-330,1,True,False
+warm,original,1,3,visible,SUNVA-330,1.0,清楚辨识，正面 SUNVA,visible,SUNVA-330,,visible,SUNVA-330,1,True,False
+warm,original,1,4,visible,RUBI-330,1.0,清楚辨识，正面 RUBI,empty,,,visible,RUBI-330,1,False,False
+warm,original,1,5,visible,LUMA-330,1.0,清楚辨识，正面 LUMA,visible,RUBI-330,,visible,LUMA-330,1,False,False
+warm,original,1,6,unknown,,0.0,低置信空位，需复核；正面区域为空,visible,LUMA-330,,empty,,0,False,False
+warm,original,2,1,visible,LUMA-330,1.0,清楚辨识，正面 LUMA,visible,LUMA-330,,visible,LUMA-330,1,True,False
+warm,original,2,2,visible,RUBI-330,1.0,清楚辨识，正面 RUBI,visible,RUBI-330,,visible,RUBI-330,1,True,False
+warm,original,2,3,visible,NOVA-330,1.0,清楚辨识，正面 NOVA,visible,NOVA-330,,visible,NOVA-330,1,True,False
+warm,original,2,4,unknown,,0.0,无法确认，未在目录中列出,unknown,,,unknown,,0,True,False
+warm,original,2,5,visible,MINTA-330,1.0,清楚辨识，正面 MINTA,visible,MINTA-330,,visible,MINTA-330,1,True,False
+warm,original,2,6,visible,SUNVA-330,1.0,清楚辨识，正面 SUNVA,visible,SUNVA-330,,visible,SUNVA-330,1,True,False
+cool,original,1,1,unknown,,1.0,目录外或低置信 SKU，需复核；清楚辨识且能对应目录中确切 SKU,visible,NOVA-330,,visible,NOVA,1,False,True
+cool,original,1,2,unknown,,1.0,目录外或低置信 SKU，需复核；清楚辨识且能对应目录中确切 SKU,visible,NOVA-330,,visible,LUMA,1,False,True
+cool,original,1,3,unknown,,0.0,规格无法确认,visible,LUMA-330,,unknown,,0,False,False
+cool,original,1,4,unknown,,1.0,目录外或低置信 SKU，需复核；清楚辨识且能对应目录中确切 SKU,empty,,,visible,SUNVA,1,False,True
+cool,original,1,5,unknown,,0.0,低置信空位，需复核；正面可见区域明确为空,visible,MINTA-330,,empty,,0,False,False
+cool,original,1,6,unknown,,0.0,规格无法确认,visible,SUNVA-330,,unknown,,0,False,False
+cool,original,2,1,unknown,,1.0,目录外或低置信 SKU，需复核；清楚辨识且能对应目录中确切 SKU,visible,RUBI-330,,visible,RUBI,1,False,True
+cool,original,2,2,unknown,,1.0,目录外或低置信 SKU，需复核；清楚辨识且能对应目录中确切 SKU,empty,,,visible,SUNVA,1,False,True
+cool,original,2,3,unknown,,0.0,规格无法确认,visible,SUNVA-330,,unknown,,0,False,False
+cool,original,2,4,unknown,,0.0,低置信空位，需复核；正面可见区域明确为空,unknown,,,empty,,0,True,False
+cool,original,2,5,unknown,,1.0,目录外或低置信 SKU，需复核；清楚辨识且能对应目录中确切 SKU,visible,LUMA-330,,visible,LUMA,1,False,True
+cool,original,2,6,unknown,,1.0,目录外或低置信 SKU，需复核；清楚辨识且能对应目录中确切 SKU,visible,MINTA-330,,visible,MINTA,1,False,True
+warm,strict,1,1,visible,MINTA-330,1.0,清楚辨识到 MINTA 气泡水，正面包装可见,visible,MINTA-330,,visible,MINTA-330,1,True,False
+warm,strict,1,2,visible,NOVA-330,1.0,清楚辨识到 NOVA 可乐，正面包装可见,visible,NOVA-330,,visible,NOVA-330,1,True,False
+warm,strict,1,3,visible,SUNVA-330,1.0,清楚辨识到 SUNVA 气泡水，正面包装可见,visible,SUNVA-330,,visible,SUNVA-330,1,True,False
+warm,strict,1,4,unknown,,0.0,无法确认具体 SKU，包装不明,empty,,,unknown,,0,False,False
+warm,strict,1,5,visible,RUBI-330,1.0,清楚辨识到 RUBI 苏打，正面包装可见,visible,RUBI-330,,visible,RUBI-330,1,True,False
+warm,strict,1,6,visible,LUMA-330,1.0,清楚辨识到 LUMA 气泡水，正面包装可见,visible,LUMA-330,,visible,LUMA-330,1,True,False
+warm,strict,2,1,visible,LUMA-330,1.0,清楚辨识到 LUMA 气泡水，正面包装可见,visible,LUMA-330,,visible,LUMA-330,1,True,False
+warm,strict,2,2,visible,RUBI-330,1.0,清楚辨识到 RUBI 苏打，正面包装可见,visible,RUBI-330,,visible,RUBI-330,1,True,False
+warm,strict,2,3,visible,NOVA-330,1.0,清楚辨识到 NOVA 可乐，正面包装可见,visible,NOVA-330,,visible,NOVA-330,1,True,False
+warm,strict,2,4,unknown,,0.0,无法确认具体 SKU，包装不明,unknown,,,unknown,,0,True,False
+warm,strict,2,5,empty,,1.0,可见区域明确为空,visible,MINTA-330,,empty,,1,False,False
+warm,strict,2,6,visible,SUNVA-330,1.0,清楚辨识到 SUNVA 气泡水，正面包装可见,visible,SUNVA-330,,visible,SUNVA-330,1,True,False
+cool,strict,1,1,visible,NOVA-330,1.0,清楚辨识且能对应目录中确切 SKU,visible,NOVA-330,,visible,NOVA-330,1,True,False
+cool,strict,1,2,visible,LUMA-330,1.0,清楚辨识且能对应目录中确切 SKU,visible,NOVA-330,,visible,LUMA-330,1,False,False
+cool,strict,1,3,unknown,,0.0,规格无法确认,visible,LUMA-330,,unknown,,0,False,False
+cool,strict,1,4,visible,SUNVA-330,1.0,清楚辨识且能对应目录中确切 SKU,empty,,,visible,SUNVA-330,1,False,False
+cool,strict,1,5,empty,,1.0,正面可见区域明确为空,visible,MINTA-330,,empty,,1,False,False
+cool,strict,1,6,empty,,1.0,正面可见区域明确为空,visible,SUNVA-330,,empty,,1,False,False
+cool,strict,2,1,visible,RUBI-330,1.0,清楚辨识且能对应目录中确切 SKU,visible,RUBI-330,,visible,RUBI-330,1,True,False
+cool,strict,2,2,visible,SUNVA-330,1.0,清楚辨识且能对应目录中确切 SKU,empty,,,visible,SUNVA-330,1,False,False
+cool,strict,2,3,unknown,,0.0,规格无法确认,visible,SUNVA-330,,unknown,,0,False,False
+cool,strict,2,4,empty,,1.0,正面可见区域明确为空,unknown,,,empty,,1,False,False
+cool,strict,2,5,empty,,1.0,正面可见区域明确为空,visible,LUMA-330,,empty,,1,False,False
+cool,strict,2,6,empty,,1.0,正面可见区域明确为空,visible,MINTA-330,,empty,,1,False,False

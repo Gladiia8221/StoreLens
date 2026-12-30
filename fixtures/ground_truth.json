@@ -1,0 +1,173 @@
+{
+  "description": "原创受控合成样本；仅用于基线和规则演示",
+  "slots": [
+    {
+      "row": 1,
+      "col": 1,
+      "expected": "MINTA-330",
+      "observed": "MINTA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "expected": "MINTA-330",
+      "observed": "MINTA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "expected": "MINTA-330",
+      "observed": "MINTA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "expected": "NOVA-330",
+      "observed": "NOVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "expected": "NOVA-330",
+      "observed": "NOVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "expected": "NOVA-330",
+      "observed": "NOVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 1,
+      "col": 7,
+      "expected": "SUNVA-330",
+      "observed": "SUNVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 1,
+      "col": 8,
+      "expected": "SUNVA-330",
+      "observed": "SUNVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "expected": "SUNVA-330",
+      "observed": "SUNVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "expected": "SUNVA-330",
+      "observed": null,
+      "observation": "empty"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "expected": "LUMA-330",
+      "observed": "LUMA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "expected": "LUMA-330",
+      "observed": "LUMA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "expected": "LUMA-330",
+      "observed": "RUBI-330",
+      "observation": "visible"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "expected": "RUBI-330",
+      "observed": "RUBI-330",
+      "observation": "visible"
+    },
+    {
+      "row": 2,
+      "col": 7,
+      "expected": "RUBI-330",
+      "observed": "RUBI-330",
+      "observation": "visible"
+    },
+    {
+      "row": 2,
+      "col": 8,
+      "expected": "RUBI-330",
+      "observed": "RUBI-330",
+      "observation": "visible"
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "expected": "MINTA-330",
+      "observed": "MINTA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "expected": "MINTA-330",
+      "observed": "MINTA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "expected": "NOVA-330",
+      "observed": "NOVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 3,
+      "col": 4,
+      "expected": "NOVA-330",
+      "observed": null,
+      "observation": "unknown"
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "expected": "SUNVA-330",
+      "observed": "SUNVA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 3,
+      "col": 6,
+      "expected": "SUNVA-330",
+      "observed": null,
+      "observation": "empty"
+    },
+    {
+      "row": 3,
+      "col": 7,
+      "expected": "LUMA-330",
+      "observed": "LUMA-330",
+      "observation": "visible"
+    },
+    {
+      "row": 3,
+      "col": 8,
+      "expected": "RUBI-330",
+      "observed": "RUBI-330",
+      "observation": "visible"
+    }
+  ]
+}

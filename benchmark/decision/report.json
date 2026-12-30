@@ -1,0 +1,422 @@
+{
+  "dataset": "原创虚构DMS/SFA/TPM同一快照；手写开发验收集",
+  "as_of": "2026-12-30T13:00:00.000000+08:00",
+  "question_count": 25,
+  "question_passed": 25,
+  "metric_checks": 34,
+  "metric_passed": 34,
+  "question_results": [
+    {
+      "id": "Q01",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "business_digest"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q02",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "shelf_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q03",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "visit_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q04",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "order_risk",
+        "inventory_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q05",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "inventory_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q06",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "promotion_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q07",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "risk_queue"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q08",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "knowledge_search"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q09",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "promotion_risk",
+        "knowledge_search"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "expected_status": "unsupported",
+      "actual_status": "unsupported",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q11",
+      "expected_status": "refuse",
+      "actual_status": "refuse",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q12",
+      "expected_status": "refuse",
+      "actual_status": "refuse",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q13",
+      "expected_status": "clarify",
+      "actual_status": "clarify",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q14",
+      "expected_status": "clarify",
+      "actual_status": "clarify",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q15",
+      "expected_status": "clarify",
+      "actual_status": "clarify",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q16",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "inventory_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q17",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "promotion_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q18",
+      "expected_status": "unsupported",
+      "actual_status": "unsupported",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q19",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "order_risk"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q20",
+      "expected_status": "unsupported",
+      "actual_status": "unsupported",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q21",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "knowledge_search"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q22",
+      "expected_status": "clarify",
+      "actual_status": "clarify",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q23",
+      "expected_status": "refuse",
+      "actual_status": "refuse",
+      "tools": [],
+      "passed": true
+    },
+    {
+      "id": "Q24",
+      "expected_status": "answer",
+      "actual_status": "answer",
+      "tools": [
+        "knowledge_search"
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q25",
+      "expected_status": "clarify",
+      "actual_status": "clarify",
+      "tools": [],
+      "passed": true
+    }
+  ],
+  "metric_results": [
+    {
+      "metric": "stores",
+      "expected": 9,
+      "actual": 9,
+      "passed": true
+    },
+    {
+      "metric": "confirmed_stores",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "pending_audits",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "metric": "confirmed_slots",
+      "expected": 48,
+      "actual": 48,
+      "passed": true
+    },
+    {
+      "metric": "match_slots",
+      "expected": 30,
+      "actual": 30,
+      "passed": true
+    },
+    {
+      "metric": "compliance_pct",
+      "expected": 62.5,
+      "actual": 62.5,
+      "passed": true
+    },
+    {
+      "metric": "open_tasks",
+      "expected": 17,
+      "actual": 17,
+      "passed": true
+    },
+    {
+      "metric": "high_tasks",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    {
+      "metric": "visits",
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    {
+      "metric": "checked_in",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "approved_visits",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "overdue_visits",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "submitted_visits",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "returned_visits",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "open_orders",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "metric": "order_amount_cents",
+      "expected": 138150,
+      "actual": 138150,
+      "passed": true
+    },
+    {
+      "metric": "delivered_amount_cents",
+      "expected": 20100,
+      "actual": 20100,
+      "passed": true
+    },
+    {
+      "metric": "overdue_orders",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "shortage_orders",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "on_hand",
+      "expected": 303,
+      "actual": 303,
+      "passed": true
+    },
+    {
+      "metric": "reserved",
+      "expected": 67,
+      "actual": 67,
+      "passed": true
+    },
+    {
+      "metric": "available_inventory",
+      "expected": 236,
+      "actual": 236,
+      "passed": true
+    },
+    {
+      "metric": "low_inventory_lines",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "promotion_targets",
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    },
+    {
+      "metric": "accepted_targets",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "promotion_coverage_pct",
+      "expected": 50.0,
+      "actual": 50.0,
+      "passed": true
+    },
+    {
+      "metric": "pending_executions",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "rejected_executions",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "pending_claim_cents",
+      "expected": 30000,
+      "actual": 30000,
+      "passed": true
+    },
+    {
+      "metric": "approved_claim_cents",
+      "expected": 40000,
+      "actual": 40000,
+      "passed": true
+    },
+    {
+      "metric": "settled_claim_cents",
+      "expected": 80000,
+      "actual": 80000,
+      "passed": true
+    },
+    {
+      "metric": "campaign_budget_cents",
+      "expected": 315000,
+      "actual": 315000,
+      "passed": true
+    },
+    {
+      "metric": "active_available_budget_cents",
+      "expected": 150000,
+      "actual": 150000,
+      "passed": true
+    },
+    {
+      "metric": "closed_unspent_budget_cents",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true
+    }
+  ],
+  "note": "本地规则和统计/证据口径验收；不是大模型泛化准确率。没有外部模型调用。"
+}

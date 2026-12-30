@@ -1,0 +1,1 @@
+"""StoreLens retail audit MVP."""

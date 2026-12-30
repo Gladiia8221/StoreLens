@@ -1,0 +1,33 @@
+{
+  "text": "{\"action\":\"answer\",\"calls\":[],\"selected_ids\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}",
+  "reasoning_content": "",
+  "usage": {
+    "completion_price": "0.0000186",
+    "completion_price_unit": "0.000001",
+    "completion_tokens": 31,
+    "completion_unit_price": "0.6",
+    "currency": "USD",
+    "latency": 1.719,
+    "prompt_price": "0.0001836",
+    "prompt_price_unit": "0.000001",
+    "prompt_tokens": 1224,
+    "prompt_unit_price": "0.15",
+    "time_to_first_token": 1.718,
+    "time_to_generate": 0.001,
+    "total_price": "0.0002022",
+    "total_tokens": 1255
+  },
+  "finish_reason": "stop",
+  "structured_output": {
+    "action": "answer",
+    "calls": [],
+    "selected_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ]
+  }
+}

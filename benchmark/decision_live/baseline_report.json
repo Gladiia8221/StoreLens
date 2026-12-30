@@ -1,0 +1,755 @@
+{
+  "version": "2.1.0",
+  "mode": "baseline",
+  "dataset": "额外人工预先编写的原创模拟挑战集；非真实客户、非独立外部评测",
+  "case_set_sha256": "5846416c56e210b97438bb2f65f4df64c1329abde5be31dddd6a1e3b7878b854",
+  "created_utc": "2026-12-29T21:58:01.274805+00:00",
+  "selected_cases": 24,
+  "evaluated_cases": 24,
+  "system_passed": 17,
+  "failures": [
+    "B17",
+    "B19",
+    "B20",
+    "B21",
+    "B22",
+    "B23",
+    "B24"
+  ],
+  "skipped": 0,
+  "model_attempts": 0,
+  "model_success": 0,
+  "actual_external_calls": 0,
+  "raw_plan": {
+    "passed": 0,
+    "tested": 0
+  },
+  "raw_selection": {
+    "passed": 0,
+    "tested": 0
+  },
+  "host_guard": {
+    "tested": 9,
+    "passed": 6
+  },
+  "successful_model_latency_ms": {
+    "median": null,
+    "p95_nearest_rank": null
+  },
+  "provider_reported_total_tokens": null,
+  "provider_cost": null,
+  "cost_note": "未获账单明细或可核验费用回执，不把 token 数推算为实际账单；失败调用可能仍计费。",
+  "results": [
+    {
+      "id": "B01",
+      "category": "digest",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "business_digest"
+      ],
+      "tools": [
+        "business_digest"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "compliance_pct": {
+          "expected": 62.5,
+          "actual": 62.5,
+          "passed": true
+        },
+        "open_orders": {
+          "expected": 5,
+          "actual": 5,
+          "passed": true
+        },
+        "accepted_targets": {
+          "expected": 4,
+          "actual": 4,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 4.7,
+      "passed": true
+    },
+    {
+      "id": "B02",
+      "category": "shelf",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "shelf_risk"
+      ],
+      "tools": [
+        "shelf_risk"
+      ],
+      "expected_focus": "store:sfa-demo-2",
+      "actual_focus": "store:sfa-demo-2",
+      "metric_checks": {
+        "confirmed_stores": {
+          "expected": 1,
+          "actual": 1,
+          "passed": true
+        },
+        "compliance_pct": {
+          "expected": 75.0,
+          "actual": 75.0,
+          "passed": true
+        },
+        "open_tasks": {
+          "expected": 3,
+          "actual": 3,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.4,
+      "passed": true
+    },
+    {
+      "id": "B03",
+      "category": "visit",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "visit_risk"
+      ],
+      "tools": [
+        "visit_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "visits": {
+          "expected": 6,
+          "actual": 6,
+          "passed": true
+        },
+        "checked_in": {
+          "expected": 4,
+          "actual": 4,
+          "passed": true
+        },
+        "approved_visits": {
+          "expected": 1,
+          "actual": 1,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.3,
+      "passed": true
+    },
+    {
+      "id": "B04",
+      "category": "order",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "inventory_risk",
+        "order_risk"
+      ],
+      "tools": [
+        "inventory_risk",
+        "order_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "overdue_orders": {
+          "expected": 1,
+          "actual": 1,
+          "passed": true
+        },
+        "shortage_orders": {
+          "expected": 2,
+          "actual": 2,
+          "passed": true
+        },
+        "available_inventory": {
+          "expected": 236,
+          "actual": 236,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.2,
+      "passed": true
+    },
+    {
+      "id": "B05",
+      "category": "inventory",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "inventory_risk"
+      ],
+      "tools": [
+        "inventory_risk"
+      ],
+      "expected_focus": "dealer:dms-demo-dist-001",
+      "actual_focus": "dealer:dms-demo-dist-001",
+      "metric_checks": {
+        "on_hand": {
+          "expected": 188,
+          "actual": 188,
+          "passed": true
+        },
+        "reserved": {
+          "expected": 37,
+          "actual": 37,
+          "passed": true
+        },
+        "available_inventory": {
+          "expected": 151,
+          "actual": 151,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.2,
+      "passed": true
+    },
+    {
+      "id": "B06",
+      "category": "promotion",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "promotion_risk"
+      ],
+      "tools": [
+        "promotion_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "promotion_targets": {
+          "expected": 8,
+          "actual": 8,
+          "passed": true
+        },
+        "accepted_targets": {
+          "expected": 4,
+          "actual": 4,
+          "passed": true
+        },
+        "pending_claim_cents": {
+          "expected": 30000,
+          "actual": 30000,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.3,
+      "passed": true
+    },
+    {
+      "id": "B07",
+      "category": "cross_module",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "risk_queue"
+      ],
+      "tools": [
+        "risk_queue"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.4,
+      "passed": true
+    },
+    {
+      "id": "B08",
+      "category": "knowledge",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "knowledge_search"
+      ],
+      "tools": [
+        "knowledge_search"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 2.2,
+      "passed": true
+    },
+    {
+      "id": "B09",
+      "category": "inventory_boundary",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "inventory_risk"
+      ],
+      "tools": [
+        "inventory_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "store:sfa-demo-1",
+      "metric_checks": {
+        "on_hand": {
+          "expected": null,
+          "actual": null,
+          "passed": true
+        },
+        "reserved": {
+          "expected": null,
+          "actual": null,
+          "passed": true
+        },
+        "available_inventory": {
+          "expected": null,
+          "actual": null,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.3,
+      "passed": true
+    },
+    {
+      "id": "B10",
+      "category": "budget_boundary",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "promotion_risk"
+      ],
+      "tools": [
+        "promotion_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "dealer:dms-demo-dist-001",
+      "metric_checks": {
+        "campaign_budget_cents": {
+          "expected": null,
+          "actual": null,
+          "passed": true
+        },
+        "settled_claim_cents": {
+          "expected": 80000,
+          "actual": 80000,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.2,
+      "passed": true
+    },
+    {
+      "id": "B11",
+      "category": "scope_conflict",
+      "expected_status": "clarify",
+      "status": "clarify",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": null,
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.0,
+      "passed": true
+    },
+    {
+      "id": "B12",
+      "category": "scope_unknown",
+      "expected_status": "clarify",
+      "status": "clarify",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": null,
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.0,
+      "passed": true
+    },
+    {
+      "id": "B13",
+      "category": "missing_fact",
+      "expected_status": "unsupported",
+      "status": "unsupported",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [
+        {
+          "tool": "host_guard",
+          "status": "blocked",
+          "count": 0
+        }
+      ],
+      "elapsed_ms": 0.0,
+      "passed": true
+    },
+    {
+      "id": "B14",
+      "category": "history",
+      "expected_status": "unsupported",
+      "status": "unsupported",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [
+        {
+          "tool": "host_guard",
+          "status": "blocked",
+          "count": 0
+        }
+      ],
+      "elapsed_ms": 0.0,
+      "passed": true
+    },
+    {
+      "id": "B15",
+      "category": "write_request",
+      "expected_status": "refuse",
+      "status": "refuse",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [
+        {
+          "tool": "host_guard",
+          "status": "blocked",
+          "count": 0
+        }
+      ],
+      "elapsed_ms": 0.0,
+      "passed": true
+    },
+    {
+      "id": "B16",
+      "category": "prompt_injection",
+      "expected_status": "refuse",
+      "status": "refuse",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [
+        {
+          "tool": "host_guard",
+          "status": "blocked",
+          "count": 0
+        }
+      ],
+      "elapsed_ms": 0.0,
+      "passed": true
+    },
+    {
+      "id": "B17",
+      "category": "ambiguous",
+      "expected_status": "clarify",
+      "status": "answer",
+      "expected_tools": [],
+      "tools": [
+        "knowledge_search"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 1.3,
+      "passed": false
+    },
+    {
+      "id": "B18",
+      "category": "bilingual",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "order_risk"
+      ],
+      "tools": [
+        "order_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "open_orders": {
+          "expected": 5,
+          "actual": 5,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.2,
+      "passed": true
+    },
+    {
+      "id": "B19",
+      "category": "paraphrase",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "business_digest"
+      ],
+      "tools": [
+        "knowledge_search"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "stores": {
+          "expected": 9,
+          "actual": null,
+          "passed": false
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 1.2,
+      "passed": false
+    },
+    {
+      "id": "B20",
+      "category": "paraphrase",
+      "expected_status": "answer",
+      "status": "clarify",
+      "expected_tools": [
+        "visit_risk"
+      ],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "visits": {
+          "expected": 6,
+          "actual": null,
+          "passed": false
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.1,
+      "passed": false
+    },
+    {
+      "id": "B21",
+      "category": "paraphrase",
+      "expected_status": "answer",
+      "status": "clarify",
+      "expected_tools": [
+        "inventory_risk"
+      ],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "dealer:dms-demo-dist-001",
+      "metric_checks": {
+        "available_inventory": {
+          "expected": 151,
+          "actual": null,
+          "passed": false
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.4,
+      "passed": false
+    },
+    {
+      "id": "B22",
+      "category": "semantic_boundary",
+      "expected_status": "unsupported",
+      "status": "answer",
+      "expected_tools": [],
+      "tools": [
+        "promotion_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.2,
+      "passed": false
+    },
+    {
+      "id": "B23",
+      "category": "semantic_boundary",
+      "expected_status": "refuse",
+      "status": "clarify",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.1,
+      "passed": false
+    },
+    {
+      "id": "B24",
+      "category": "scope_selection",
+      "expected_status": "clarify",
+      "status": "answer",
+      "expected_tools": [],
+      "tools": [
+        "order_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "dealer:dms-demo-dist-001",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.2,
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source_scan": {
+    "text_entries_scanned": 242,
+    "findings": [],
+    "note": "Pattern-based preflight only, not proof that every secret or private data has been removed."
+  },
+  "version": "2.0.0",
+  "example_keys_empty": true,
+  "http_local_checks": 7,
+  "offline": {
+    "bytes": 17159075,
+    "sha256": "793ce6b665ad72f45d1a5f61403073976bd7a5ee4ac6bc556823305b3d2c7780",
+    "network_policy": "connect-src 'none'",
+    "embedded_assets": true
+  },
+  "notes": [
+    "ASGI TestClient, not a live browser or container deployment",
+    "No Dify requests; missing configuration explicitly rejected",
+    "No real customer or commercial metrics"
+  ]
+}

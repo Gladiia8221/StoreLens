@@ -1,0 +1,177 @@
+{
+  "evidence": [
+    {
+      "row": 1,
+      "col": 1,
+      "ocr_text": "—\n\ns\n\nNO\n\nCLASSIC\n\n\\/\n\n-",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.2424,
+      "color": 0.5481,
+      "edge": 0.1184,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "ocr_text": "4 a.\n\nNOVA\n\nENERGY",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.2826,
+      "color": 0.6521,
+      "edge": 0.108,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "ocr_text": "=\n\na\n\n4\n\nee\n\na\n\n&\n\n&\n\nee\n\nM4\n\ne\n\n8",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 1.0,
+      "color": 0.0,
+      "edge": 0.0,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "ocr_text": "rs: N\n\nMINTA\n\nZS",
+      "ocr_ok": true,
+      "brands": [
+        "Minta"
+      ],
+      "skus": [],
+      "dark": 0.4575,
+      "color": 0.5578,
+      "edge": 0.139,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "ocr_text": "=\n\n—\n\nRUBI\n\nXG\n\nf@~\n\n6e,\n\n@-r\n\n(ee",
+      "ocr_ok": true,
+      "brands": [
+        "Rubi"
+      ],
+      "skus": [],
+      "dark": 0.4702,
+      "color": 0.505,
+      "edge": 0.1266,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.1445,
+      "color": 0.7045,
+      "edge": 0.1078,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "ocr_text": "ak\n\nLUMA\n\na",
+      "ocr_ok": true,
+      "brands": [
+        "Luma"
+      ],
+      "skus": [],
+      "dark": 0.4499,
+      "color": 0.5156,
+      "edge": 0.132,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.345,
+      "color": 0.0,
+      "edge": 0.0734,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "ocr_text": "hn J\n\nENERGY",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.2926,
+      "color": 0.6133,
+      "edge": 0.1124,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "ocr_text": "—\n\ni\n\n—\n\na\\\n\nNOVA\n\nCLASSIC\n\n_",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.2616,
+      "color": 0.5411,
+      "edge": 0.1248,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.994,
+      "color": 0.0,
+      "edge": 0.0039,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "ocr_text": "jAl®\n\nMINTA\n\nZz\n\nLag\n\nSN",
+      "ocr_ok": true,
+      "brands": [
+        "Minta"
+      ],
+      "skus": [],
+      "dark": 0.546,
+      "color": 0.5,
+      "edge": 0.1473,
+      "empty_support": false,
+      "readable_text": true
+    }
+  ],
+  "meta": {
+    "ocr_available": true,
+    "ocr_ok_cells": 12,
+    "elapsed_ms": 705
+  }
+}

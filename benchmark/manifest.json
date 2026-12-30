@@ -1,0 +1,284 @@
+[
+  {
+    "id": "controlled",
+    "name": "受控渲染 · 3×8",
+    "file": "calibrated_shelf.jpg",
+    "layout": {
+      "left": 0.035,
+      "top": 0.04,
+      "right": 0.965,
+      "bottom": 0.96
+    },
+    "actual": [
+      [
+        "MINTA-330",
+        "MINTA-330",
+        "MINTA-330",
+        "NOVA-330",
+        "NOVA-330",
+        "NOVA-330",
+        "SUNVA-330",
+        "SUNVA-330"
+      ],
+      [
+        "SUNVA-330",
+        null,
+        "LUMA-330",
+        "LUMA-330",
+        "RUBI-330",
+        "RUBI-330",
+        "RUBI-330",
+        "RUBI-330"
+      ],
+      [
+        "MINTA-330",
+        "MINTA-330",
+        "NOVA-330",
+        "UNKNOWN",
+        "SUNVA-330",
+        null,
+        "LUMA-330",
+        "RUBI-330"
+      ]
+    ],
+    "plan": [
+      [
+        "MINTA-330",
+        "MINTA-330",
+        "MINTA-330",
+        "NOVA-330",
+        "NOVA-330",
+        "NOVA-330",
+        "SUNVA-330",
+        "SUNVA-330"
+      ],
+      [
+        "SUNVA-330",
+        "SUNVA-330",
+        "LUMA-330",
+        "LUMA-330",
+        "LUMA-330",
+        "RUBI-330",
+        "RUBI-330",
+        "RUBI-330"
+      ],
+      [
+        "MINTA-330",
+        "MINTA-330",
+        "NOVA-330",
+        "NOVA-330",
+        "SUNVA-330",
+        "SUNVA-330",
+        "LUMA-330",
+        "RUBI-330"
+      ]
+    ],
+    "catalog": [
+      "MINTA-330",
+      "NOVA-330",
+      "SUNVA-330",
+      "LUMA-330",
+      "RUBI-330"
+    ]
+  },
+  {
+    "id": "multi",
+    "name": "多规格生成货架 · 3×8",
+    "file": "simulated_store.png",
+    "layout": {
+      "left": 0.045,
+      "top": 0.015,
+      "right": 0.975,
+      "bottom": 0.99
+    },
+    "actual": [
+      [
+        "MINTA-CAN",
+        "NOVA-CAN",
+        "SUNVA-CAN",
+        "LUMA-CAN",
+        "RUBI-CAN",
+        "MINTA-CAN",
+        "NOVA-CAN",
+        "SUNVA-CAN"
+      ],
+      [
+        "MINTA-PET",
+        "NOVA-PET",
+        "SUNVA-PET",
+        "LUMA-PET",
+        null,
+        "RUBI-PET",
+        "MINTA-PET",
+        "SUNVA-PET"
+      ],
+      [
+        "LUMA-ENERGY",
+        "RUBI-ENERGY",
+        null,
+        "MINTA-ENERGY",
+        "NOVA-ENERGY",
+        "SUNVA-ENERGY",
+        "LUMA-ENERGY",
+        "RUBI-ENERGY"
+      ]
+    ],
+    "plan": [
+      [
+        "MINTA-CAN",
+        "NOVA-CAN",
+        "SUNVA-CAN",
+        "RUBI-CAN",
+        "LUMA-CAN",
+        "MINTA-CAN",
+        "NOVA-CAN",
+        "SUNVA-CAN"
+      ],
+      [
+        "MINTA-PET",
+        "NOVA-PET",
+        "SUNVA-PET",
+        "LUMA-PET",
+        "RUBI-PET",
+        "RUBI-PET",
+        "MINTA-PET",
+        "NOVA-PET"
+      ],
+      [
+        "LUMA-ENERGY",
+        "RUBI-ENERGY",
+        "NOVA-ENERGY",
+        "MINTA-ENERGY",
+        "NOVA-ENERGY",
+        "SUNVA-ENERGY",
+        "LUMA-ENERGY",
+        "RUBI-ENERGY"
+      ]
+    ],
+    "catalog": [
+      "MINTA-CAN",
+      "NOVA-CAN",
+      "SUNVA-CAN",
+      "LUMA-CAN",
+      "RUBI-CAN",
+      "MINTA-PET",
+      "NOVA-PET",
+      "SUNVA-PET",
+      "LUMA-PET",
+      "RUBI-PET",
+      "MINTA-ENERGY",
+      "NOVA-ENERGY",
+      "SUNVA-ENERGY",
+      "LUMA-ENERGY",
+      "RUBI-ENERGY"
+    ]
+  },
+  {
+    "id": "warm",
+    "name": "暖光生成货架 · 2×6",
+    "file": "eval/warm.png",
+    "layout": {
+      "left": 0.035,
+      "top": 0.02,
+      "right": 0.965,
+      "bottom": 0.99
+    },
+    "actual": [
+      [
+        "MINTA-330",
+        "NOVA-330",
+        "SUNVA-330",
+        null,
+        "RUBI-330",
+        "LUMA-330"
+      ],
+      [
+        "LUMA-330",
+        "RUBI-330",
+        "NOVA-330",
+        "UNKNOWN",
+        "MINTA-330",
+        "SUNVA-330"
+      ]
+    ],
+    "plan": [
+      [
+        "MINTA-330",
+        "NOVA-330",
+        "SUNVA-330",
+        "SUNVA-330",
+        "LUMA-330",
+        "RUBI-330"
+      ],
+      [
+        "LUMA-330",
+        "RUBI-330",
+        "NOVA-330",
+        "RUBI-330",
+        "MINTA-330",
+        "SUNVA-330"
+      ]
+    ],
+    "catalog": [
+      "MINTA-330",
+      "NOVA-330",
+      "SUNVA-330",
+      "LUMA-330",
+      "RUBI-330"
+    ]
+  },
+  {
+    "id": "cool",
+    "name": "冷光生成货架 · 2×6",
+    "file": "eval/cool.png",
+    "layout": {
+      "left": 0.035,
+      "top": 0.04,
+      "right": 0.965,
+      "bottom": 0.99
+    },
+    "actual": [
+      [
+        "NOVA-330",
+        "NOVA-330",
+        "LUMA-330",
+        null,
+        "MINTA-330",
+        "SUNVA-330"
+      ],
+      [
+        "RUBI-330",
+        null,
+        "SUNVA-330",
+        "UNKNOWN",
+        "LUMA-330",
+        "MINTA-330"
+      ]
+    ],
+    "plan": [
+      [
+        "NOVA-330",
+        "NOVA-330",
+        "LUMA-330",
+        "LUMA-330",
+        "MINTA-330",
+        "SUNVA-330"
+      ],
+      [
+        "RUBI-330",
+        "RUBI-330",
+        "SUNVA-330",
+        "NOVA-330",
+        "LUMA-330",
+        "MINTA-330"
+      ]
+    ],
+    "catalog": [
+      "MINTA-330",
+      "NOVA-330",
+      "SUNVA-330",
+      "LUMA-330",
+      "RUBI-330"
+    ]
+  }
+]

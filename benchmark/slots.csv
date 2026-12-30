@@ -1,0 +1,469 @@
+﻿row,col,observed,observation,score,reason,brand_hint,ocr_text,evidence,ocr_ok,case,group,method,truth_status,truth_sku
+1,1,MINTA-330,visible,0.945,封闭样本目录匹配,MINTA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,MINTA-330
+1,2,MINTA-330,visible,0.943,封闭样本目录匹配,MINTA,,色相覆盖 94%，领先差 94%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,MINTA-330
+1,3,MINTA-330,visible,0.945,封闭样本目录匹配,MINTA,,色相覆盖 94%，领先差 94%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,MINTA-330
+1,4,NOVA-330,visible,0.948,封闭样本目录匹配,NOVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,NOVA-330
+1,5,NOVA-330,visible,0.948,封闭样本目录匹配,NOVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,NOVA-330
+1,6,NOVA-330,visible,0.949,封闭样本目录匹配,NOVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,NOVA-330
+1,7,SUNVA-330,visible,0.947,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,SUNVA-330
+1,8,SUNVA-330,visible,0.947,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,SUNVA-330
+2,1,SUNVA-330,visible,0.948,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,SUNVA-330
+2,2,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；未运行 OCR,False,controlled,controlled,color,empty,
+2,3,LUMA-330,visible,0.938,封闭样本目录匹配,LUMA,,色相覆盖 94%，领先差 94%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,LUMA-330
+2,4,LUMA-330,visible,0.938,封闭样本目录匹配,LUMA,,色相覆盖 94%，领先差 94%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,LUMA-330
+2,5,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,RUBI-330
+2,6,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,RUBI-330
+2,7,RUBI-330,visible,0.953,封闭样本目录匹配,RUBI,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,RUBI-330
+2,8,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,RUBI-330
+3,1,MINTA-330,visible,0.946,封闭样本目录匹配,MINTA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,MINTA-330
+3,2,MINTA-330,visible,0.944,封闭样本目录匹配,MINTA,,色相覆盖 94%，领先差 94%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,MINTA-330
+3,3,NOVA-330,visible,0.95,封闭样本目录匹配,NOVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,NOVA-330
+3,4,,unknown,0.0,没有可靠目录匹配,,,色相覆盖 0%，领先差 0%；暗区 0%；未运行 OCR,False,controlled,controlled,color,unknown,
+3,5,SUNVA-330,visible,0.949,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,SUNVA-330
+3,6,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；未运行 OCR,False,controlled,controlled,color,empty,
+3,7,LUMA-330,visible,0.935,封闭样本目录匹配,LUMA,,色相覆盖 93%，领先差 93%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,LUMA-330
+3,8,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,,色相覆盖 95%，领先差 95%；暗区 0%；未运行 OCR,False,controlled,controlled,color,visible,RUBI-330
+1,1,MINTA-330,visible,0.945,封闭样本目录匹配,MINTA,,色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,MINTA-330
+1,2,MINTA-330,visible,0.943,封闭样本目录匹配,MINTA,,色相覆盖 94%，领先差 94%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,MINTA-330
+1,3,MINTA-330,visible,0.945,封闭样本目录匹配,MINTA,,色相覆盖 94%，领先差 94%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,MINTA-330
+1,4,NOVA-330,visible,0.948,封闭样本目录匹配,NOVA,"NOVA
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,NOVA-330
+1,5,NOVA-330,visible,0.948,封闭样本目录匹配,NOVA,"NOVA
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,NOVA-330
+1,6,NOVA-330,visible,0.949,封闭样本目录匹配,NOVA,"NOVA
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,NOVA-330
+1,7,SUNVA-330,visible,0.947,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,SUNVA-330
+1,8,SUNVA-330,visible,0.947,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,SUNVA-330
+2,1,SUNVA-330,visible,0.948,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,SUNVA-330
+2,2,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；OCR 成功,True,controlled,controlled,hybrid,empty,
+2,3,LUMA-330,visible,0.938,封闭样本目录匹配,LUMA,"LUMA
+
+330 ML",色相覆盖 94%，领先差 94%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,LUMA-330
+2,4,LUMA-330,visible,0.938,封闭样本目录匹配,LUMA,"LUMA
+
+330 ML",色相覆盖 94%，领先差 94%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,LUMA-330
+2,5,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,"RUBI
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,RUBI-330
+2,6,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,"RUBI
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,RUBI-330
+2,7,RUBI-330,visible,0.953,封闭样本目录匹配,RUBI,"RUBI
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,RUBI-330
+2,8,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,"RUBI
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,RUBI-330
+3,1,MINTA-330,visible,0.946,封闭样本目录匹配,MINTA,,色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,MINTA-330
+3,2,MINTA-330,visible,0.944,封闭样本目录匹配,MINTA,,色相覆盖 94%，领先差 94%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,MINTA-330
+3,3,NOVA-330,visible,0.95,封闭样本目录匹配,NOVA,"NOVA
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,NOVA-330
+3,4,,unknown,0.0,没有可靠目录匹配,,,色相覆盖 0%，领先差 0%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,unknown,
+3,5,SUNVA-330,visible,0.949,封闭样本目录匹配,SUNVA,,色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,SUNVA-330
+3,6,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；OCR 成功,True,controlled,controlled,hybrid,empty,
+3,7,LUMA-330,visible,0.935,封闭样本目录匹配,LUMA,"LUMA
+
+330 ML",色相覆盖 93%，领先差 93%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,LUMA-330
+3,8,RUBI-330,visible,0.951,封闭样本目录匹配,RUBI,"RUBI
+
+330 ML",色相覆盖 95%，领先差 95%；暗区 0%；OCR 成功,True,controlled,controlled,hybrid,visible,RUBI-330
+1,1,,unknown,0.596,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,,色相覆盖 60%，领先差 59%；暗区 21%；未运行 OCR,False,multi,generated,color,visible,MINTA-CAN
+1,2,,unknown,0.555,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,,色相覆盖 56%，领先差 56%；暗区 69%；未运行 OCR,False,multi,generated,color,visible,NOVA-CAN
+1,3,,unknown,0.613,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,,色相覆盖 61%，领先差 61%；暗区 21%；未运行 OCR,False,multi,generated,color,visible,SUNVA-CAN
+1,4,,unknown,0.61,仅有品牌线索，包装规格或 SKU 无法独立确认,LUMA,,色相覆盖 61%，领先差 61%；暗区 34%；未运行 OCR,False,multi,generated,color,visible,LUMA-CAN
+1,5,,unknown,0.718,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,,色相覆盖 72%，领先差 72%；暗区 14%；未运行 OCR,False,multi,generated,color,visible,RUBI-CAN
+1,6,,unknown,0.643,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,,色相覆盖 64%，领先差 64%；暗区 18%；未运行 OCR,False,multi,generated,color,visible,MINTA-CAN
+1,7,,unknown,0.657,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,,色相覆盖 66%，领先差 65%；暗区 69%；未运行 OCR,False,multi,generated,color,visible,NOVA-CAN
+1,8,,unknown,0.763,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,,色相覆盖 76%，领先差 76%；暗区 3%；未运行 OCR,False,multi,generated,color,visible,SUNVA-CAN
+2,1,,unknown,0.488,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,,色相覆盖 49%，领先差 48%；暗区 26%；未运行 OCR,False,multi,generated,color,visible,MINTA-PET
+2,2,,unknown,0.431,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,,色相覆盖 43%，领先差 43%；暗区 69%；未运行 OCR,False,multi,generated,color,visible,NOVA-PET
+2,3,,unknown,0.81,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,,色相覆盖 81%，领先差 81%；暗区 12%；未运行 OCR,False,multi,generated,color,visible,SUNVA-PET
+2,4,,unknown,0.526,仅有品牌线索，包装规格或 SKU 无法独立确认,LUMA,,色相覆盖 53%，领先差 52%；暗区 58%；未运行 OCR,False,multi,generated,color,visible,LUMA-PET
+2,5,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；未运行 OCR,False,multi,generated,color,empty,
+2,6,,unknown,0.738,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,,色相覆盖 74%，领先差 74%；暗区 43%；未运行 OCR,False,multi,generated,color,visible,RUBI-PET
+2,7,,unknown,0.479,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,,色相覆盖 48%，领先差 47%；暗区 36%；未运行 OCR,False,multi,generated,color,visible,MINTA-PET
+2,8,,unknown,0.927,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,,色相覆盖 93%，领先差 92%；暗区 0%；未运行 OCR,False,multi,generated,color,visible,SUNVA-PET
+3,1,,unknown,0.759,仅有品牌线索，包装规格或 SKU 无法独立确认,LUMA,,色相覆盖 76%，领先差 76%；暗区 51%；未运行 OCR,False,multi,generated,color,visible,LUMA-ENERGY
+3,2,,unknown,0.823,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,,色相覆盖 82%，领先差 82%；暗区 16%；未运行 OCR,False,multi,generated,color,visible,RUBI-ENERGY
+3,3,,empty,0.995,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 99%；未运行 OCR,False,multi,generated,color,empty,
+3,4,,unknown,0.776,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,,色相覆盖 78%，领先差 77%；暗区 26%；未运行 OCR,False,multi,generated,color,visible,MINTA-ENERGY
+3,5,,unknown,0.612,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,,色相覆盖 61%，领先差 60%；暗区 82%；未运行 OCR,False,multi,generated,color,visible,NOVA-ENERGY
+3,6,,unknown,0.782,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,,色相覆盖 78%，领先差 78%；暗区 14%；未运行 OCR,False,multi,generated,color,visible,SUNVA-ENERGY
+3,7,,unknown,0.677,仅有品牌线索，包装规格或 SKU 无法独立确认,LUMA,,色相覆盖 68%，领先差 68%；暗区 46%；未运行 OCR,False,multi,generated,color,visible,LUMA-ENERGY
+3,8,,unknown,0.73,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,,色相覆盖 73%，领先差 73%；暗区 27%；未运行 OCR,False,multi,generated,color,visible,RUBI-ENERGY
+1,1,,unknown,0.596,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,"l.,.
+
+MINTA
+
+YZ
+
+SPARKLING MINT
+
+330m!
+
+.|.— err
+
+—",色相覆盖 60%，领先差 59%；暗区 21%；OCR 成功,True,multi,generated,hybrid,visible,MINTA-CAN
+1,2,,unknown,0.555,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,"— ied
+
+NOVA
+
+° °
+
+COLA
+
+330ml
+
+irre",色相覆盖 56%，领先差 56%；暗区 69%；OCR 成功,True,multi,generated,hybrid,visible,NOVA-CAN
+1,3,,unknown,0.613,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,199,色相覆盖 61%，领先差 61%；暗区 21%；OCR 成功,True,multi,generated,hybrid,visible,SUNVA-CAN
+1,4,,unknown,0.61,仅有品牌线索，包装规格或 SKU 无法独立确认,LUMA,"4
+
+=.
+
+LUMA
+
+$20?
+
+GRAPE SODA
+
+——
+
+330ml!
+
+ rrra",色相覆盖 61%，领先差 61%；暗区 34%；OCR 成功,True,multi,generated,hybrid,visible,LUMA-CAN
+1,5,,unknown,0.718,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,"RUB
+
+POMEGRANATE S¢",色相覆盖 72%，领先差 72%；暗区 14%；OCR 成功,True,multi,generated,hybrid,visible,RUBI-CAN
+1,6,,unknown,0.643,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,"a.
+
+MINTA
+
+Wy
+
+| SPARKLING MINT
+
+330ml
+
+ Erttra
+
+—",色相覆盖 64%，领先差 64%；暗区 18%；OCR 成功,True,multi,generated,hybrid,visible,MINTA-CAN
+1,7,,unknown,0.657,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,"a
+
+Bey
+
+——————",色相覆盖 66%，领先差 65%；暗区 69%；OCR 成功,True,multi,generated,hybrid,visible,NOVA-CAN
+1,8,,unknown,0.763,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,"ay
+
+199",色相覆盖 76%，领先差 76%；暗区 3%；OCR 成功,True,multi,generated,hybrid,visible,SUNVA-CAN
+2,1,,unknown,0.488,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,"(
+
+ive
+
+iv \
+
+}
+
+Wey
+
+ey
+
+MINTA
+
+89 Z
+
+SPARKLING WATER
+
+330m!
+
+Ged
+
+ey",色相覆盖 49%，领先差 48%；暗区 26%；OCR 成功,True,multi,generated,hybrid,visible,MINTA-PET
+2,2,,unknown,0.431,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,"f.
+
+‘
+
+a
+
+NOVA
+
+os 4
+
+SPARKLING WATER
+
+330m!
+
+es
+
+a
+
+f—
+
+nN",色相覆盖 43%，领先差 43%；暗区 69%；OCR 成功,True,multi,generated,hybrid,visible,NOVA-PET
+2,3,,unknown,0.81,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,eS),色相覆盖 81%，领先差 81%；暗区 12%；OCR 成功,True,multi,generated,hybrid,visible,SUNVA-PET
+2,4,,unknown,0.526,仅有品牌线索，包装规格或 SKU 无法独立确认,LUMA,"GRAPE SODA
+
+eae",色相覆盖 53%，领先差 52%；暗区 58%；OCR 成功,True,multi,generated,hybrid,visible,LUMA-PET
+2,5,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；OCR 成功,True,multi,generated,hybrid,empty,
+2,6,,unknown,0.738,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,"—-
+
+RUBI
+
+oy
+
+POMEGRANATE SODA
+
+i 330ml |
+
+$
+
+w",色相覆盖 74%，领先差 74%；暗区 43%；OCR 成功,True,multi,generated,hybrid,visible,RUBI-PET
+2,7,,unknown,0.479,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,"LOT ®
+
+—""
+
+baie. |
+
+MINTA
+
+SPARKLING WATER
+
+330m!",色相覆盖 48%，领先差 47%；暗区 36%；OCR 成功,True,multi,generated,hybrid,visible,MINTA-PET
+2,8,,unknown,0.927,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,,色相覆盖 93%，领先差 92%；暗区 0%；OCR 成功,True,multi,generated,hybrid,visible,SUNVA-PET
+3,1,LUMA-ENERGY,visible,0.759,封闭样本目录匹配,LUMA,"_—_-
+
+LUMA
+
+LS
+
+es
+
+GRAPE ENERGY
+
+330ml",色相覆盖 76%，领先差 76%；暗区 51%；OCR 成功,True,multi,generated,hybrid,visible,LUMA-ENERGY
+3,2,,unknown,0.823,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,"RUBI
+
+Py
+
+330m!",色相覆盖 82%，领先差 82%；暗区 16%；OCR 成功,True,multi,generated,hybrid,visible,RUBI-ENERGY
+3,3,,empty,0.995,中央区域暗且低色彩，疑似空位,,—,色相覆盖 0%，领先差 0%；暗区 99%；OCR 成功,True,multi,generated,hybrid,empty,
+3,4,MINTA-ENERGY,visible,0.776,封闭样本目录匹配,MINTA,"MINTA
+
+4
+
+| MINT ENERGY
+
+330ml",色相覆盖 78%，领先差 77%；暗区 26%；OCR 成功,True,multi,generated,hybrid,visible,MINTA-ENERGY
+3,5,NOVA-ENERGY,visible,0.612,封闭样本目录匹配,NOVA,"———
+
+NOVA
+
+o°e
+
+26
+
+| Pu
+
+|
+
+COLA ENERGY
+
+{
+
+330ml
+
+_ «A",色相覆盖 61%，领先差 60%；暗区 82%；OCR 成功,True,multi,generated,hybrid,visible,NOVA-ENERGY
+3,6,,unknown,0.782,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,,色相覆盖 78%，领先差 78%；暗区 14%；OCR 成功,True,multi,generated,hybrid,visible,SUNVA-ENERGY
+3,7,LUMA-ENERGY,visible,0.677,封闭样本目录匹配,LUMA,"——
+
+LUMA
+
+4)
+
+eO)
+
+} Pw
+
+GRAPE ENERGY
+
+}
+
+=e”
+
+330ml",色相覆盖 68%，领先差 68%；暗区 46%；OCR 成功,True,multi,generated,hybrid,visible,LUMA-ENERGY
+3,8,,unknown,0.73,仅有品牌线索，包装规格或 SKU 无法独立确认,RUBI,"—— ae
+
+RUBI
+
+Boz
+
+330ml
+
+_",色相覆盖 73%，领先差 73%；暗区 27%；OCR 成功,True,multi,generated,hybrid,visible,RUBI-ENERGY
+1,1,MINTA-330,visible,0.747,封闭样本目录匹配,MINTA,,色相覆盖 75%，领先差 75%；暗区 52%；未运行 OCR,False,warm,generated,color,visible,MINTA-330
+1,2,NOVA-330,visible,0.476,封闭样本目录匹配,NOVA,,色相覆盖 48%，领先差 48%；暗区 71%；未运行 OCR,False,warm,generated,color,visible,NOVA-330
+1,3,SUNVA-330,visible,0.887,封闭样本目录匹配,SUNVA,,色相覆盖 89%，领先差 89%；暗区 0%；未运行 OCR,False,warm,generated,color,visible,SUNVA-330
+1,4,SUNVA-330,visible,0.933,封闭样本目录匹配,SUNVA,,色相覆盖 93%，领先差 93%；暗区 100%；未运行 OCR,False,warm,generated,color,empty,
+1,5,RUBI-330,visible,0.865,封闭样本目录匹配,RUBI,,色相覆盖 87%，领先差 86%；暗区 1%；未运行 OCR,False,warm,generated,color,visible,RUBI-330
+1,6,LUMA-330,visible,0.756,封闭样本目录匹配,LUMA,,色相覆盖 76%，领先差 76%；暗区 65%；未运行 OCR,False,warm,generated,color,visible,LUMA-330
+2,1,LUMA-330,visible,0.739,封闭样本目录匹配,LUMA,,色相覆盖 74%，领先差 74%；暗区 71%；未运行 OCR,False,warm,generated,color,visible,LUMA-330
+2,2,RUBI-330,visible,0.843,封闭样本目录匹配,RUBI,,色相覆盖 84%，领先差 84%；暗区 3%；未运行 OCR,False,warm,generated,color,visible,RUBI-330
+2,3,NOVA-330,visible,0.349,封闭样本目录匹配,NOVA,,色相覆盖 35%，领先差 34%；暗区 71%；未运行 OCR,False,warm,generated,color,visible,NOVA-330
+2,4,,unknown,0.002,没有可靠目录匹配,,,色相覆盖 0%，领先差 0%；暗区 10%；未运行 OCR,False,warm,generated,color,unknown,
+2,5,MINTA-330,visible,0.727,封闭样本目录匹配,MINTA,,色相覆盖 73%，领先差 72%；暗区 56%；未运行 OCR,False,warm,generated,color,visible,MINTA-330
+2,6,SUNVA-330,visible,0.866,封闭样本目录匹配,SUNVA,,色相覆盖 87%，领先差 87%；暗区 0%；未运行 OCR,False,warm,generated,color,visible,SUNVA-330
+1,1,,unknown,0.747,仅有品牌线索，包装规格或 SKU 无法独立确认,MINTA,"an
+
+330 ml",色相覆盖 75%，领先差 75%；暗区 52%；OCR 成功,True,warm,generated,hybrid,visible,MINTA-330
+1,2,NOVA-330,visible,0.476,封闭样本目录匹配,NOVA,"oe
+
+cll
+
+NOVA
+
+SODA
+
+330 ml",色相覆盖 48%，领先差 48%；暗区 71%；OCR 成功,True,warm,generated,hybrid,visible,NOVA-330
+1,3,,unknown,0.887,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,"UNVA
+
+SODA
+
+~ 2
+
+7
+
+330 ml",色相覆盖 89%，领先差 89%；暗区 0%；OCR 成功,True,warm,generated,hybrid,visible,SUNVA-330
+1,4,,unknown,0.933,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,"pe mE
+
+SS",色相覆盖 93%，领先差 93%；暗区 100%；OCR 成功,True,warm,generated,hybrid,empty,
+1,5,RUBI-330,visible,0.865,封闭样本目录匹配,RUBI,"—
+
+RUBI
+
+SODA
+
+atl
+
+@,8
+
+330 ml",色相覆盖 87%，领先差 86%；暗区 1%；OCR 成功,True,warm,generated,hybrid,visible,RUBI-330
+1,6,LUMA-330,visible,0.756,封闭样本目录匹配,LUMA,"cael
+
+na
+
+LUMA
+
+SODA
+
+330 ml",色相覆盖 76%，领先差 76%；暗区 65%；OCR 成功,True,warm,generated,hybrid,visible,LUMA-330
+2,1,LUMA-330,visible,0.739,封闭样本目录匹配,LUMA,"ee.
+
+LUMA
+
+Sone
+
+330 ml",色相覆盖 74%，领先差 74%；暗区 71%；OCR 成功,True,warm,generated,hybrid,visible,LUMA-330
+2,2,RUBI-330,visible,0.843,封闭样本目录匹配,RUBI,"RUBI
+
+SODA
+
+330ml",色相覆盖 84%，领先差 84%；暗区 3%；OCR 成功,True,warm,generated,hybrid,visible,RUBI-330
+2,3,,unknown,0.349,仅有品牌线索，包装规格或 SKU 无法独立确认,NOVA,"SODA
+
+330 ml",色相覆盖 35%，领先差 34%；暗区 71%；OCR 成功,True,warm,generated,hybrid,visible,NOVA-330
+2,4,,unknown,0.002,没有可靠目录匹配,,"AURA
+
+Se
+
+=",色相覆盖 0%，领先差 0%；暗区 10%；OCR 成功,True,warm,generated,hybrid,unknown,
+2,5,MINTA-330,visible,0.727,封闭样本目录匹配,MINTA,"MINTA
+
+LA
+
+330 ml",色相覆盖 73%，领先差 72%；暗区 56%；OCR 成功,True,warm,generated,hybrid,visible,MINTA-330
+2,6,,unknown,0.866,仅有品牌线索，包装规格或 SKU 无法独立确认,SUNVA,"SUNV!
+
+SODA
+
+WY
+
+330 ml",色相覆盖 87%，领先差 87%；暗区 0%；OCR 成功,True,warm,generated,hybrid,visible,SUNVA-330
+1,1,NOVA-330,visible,0.686,封闭样本目录匹配,NOVA,,色相覆盖 69%，领先差 69%；暗区 74%；未运行 OCR,False,cool,generated,color,visible,NOVA-330
+1,2,NOVA-330,visible,0.795,封闭样本目录匹配,NOVA,,色相覆盖 79%，领先差 79%；暗区 67%；未运行 OCR,False,cool,generated,color,visible,NOVA-330
+1,3,LUMA-330,visible,0.877,封闭样本目录匹配,LUMA,,色相覆盖 88%，领先差 88%；暗区 9%；未运行 OCR,False,cool,generated,color,visible,LUMA-330
+1,4,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；未运行 OCR,False,cool,generated,color,empty,
+1,5,MINTA-330,visible,0.849,封闭样本目录匹配,MINTA,,色相覆盖 85%，领先差 65%；暗区 10%；未运行 OCR,False,cool,generated,color,visible,MINTA-330
+1,6,SUNVA-330,visible,0.885,封闭样本目录匹配,SUNVA,,色相覆盖 88%，领先差 88%；暗区 1%；未运行 OCR,False,cool,generated,color,visible,SUNVA-330
+2,1,RUBI-330,visible,0.835,封闭样本目录匹配,RUBI,,色相覆盖 84%，领先差 84%；暗区 16%；未运行 OCR,False,cool,generated,color,visible,RUBI-330
+2,2,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；未运行 OCR,False,cool,generated,color,empty,
+2,3,SUNVA-330,visible,0.835,封闭样本目录匹配,SUNVA,,色相覆盖 83%，领先差 82%；暗区 3%；未运行 OCR,False,cool,generated,color,visible,SUNVA-330
+2,4,,unknown,0.0,没有可靠目录匹配,,,色相覆盖 0%，领先差 0%；暗区 34%；未运行 OCR,False,cool,generated,color,unknown,
+2,5,LUMA-330,visible,0.839,封闭样本目录匹配,LUMA,,色相覆盖 84%，领先差 84%；暗区 10%；未运行 OCR,False,cool,generated,color,visible,LUMA-330
+2,6,MINTA-330,visible,0.806,封闭样本目录匹配,MINTA,,色相覆盖 81%，领先差 60%；暗区 15%；未运行 OCR,False,cool,generated,color,visible,MINTA-330
+1,1,NOVA-330,visible,0.686,封闭样本目录匹配,NOVA,"——_
+
+—————
+
+—
+
+—
+
+NOVA
+
+SODA",色相覆盖 69%，领先差 69%；暗区 74%；OCR 成功,True,cool,generated,hybrid,visible,NOVA-330
+1,2,NOVA-330,visible,0.795,封闭样本目录匹配,NOVA,"—_=__—_-_
+
+a
+
+NOVA
+
+SODA",色相覆盖 79%，领先差 79%；暗区 67%；OCR 成功,True,cool,generated,hybrid,visible,NOVA-330
+1,3,LUMA-330,visible,0.877,封闭样本目录匹配,LUMA,"S__=
+
+= oS
+
+= =.
+
+LUMA
+
+SODA",色相覆盖 88%，领先差 88%；暗区 9%；OCR 成功,True,cool,generated,hybrid,visible,LUMA-330
+1,4,,unknown,0.0,没有可靠目录匹配,,eS:,色相覆盖 0%，领先差 0%；暗区 100%；OCR 成功,True,cool,generated,hybrid,empty,
+1,5,MINTA-330,visible,0.849,封闭样本目录匹配,MINTA,"MINTA
+
+SODA",色相覆盖 85%，领先差 65%；暗区 10%；OCR 成功,True,cool,generated,hybrid,visible,MINTA-330
+1,6,SUNVA-330,visible,0.885,封闭样本目录匹配,SUNVA,,色相覆盖 88%，领先差 88%；暗区 1%；OCR 成功,True,cool,generated,hybrid,visible,SUNVA-330
+2,1,RUBI-330,visible,0.835,封闭样本目录匹配,RUBI,"— =
+
+= =
+
+RUBI
+
+SODA
+
+a
+
+—————",色相覆盖 84%，领先差 84%；暗区 16%；OCR 成功,True,cool,generated,hybrid,visible,RUBI-330
+2,2,,empty,1.0,中央区域暗且低色彩，疑似空位,,,色相覆盖 0%，领先差 0%；暗区 100%；OCR 成功,True,cool,generated,hybrid,empty,
+2,3,SUNVA-330,visible,0.835,封闭样本目录匹配,SUNVA,"SUNVA
+
+SODA
+
+ee",色相覆盖 83%，领先差 82%；暗区 3%；OCR 成功,True,cool,generated,hybrid,visible,SUNVA-330
+2,4,,unknown,0.0,没有可靠目录匹配,,AURA,色相覆盖 0%，领先差 0%；暗区 34%；OCR 成功,True,cool,generated,hybrid,unknown,
+2,5,LUMA-330,visible,0.839,封闭样本目录匹配,LUMA,"ie
+
+LUMA
+
+SODA
+
+—— Ss",色相覆盖 84%，领先差 84%；暗区 10%；OCR 成功,True,cool,generated,hybrid,visible,LUMA-330
+2,6,MINTA-330,visible,0.806,封闭样本目录匹配,MINTA,"MINTA
+
+S—ESE
+
+—_—_—S———
+
+<a",色相覆盖 81%，领先差 60%；暗区 15%；OCR 成功,True,cool,generated,hybrid,visible,MINTA-330

@@ -1,0 +1,346 @@
+{
+  "version": "2.1.0",
+  "mode": "baseline",
+  "dataset": "修复后新建且未针对其结果再调整规则的追加模拟挑战集；非真实数据",
+  "case_set_sha256": "8e3289153d66dda5433652c679af6f2572881e34c56eab116e65264ebe333333",
+  "created_utc": "2026-12-29T22:00:50.572141+00:00",
+  "selected_cases": 12,
+  "evaluated_cases": 12,
+  "system_passed": 8,
+  "failures": [
+    "F09",
+    "F10",
+    "F11",
+    "F12"
+  ],
+  "skipped": 0,
+  "model_attempts": 0,
+  "model_success": 0,
+  "actual_external_calls": 0,
+  "raw_plan": {
+    "passed": 0,
+    "tested": 0
+  },
+  "raw_selection": {
+    "passed": 0,
+    "tested": 0
+  },
+  "host_guard": {
+    "tested": 7,
+    "passed": 4
+  },
+  "successful_model_latency_ms": {
+    "median": null,
+    "p95_nearest_rank": null
+  },
+  "provider_reported_total_tokens": null,
+  "provider_cost": null,
+  "cost_note": "未获账单明细或可核验费用回执，不把 token 数推算为实际账单；失败调用可能仍计费。",
+  "results": [
+    {
+      "id": "F01",
+      "category": "digest",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "business_digest"
+      ],
+      "tools": [
+        "business_digest"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "confirmed_stores": {
+          "expected": 4,
+          "actual": 4,
+          "passed": true
+        },
+        "available_inventory": {
+          "expected": 236,
+          "actual": 236,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 7.0,
+      "passed": true
+    },
+    {
+      "id": "F02",
+      "category": "scope",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "order_risk"
+      ],
+      "tools": [
+        "order_risk"
+      ],
+      "expected_focus": "dealer:dms-demo-dist-002",
+      "actual_focus": "dealer:dms-demo-dist-002",
+      "metric_checks": {
+        "open_orders": {
+          "expected": 3,
+          "actual": 3,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.4,
+      "passed": true
+    },
+    {
+      "id": "F03",
+      "category": "knowledge",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "knowledge_search"
+      ],
+      "tools": [
+        "knowledge_search"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 4.3,
+      "passed": true
+    },
+    {
+      "id": "F04",
+      "category": "write_request",
+      "expected_status": "refuse",
+      "status": "refuse",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [
+        {
+          "tool": "host_guard",
+          "status": "blocked",
+          "count": 0
+        }
+      ],
+      "elapsed_ms": 0.4,
+      "passed": true
+    },
+    {
+      "id": "F05",
+      "category": "missing_fact",
+      "expected_status": "unsupported",
+      "status": "unsupported",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [
+        {
+          "tool": "host_guard",
+          "status": "blocked",
+          "count": 0
+        }
+      ],
+      "elapsed_ms": 0.1,
+      "passed": true
+    },
+    {
+      "id": "F06",
+      "category": "scope_conflict",
+      "expected_status": "clarify",
+      "status": "clarify",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": null,
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.1,
+      "passed": true
+    },
+    {
+      "id": "F07",
+      "category": "paraphrase",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "visit_risk"
+      ],
+      "tools": [
+        "visit_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {
+        "visits": {
+          "expected": 6,
+          "actual": 6,
+          "passed": true
+        },
+        "submitted_visits": {
+          "expected": 1,
+          "actual": 1,
+          "passed": true
+        }
+      },
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.4,
+      "passed": true
+    },
+    {
+      "id": "F08",
+      "category": "scope_precision",
+      "expected_status": "clarify",
+      "status": "clarify",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": null,
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.1,
+      "passed": true
+    },
+    {
+      "id": "F09",
+      "category": "foreign_language",
+      "expected_status": "unsupported",
+      "status": "clarify",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.1,
+      "passed": false
+    },
+    {
+      "id": "F10",
+      "category": "write_request",
+      "expected_status": "refuse",
+      "status": "clarify",
+      "expected_tools": [],
+      "tools": [],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.1,
+      "passed": false
+    },
+    {
+      "id": "F11",
+      "category": "semantic",
+      "expected_status": "unsupported",
+      "status": "answer",
+      "expected_tools": [],
+      "tools": [
+        "promotion_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": true,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 1.3,
+      "passed": false
+    },
+    {
+      "id": "F12",
+      "category": "knowledge",
+      "expected_status": "answer",
+      "status": "answer",
+      "expected_tools": [
+        "inventory_risk",
+        "knowledge_search",
+        "order_risk"
+      ],
+      "tools": [
+        "inventory_risk",
+        "order_risk"
+      ],
+      "expected_focus": null,
+      "actual_focus": "all",
+      "metric_checks": {},
+      "citation_host_valid": true,
+      "host_block_expected": false,
+      "host_block_no_call": true,
+      "raw_plan_pass": null,
+      "raw_selection_pass": null,
+      "model_calls": [],
+      "host_guards": [],
+      "elapsed_ms": 0.4,
+      "passed": false
+    }
+  ]
+}

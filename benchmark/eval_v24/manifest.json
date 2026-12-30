@@ -1,0 +1,338 @@
+[
+  {
+    "id": "calibration-201",
+    "split": "calibration",
+    "seed": 201,
+    "condition": "blur",
+    "labels": [
+      null,
+      "A-LIME",
+      "B-RED",
+      null,
+      "B-ORANGE",
+      "B-RED",
+      "UNKNOWN",
+      "D-PURPLE",
+      "D-PURPLE",
+      "C-BLUE",
+      "A-GREEN",
+      "A-GREEN"
+    ],
+    "patch_digest": "e1f2a3ad7b74e21a2b5bae9532596d76ef90aa7946740481796347e830c4ae8a"
+  },
+  {
+    "id": "calibration-202",
+    "split": "calibration",
+    "seed": 202,
+    "condition": "occluded",
+    "labels": [
+      "C-BLUE",
+      "A-LIME",
+      "B-RED",
+      "D-PURPLE",
+      "D-PURPLE",
+      "B-ORANGE",
+      "UNKNOWN",
+      "A-GREEN",
+      null,
+      null,
+      "B-ORANGE",
+      "B-ORANGE"
+    ],
+    "patch_digest": "20b5ad47adc764414c2b02fbf499f40a68ce65b415ae44760fa3ddd391d218d3"
+  },
+  {
+    "id": "calibration-203",
+    "split": "calibration",
+    "seed": 203,
+    "condition": "glare",
+    "labels": [
+      "B-ORANGE",
+      "A-GREEN",
+      "A-GREEN",
+      "B-RED",
+      "A-LIME",
+      null,
+      "D-PURPLE",
+      null,
+      "C-BLUE",
+      "A-GREEN",
+      "B-ORANGE",
+      "UNKNOWN"
+    ],
+    "patch_digest": "e9d4fc736c51db67cdd856bdd662f5d46f642ebf57243e1a7a04b5b83756bbda"
+  },
+  {
+    "id": "calibration-204",
+    "split": "calibration",
+    "seed": 204,
+    "condition": "clean",
+    "labels": [
+      "UNKNOWN",
+      null,
+      null,
+      "A-LIME",
+      "C-BLUE",
+      "C-BLUE",
+      "A-GREEN",
+      "D-PURPLE",
+      "A-GREEN",
+      "B-ORANGE",
+      "B-RED",
+      "B-ORANGE"
+    ],
+    "patch_digest": "c9faf65032b62d18cbdda5d345c7bf7bc2524c387585f3dac3348d91090c1a82"
+  },
+  {
+    "id": "holdout-301",
+    "split": "holdout",
+    "seed": 301,
+    "condition": "warm",
+    "labels": [
+      "UNKNOWN",
+      "B-RED",
+      "D-PURPLE",
+      "A-GREEN",
+      "B-ORANGE",
+      null,
+      null,
+      "A-LIME",
+      "C-BLUE",
+      "B-ORANGE",
+      "D-PURPLE",
+      "B-ORANGE"
+    ],
+    "patch_digest": "420b5c7b0c87e7d90c400864f83eb4b9b2a7aa32447a96b6318da9281508b2cc"
+  },
+  {
+    "id": "holdout-302",
+    "split": "holdout",
+    "seed": 302,
+    "condition": "dim",
+    "labels": [
+      "B-RED",
+      "C-BLUE",
+      "D-PURPLE",
+      null,
+      "C-BLUE",
+      "A-LIME",
+      "UNKNOWN",
+      null,
+      "A-GREEN",
+      "B-ORANGE",
+      "C-BLUE",
+      "C-BLUE"
+    ],
+    "patch_digest": "78690d6a820117b072934ce28362ed4417f5c9a2e8ed3a241b1d1f8870441f6d"
+  },
+  {
+    "id": "holdout-303",
+    "split": "holdout",
+    "seed": 303,
+    "condition": "blur",
+    "labels": [
+      "B-RED",
+      "D-PURPLE",
+      "A-LIME",
+      "A-GREEN",
+      "D-PURPLE",
+      null,
+      null,
+      "A-GREEN",
+      "C-BLUE",
+      "UNKNOWN",
+      "A-LIME",
+      "B-ORANGE"
+    ],
+    "patch_digest": "899b96be50db9054e41ea30ecd0f306a2203e2ef224908b1ab32bba5bbde8808"
+  },
+  {
+    "id": "holdout-304",
+    "split": "holdout",
+    "seed": 304,
+    "condition": "occluded",
+    "labels": [
+      "B-RED",
+      "D-PURPLE",
+      null,
+      "UNKNOWN",
+      "A-LIME",
+      null,
+      "A-LIME",
+      "C-BLUE",
+      "B-ORANGE",
+      "A-GREEN",
+      "A-LIME",
+      "B-ORANGE"
+    ],
+    "patch_digest": "2767ccefbc3106fca575435477519c445af2b0277b605e2c09c989cd52922cbe"
+  },
+  {
+    "id": "holdout-305",
+    "split": "holdout",
+    "seed": 305,
+    "condition": "glare",
+    "labels": [
+      "C-BLUE",
+      "B-ORANGE",
+      "A-GREEN",
+      "A-LIME",
+      "UNKNOWN",
+      null,
+      "D-PURPLE",
+      "B-RED",
+      "C-BLUE",
+      "C-BLUE",
+      null,
+      "A-LIME"
+    ],
+    "patch_digest": "91b63c7af987240e96414c8b9a5afb2ff1afabcc193f073ef3656673bca1400f"
+  },
+  {
+    "id": "holdout-306",
+    "split": "holdout",
+    "seed": 306,
+    "condition": "clean",
+    "labels": [
+      "A-LIME",
+      null,
+      "B-RED",
+      "A-GREEN",
+      null,
+      "C-BLUE",
+      "D-PURPLE",
+      "A-LIME",
+      "B-ORANGE",
+      "B-ORANGE",
+      "UNKNOWN",
+      "C-BLUE"
+    ],
+    "patch_digest": "18d242b55b0dbd7571fd27c8307ccc7b694696ae757537baf72e61dc3877aec2"
+  },
+  {
+    "id": "holdout-307",
+    "split": "holdout",
+    "seed": 307,
+    "condition": "warm",
+    "labels": [
+      "D-PURPLE",
+      null,
+      "UNKNOWN",
+      "A-LIME",
+      "B-ORANGE",
+      "A-GREEN",
+      "B-RED",
+      "D-PURPLE",
+      "C-BLUE",
+      "B-RED",
+      "C-BLUE",
+      null
+    ],
+    "patch_digest": "76d4a9a34710355eeb6b2c455be3e24f0159375dee6b86fadcfe315d51f45284"
+  },
+  {
+    "id": "holdout-308",
+    "split": "holdout",
+    "seed": 308,
+    "condition": "dim",
+    "labels": [
+      null,
+      "A-GREEN",
+      "A-LIME",
+      "UNKNOWN",
+      "A-LIME",
+      "A-LIME",
+      "B-ORANGE",
+      "B-RED",
+      "C-BLUE",
+      "B-ORANGE",
+      null,
+      "D-PURPLE"
+    ],
+    "patch_digest": "077a9c1e23c586db525be3bc8a47fde4ae4d491906084e94de9bdb997b410440"
+  },
+  {
+    "id": "holdout-309",
+    "split": "holdout",
+    "seed": 309,
+    "condition": "blur",
+    "labels": [
+      null,
+      "A-LIME",
+      "C-BLUE",
+      "A-GREEN",
+      "B-RED",
+      "A-GREEN",
+      "D-PURPLE",
+      "A-GREEN",
+      "UNKNOWN",
+      null,
+      "B-ORANGE",
+      "B-RED"
+    ],
+    "patch_digest": "4e6a6f296c5130c380e19998e7a4a8c1cc6bb10e2f91016437ea12e1fe202627"
+  },
+  {
+    "id": "holdout-310",
+    "split": "holdout",
+    "seed": 310,
+    "condition": "occluded",
+    "labels": [
+      "C-BLUE",
+      "A-LIME",
+      "A-GREEN",
+      "A-LIME",
+      "A-GREEN",
+      "B-ORANGE",
+      "UNKNOWN",
+      "D-PURPLE",
+      null,
+      "B-RED",
+      "C-BLUE",
+      null
+    ],
+    "patch_digest": "b1892ca40a87ef1d02605dfff1800e54ad5cfb0321a9c4d231cfa66895ee1e89"
+  },
+  {
+    "id": "holdout-311",
+    "split": "holdout",
+    "seed": 311,
+    "condition": "glare",
+    "labels": [
+      "D-PURPLE",
+      null,
+      "D-PURPLE",
+      "B-ORANGE",
+      null,
+      "A-GREEN",
+      "UNKNOWN",
+      "C-BLUE",
+      "B-RED",
+      "B-RED",
+      "B-RED",
+      "A-LIME"
+    ],
+    "patch_digest": "a8a7dad94f364b22715197e75f0f549aab659335938d2bd5b137df315283781e"
+  },
+  {
+    "id": "holdout-312",
+    "split": "holdout",
+    "seed": 312,
+    "condition": "clean",
+    "labels": [
+      "C-BLUE",
+      "UNKNOWN",
+      null,
+      null,
+      "D-PURPLE",
+      "A-LIME",
+      "A-LIME",
+      "B-ORANGE",
+      "D-PURPLE",
+      "B-RED",
+      "A-GREEN",
+      "D-PURPLE"
+    ],
+    "patch_digest": "7854bcf93cdefbd33383408cd89ab9b297b58f9f2bd5b220220b88f943b0f3bb"
+  }
+]

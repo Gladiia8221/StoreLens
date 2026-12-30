@@ -1,0 +1,18 @@
+{
+  "clearcase_grid": {
+    "workflow_elapsed_s": 12.992,
+    "status": "Success"
+  },
+  "clearcase_contact": {
+    "workflow_elapsed_s": 10.748,
+    "status": "Success"
+  },
+  "controlled_grid": {
+    "workflow_elapsed_s": 9.501,
+    "status": "Success"
+  },
+  "controlled_contact": {
+    "workflow_elapsed_s": 5.793,
+    "status": "Success"
+  }
+}

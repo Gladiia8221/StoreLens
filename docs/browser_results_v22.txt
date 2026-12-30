@@ -1,0 +1,2 @@
+V2.2 Chromium interaction smoke: NOT RUN (browser launch failed: /usr/lib/chromium/chromium not found).
+No browser interaction pass claimed. Earlier V2.1 results are historical only.

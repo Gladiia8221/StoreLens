@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "server": "Uvicorn actual TCP loopback",
+  "version": "2.1.0",
+  "http_checks": 7,
+  "temporary_database": true,
+  "external_model_calls": 0
+}

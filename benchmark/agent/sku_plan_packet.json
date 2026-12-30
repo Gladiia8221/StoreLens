@@ -1,0 +1,13 @@
+{
+  "phase": "plan",
+  "question": "NOVA-ENERGY-330 对应什么商品？同品牌多规格怎么核对？",
+  "as_of": "2026-12-30",
+  "scope": "demo",
+  "tools": [
+    "store_ranking",
+    "task_summary",
+    "audit_detail",
+    "catalog_lookup",
+    "knowledge_search"
+  ]
+}

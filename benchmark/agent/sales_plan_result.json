@@ -1,0 +1,26 @@
+{
+  "decision": {
+    "action": "call",
+    "calls": [
+      {
+        "tool": "store_ranking",
+        "query": "本周销售额最高的门店",
+        "store": "",
+        "period": "week",
+        "status": "all",
+        "sku": "",
+        "limit": 1
+      },
+      {
+        "tool": "store_ranking",
+        "query": "本周销售额最高的门店的毛利",
+        "store": "",
+        "period": "week",
+        "status": "all",
+        "sku": "",
+        "limit": 1
+      }
+    ],
+    "selected_ids": []
+  }
+}

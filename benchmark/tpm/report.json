@@ -1,0 +1,177 @@
+{
+  "dataset": "固定原创虚构促销场景，非客户实测",
+  "as_of": "2026-12-30T13:00:00.000000+08:00",
+  "metric_checks": 15,
+  "metric_checks_passed": 15,
+  "results": [
+    {
+      "metric": "campaigns",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "active_campaigns",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "metric": "closed_campaigns",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "draft_campaigns",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "target_store_campaigns",
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    },
+    {
+      "metric": "accepted_store_campaigns",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "metric": "coverage_pct",
+      "expected": 50.0,
+      "actual": 50.0,
+      "passed": true
+    },
+    {
+      "metric": "budget_cents",
+      "expected": 315000,
+      "actual": 315000,
+      "passed": true
+    },
+    {
+      "metric": "pending_cents",
+      "expected": 30000,
+      "actual": 30000,
+      "passed": true
+    },
+    {
+      "metric": "approved_cents",
+      "expected": 40000,
+      "actual": 40000,
+      "passed": true
+    },
+    {
+      "metric": "settled_cents",
+      "expected": 80000,
+      "actual": 80000,
+      "passed": true
+    },
+    {
+      "metric": "available_cents",
+      "expected": 150000,
+      "actual": 150000,
+      "passed": true
+    },
+    {
+      "metric": "closed_unspent_cents",
+      "expected": 15000,
+      "actual": 15000,
+      "passed": true
+    },
+    {
+      "metric": "pending_executions",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "metric": "pending_claims",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    }
+  ],
+  "scenario_checks": 3,
+  "scenarios": [
+    {
+      "label": "positive",
+      "inputs": {
+        "baseline_units": 1000,
+        "promotion_units": 1400,
+        "contribution_cents_per_unit": 300,
+        "spend_cents": 80000,
+        "other_cost_cents": 15000
+      },
+      "result": {
+        "baseline_units": 1000,
+        "promotion_units": 1400,
+        "incremental_units": 400,
+        "incremental_contribution_cents": 120000,
+        "total_cost_cents": 95000,
+        "net_incremental_contribution_cents": 25000,
+        "roi_pct": 26.3,
+        "break_even_incremental_units": 317,
+        "warning": "纯情景测算；基准和活动期须同天数、可比门店及同SKU，增量仅是输入差值，未控制季节性、价格和客流；不是实际归因ROI。"
+      },
+      "expected_roi_pct": 26.3,
+      "passed": true
+    },
+    {
+      "label": "negative",
+      "inputs": {
+        "baseline_units": 1000,
+        "promotion_units": 900,
+        "contribution_cents_per_unit": 300,
+        "spend_cents": 80000,
+        "other_cost_cents": 15000
+      },
+      "result": {
+        "baseline_units": 1000,
+        "promotion_units": 900,
+        "incremental_units": -100,
+        "incremental_contribution_cents": -30000,
+        "total_cost_cents": 95000,
+        "net_incremental_contribution_cents": -125000,
+        "roi_pct": -131.6,
+        "break_even_incremental_units": 317,
+        "warning": "纯情景测算；基准和活动期须同天数、可比门店及同SKU，增量仅是输入差值，未控制季节性、价格和客流；不是实际归因ROI。"
+      },
+      "expected_roi_pct": -131.6,
+      "passed": true
+    },
+    {
+      "label": "undefined",
+      "inputs": {
+        "baseline_units": 1000,
+        "promotion_units": 1400,
+        "contribution_cents_per_unit": 0,
+        "spend_cents": 0,
+        "other_cost_cents": 0
+      },
+      "result": {
+        "baseline_units": 1000,
+        "promotion_units": 1400,
+        "incremental_units": 400,
+        "incremental_contribution_cents": 0,
+        "total_cost_cents": 0,
+        "net_incremental_contribution_cents": 0,
+        "roi_pct": null,
+        "break_even_incremental_units": null,
+        "warning": "纯情景测算；基准和活动期须同天数、可比门店及同SKU，增量仅是输入差值，未控制季节性、价格和客流；不是实际归因ROI。"
+      },
+      "expected_roi_pct": null,
+      "passed": true
+    }
+  ],
+  "reconciliation": {
+    "ok": true,
+    "campaigns_checked": 4,
+    "claims_checked": 4,
+    "issues": []
+  },
+  "note": "仅固定业务规则及成本假设验证，不是生产营收、实际核销、因果增量或模型准确率。"
+}

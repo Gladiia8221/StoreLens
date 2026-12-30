@@ -1,0 +1,12 @@
+# Direct dependency versions installed during the V2.0 local validation.
+# Install with: python -m pip install -r requirements.txt -c constraints-tested.txt
+# This is a direct-dependency constraint list, not a hashed transitive lock.
+fastapi==0.141.1
+uvicorn==0.52.1
+python-multipart==0.0.32
+Pillow==13.0.0
+numpy==2.3.5
+httpx==0.28.1
+python-dotenv==1.2.2
+PyYAML==6.0.3
+socksio==1.0.0

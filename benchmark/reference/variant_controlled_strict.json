@@ -1,0 +1,837 @@
+{
+  "observations": [
+    {
+      "row": 1,
+      "col": 1,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "同品牌规格证据不足或冲突，须人工核查",
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.071；彩色区 0.8781；边缘 0.066；规格门：abstain_variant_uncertain；相似差 0.0232",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "独立参考图与 OCR 支持候选 NOVA-330；保持未知，须人工确认",
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.1667；彩色区 0.6979；边缘 0.0746；规格门：suggest_for_human；相似差 0.1002",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 1.0；彩色区 0.0；边缘 0.0",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "observation": "visible",
+      "observed": "SUNVA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.17；彩色区 0.7736；边缘 0.0702",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "同品牌规格证据不足或冲突，须人工核查",
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.0543；彩色区 0.895；边缘 0.0681；规格门：abstain_variant_uncertain；相似差 0.0233",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "observation": "unknown",
+      "observed": null,
+      "score": null,
+      "reason": "模型拒识；原始观察：规格无法确认",
+      "ocr_text": "AURA\n\n330 ML\n\nAURA-330",
+      "brand_hint": "",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.032；彩色区 0.0；边缘 0.0606",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "独立参考图与 OCR 支持候选 NOVA-330；保持未知，须人工确认",
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.1357；彩色区 0.7235；边缘 0.0784；规格门：suggest_for_human；相似差 0.0986",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "observation": "visible",
+      "observed": "RUBI-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "RUBI\n\n330 ML\n\nRUBI-330",
+      "brand_hint": "Rubi",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.0864；彩色区 0.8608；边缘 0.0715",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "空位候选缺少 OCR/外观双重独立证据；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：empty_evidence_insufficient；OCR 可用；暗区 0.1702；彩色区 0.7703；边缘 0.0805",
+      "gate": "empty_evidence_insufficient"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "同品牌规格证据不足或冲突，须人工核查",
+      "ocr_text": "NOVA\n\nENERGY\n\nyi",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.0988；彩色区 0.8471；边缘 0.0715；规格门：abstain_variant_uncertain；相似差 0.0247",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 1.0；彩色区 0.0；边缘 0.0",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "observation": "visible",
+      "observed": "LUMA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "LUMA\n\n330 ML\n\nLUMA-330",
+      "brand_hint": "Luma",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.1066；彩色区 0.8209；边缘 0.0762",
+      "gate": "pass"
+    }
+  ],
+  "reference_details": [
+    {
+      "row": 1,
+      "col": 1,
+      "prior_sku": "NOVA-ENERGY-330",
+      "decision": "abstain_variant_uncertain",
+      "ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8878
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8646
+        }
+      ],
+      "variant_ocr": "NOVA-ENERGY-330",
+      "suggested_sku": null,
+      "family_ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8878
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8646
+        }
+      ],
+      "margin": 0.0232,
+      "visual_top_sku": "NOVA-ENERGY-330",
+      "reference_complete": true
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "prior_sku": null,
+      "decision": "suggest_for_human",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.9586
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8584
+        }
+      ],
+      "variant_ocr": "NOVA-330",
+      "suggested_sku": "NOVA-330",
+      "family_ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.9586
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8584
+        }
+      ],
+      "margin": 0.1002,
+      "visual_top_sku": "NOVA-330",
+      "reference_complete": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "prior_sku": "SUNVA-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.1561
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.0516
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "prior_sku": "NOVA-ENERGY-330",
+      "decision": "abstain_variant_uncertain",
+      "ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8877
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8644
+        }
+      ],
+      "variant_ocr": "NOVA-ENERGY-330",
+      "suggested_sku": null,
+      "family_ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8877
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8644
+        }
+      ],
+      "margin": 0.0233,
+      "visual_top_sku": "NOVA-ENERGY-330",
+      "reference_complete": true
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "prior_sku": null,
+      "decision": "suggest_for_human",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.9561
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8575
+        }
+      ],
+      "variant_ocr": "NOVA-330",
+      "suggested_sku": "NOVA-330",
+      "family_ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.9561
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8575
+        }
+      ],
+      "margin": 0.0986,
+      "visual_top_sku": "NOVA-330",
+      "reference_complete": true
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "prior_sku": "RUBI-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.0456
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.0417
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.0575
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.0529
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "prior_sku": "NOVA-ENERGY-330",
+      "decision": "abstain_variant_uncertain",
+      "ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8915
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8668
+        }
+      ],
+      "variant_ocr": "NOVA-ENERGY-330",
+      "suggested_sku": null,
+      "family_ranked": [
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.8915
+        },
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.8668
+        }
+      ],
+      "margin": 0.0247,
+      "visual_top_sku": "NOVA-ENERGY-330",
+      "reference_complete": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "prior_sku": null,
+      "decision": "not_applicable",
+      "ranked": [],
+      "variant_ocr": null,
+      "suggested_sku": null
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "prior_sku": "LUMA-330",
+      "decision": "not_applicable",
+      "ranked": [
+        {
+          "sku": "NOVA-330",
+          "similarity": 0.0605
+        },
+        {
+          "sku": "NOVA-ENERGY-330",
+          "similarity": 0.0538
+        }
+      ],
+      "variant_ocr": null,
+      "suggested_sku": null
+    }
+  ],
+  "reference_stats": {
+    "reference_skus": [
+      "NOVA-330",
+      "NOVA-ENERGY-330"
+    ],
+    "reference_images": 4,
+    "elapsed_ms": 81
+  },
+  "local_evidence": [
+    {
+      "row": 1,
+      "col": 1,
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.071,
+      "color": 0.8781,
+      "edge": 0.066,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.1667,
+      "color": 0.6979,
+      "edge": 0.0746,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 1.0,
+      "color": 0.0,
+      "edge": 0.0,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.17,
+      "color": 0.7736,
+      "edge": 0.0702,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.0543,
+      "color": 0.895,
+      "edge": 0.0681,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "ocr_text": "AURA\n\n330 ML\n\nAURA-330",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.032,
+      "color": 0.0,
+      "edge": 0.0606,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.1357,
+      "color": 0.7235,
+      "edge": 0.0784,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "ocr_text": "RUBI\n\n330 ML\n\nRUBI-330",
+      "ocr_ok": true,
+      "brands": [
+        "Rubi"
+      ],
+      "skus": [
+        "RUBI-330"
+      ],
+      "dark": 0.0864,
+      "color": 0.8608,
+      "edge": 0.0715,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.1702,
+      "color": 0.7703,
+      "edge": 0.0805,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "ocr_text": "NOVA\n\nENERGY\n\nyi",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.0988,
+      "color": 0.8471,
+      "edge": 0.0715,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 1.0,
+      "color": 0.0,
+      "edge": 0.0,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "ocr_text": "LUMA\n\n330 ML\n\nLUMA-330",
+      "ocr_ok": true,
+      "brands": [
+        "Luma"
+      ],
+      "skus": [
+        "LUMA-330"
+      ],
+      "dark": 0.1066,
+      "color": 0.8209,
+      "edge": 0.0762,
+      "empty_support": false,
+      "readable_text": true
+    }
+  ],
+  "evidence_stats": {
+    "ocr_available": true,
+    "ocr_ok_cells": 12,
+    "elapsed_ms": 604
+  },
+  "pre_fusion_observations": [
+    {
+      "row": 1,
+      "col": 1,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "清楚辨识，正面显示 SKU"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "目录外或低置信 SKU，需复核；清楚辨识，正面显示 SKU"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "正面可见区域明确为空"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "observation": "visible",
+      "observed": "SUNVA-330",
+      "score": 1.0,
+      "reason": "清楚辨识，正面显示 SKU"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "清楚辨识，正面显示 SKU"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "observation": "unknown",
+      "observed": null,
+      "score": 0.0,
+      "reason": "规格无法确认"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "目录外或低置信 SKU，需复核；清楚辨识，正面显示 SKU"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "observation": "visible",
+      "observed": "RUBI-330",
+      "score": 1.0,
+      "reason": "清楚辨识，正面显示 SKU"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "正面可见区域明确为空"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "清楚辨识，正面显示 SKU"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "正面可见区域明确为空"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "observation": "visible",
+      "observed": "LUMA-330",
+      "score": 1.0,
+      "reason": "清楚辨识，正面显示 SKU"
+    }
+  ],
+  "pre_reference_observations": [
+    {
+      "row": 1,
+      "col": 1,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.071；彩色区 0.8781；边缘 0.066",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型拒识；原始观察：目录外或低置信 SKU，需复核；清楚辨识，正面显示 SKU",
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.1667；彩色区 0.6979；边缘 0.0746",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 1.0；彩色区 0.0；边缘 0.0",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "observation": "visible",
+      "observed": "SUNVA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.17；彩色区 0.7736；边缘 0.0702",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.0543；彩色区 0.895；边缘 0.0681",
+      "gate": "pass"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "observation": "unknown",
+      "observed": null,
+      "score": null,
+      "reason": "模型拒识；原始观察：规格无法确认",
+      "ocr_text": "AURA\n\n330 ML\n\nAURA-330",
+      "brand_hint": "",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.032；彩色区 0.0；边缘 0.0606",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型拒识；原始观察：目录外或低置信 SKU，需复核；清楚辨识，正面显示 SKU",
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：model_unknown；OCR 可用；暗区 0.1357；彩色区 0.7235；边缘 0.0784",
+      "gate": "model_unknown"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "observation": "visible",
+      "observed": "RUBI-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "RUBI\n\n330 ML\n\nRUBI-330",
+      "brand_hint": "Rubi",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.0864；彩色区 0.8608；边缘 0.0715",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "observation": "unknown",
+      "observed": null,
+      "score": 1.0,
+      "reason": "空位候选缺少 OCR/外观双重独立证据；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：empty_evidence_insufficient；OCR 可用；暗区 0.1702；彩色区 0.7703；边缘 0.0805",
+      "gate": "empty_evidence_insufficient"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "observation": "visible",
+      "observed": "NOVA-ENERGY-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "NOVA\n\nENERGY\n\nyi",
+      "brand_hint": "Nova",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.0988；彩色区 0.8471；边缘 0.0715",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "observation": "empty",
+      "observed": null,
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：正面可见区域明确为空",
+      "ocr_text": "",
+      "brand_hint": "",
+      "evidence": "拒识门：pass；OCR 可用；暗区 1.0；彩色区 0.0；边缘 0.0",
+      "gate": "pass"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "observation": "visible",
+      "observed": "LUMA-330",
+      "score": 1.0,
+      "reason": "模型候选通过独立拒识校验，仍须人工复核；原始观察：清楚辨识，正面显示 SKU",
+      "ocr_text": "LUMA\n\n330 ML\n\nLUMA-330",
+      "brand_hint": "Luma",
+      "evidence": "拒识门：pass；OCR 可用；暗区 0.1066；彩色区 0.8209；边缘 0.0762",
+      "gate": "pass"
+    }
+  ]
+}

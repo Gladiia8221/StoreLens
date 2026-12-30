@@ -1,0 +1,24 @@
+PASS initial workspace markup & seed rules
+PASS offline review, idempotent finalization, task state, CSV and task markup
+PASS offline fixture, catalog/store/plan markup, manual upload state, persistence; image decoder stubbed
+PASS offline real-measurement replay and evaluation markup
+PASS actual Dify replay plus no batch approval
+PASS V1.3 gate replay, evaluation, manual confirmation guard
+PASS V1.4 reference replay, candidate-only selection, advisor and evaluation markup
+PASS confirmed-only analytics and dashboard markup
+PASS multi-view reference gallery markup and variant marker
+PASS settings markup; no actual browser pixel render or event dispatch
+PASS V1.5 actual replay, refusal and cited assistant markup
+PASS V1.5 knowledge and scenario calculation markup
+PASS SFA fixed simulated dataset, calculated KPI parity, visit evidence and recommendation markup
+PASS offline SFA complete lifecycle, evidence/role gates, review return, tasks remain open, persistence
+PASS DMS simulated dataset, metrics/ledger reconciliation parity, all four tab markup and detail evidence
+PASS offline DMS lifecycle, zero partial reservations on shortage, role/revision gate, cancellation release, no duplicate ship deduction, historical attribution, persistence
+PASS DMS channel evidence scope, no inventory mutation from photo, tamper detection and local evidence markup
+PASS TPM fixed fictional KPI parity, budget reconciliation, four page structures and detail evidence
+PASS TPM local campaign, confirmed SKU evidence, approval roles, budget rejection/release, no double occupation, historical claims, reconciliation and persistence
+PASS TPM scenario negative/zero handling, ROI is a what-if and exact monetary input
+PASS V1.9 all 25 offline question answers, exact outputs and 34 KPI fields match Python
+PASS V1.9 live offline records, focus separation, read-only isolation, unavailable scope and model gate
+PASS V1.9 dashboard, question results, clickable reference detail markup, knowledge citations
+23 offline workflow checks passed

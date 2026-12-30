@@ -1,0 +1,183 @@
+{
+  "evidence": [
+    {
+      "row": 1,
+      "col": 1,
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.071,
+      "color": 0.8781,
+      "edge": 0.066,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.1667,
+      "color": 0.6979,
+      "edge": 0.0746,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 1.0,
+      "color": 0.0,
+      "edge": 0.0,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.17,
+      "color": 0.7736,
+      "edge": 0.0702,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "ocr_text": "NOVA\n\nENERGY\n\n4",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.0543,
+      "color": 0.895,
+      "edge": 0.0681,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "ocr_text": "AURA\n\n330 ML\n\nAURA-330",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.032,
+      "color": 0.0,
+      "edge": 0.0606,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "ocr_text": "NOVA\n\nCLASSIC\n\na",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.1357,
+      "color": 0.7235,
+      "edge": 0.0784,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "ocr_text": "RUBI\n\n330 ML\n\nRUBI-330",
+      "ocr_ok": true,
+      "brands": [
+        "Rubi"
+      ],
+      "skus": [
+        "RUBI-330"
+      ],
+      "dark": 0.0864,
+      "color": 0.8608,
+      "edge": 0.0715,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 0.1702,
+      "color": 0.7703,
+      "edge": 0.0805,
+      "empty_support": false,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "ocr_text": "NOVA\n\nENERGY\n\nyi",
+      "ocr_ok": true,
+      "brands": [
+        "Nova"
+      ],
+      "skus": [],
+      "dark": 0.0988,
+      "color": 0.8471,
+      "edge": 0.0715,
+      "empty_support": false,
+      "readable_text": true
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "ocr_text": "",
+      "ocr_ok": true,
+      "brands": [],
+      "skus": [],
+      "dark": 1.0,
+      "color": 0.0,
+      "edge": 0.0,
+      "empty_support": true,
+      "readable_text": false
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "ocr_text": "LUMA\n\n330 ML\n\nLUMA-330",
+      "ocr_ok": true,
+      "brands": [
+        "Luma"
+      ],
+      "skus": [
+        "LUMA-330"
+      ],
+      "dark": 0.1066,
+      "color": 0.8209,
+      "edge": 0.0762,
+      "empty_support": false,
+      "readable_text": true
+    }
+  ],
+  "meta": {
+    "ocr_available": true,
+    "ocr_ok_cells": 12,
+    "elapsed_ms": 604
+  }
+}

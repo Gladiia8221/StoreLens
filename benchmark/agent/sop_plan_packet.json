@@ -1,0 +1,13 @@
+{
+  "phase": "plan",
+  "question": "疑似空位能直接认定为库存缺货吗？按巡店规范如何处理？",
+  "as_of": "2026-12-30",
+  "scope": "demo",
+  "tools": [
+    "store_ranking",
+    "task_summary",
+    "audit_detail",
+    "catalog_lookup",
+    "knowledge_search"
+  ]
+}
