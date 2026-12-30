@@ -1,5 +1,9 @@
 # StoreLens · AI 零售经营工作台 V3.0
 
+**[在线作品集与产品演示](https://storelens-retail-ai-v20.biyyl108.chatgpt.site)** · **[直接进入交互工作台](https://storelens-retail-ai-v20.biyyl108.chatgpt.site/demo.html)** · **[GitHub Actions 云端验收](https://github.com/Gladiia8221/StoreLens/actions/runs/52708831577)**
+
+公开演示无需登录或 API Key，使用原创模拟数据；所有业务计算在浏览器内执行，不连接 Dify 或后端。2026-12-30 云端验证任务 `verify` 与 `docker-smoke` 均已成功：199 项 Python 回归、24 组离线逻辑、11 项企业 HTTP 检查，以及 Docker 构建和容器健康检查。
+
 **面向快消品（CPG）品牌的 AI Product Builder 作品集原型**  
 终端陈列 → SFA 销售拜访 → DMS 经销渠道 → TPM 贸易促销 → 统一只读经营 Agent
 
@@ -20,7 +24,7 @@ python run.py
 
 打开 http://127.0.0.1:8788 ，Swagger 接口位于 http://127.0.0.1:8788/docs 。支持 OCR 相关回归时需另装 Tesseract 英文识别组件。浏览器、数据库均为单用户本地演示环境；不要上传真实客户数据，也不要将服务直接暴露公网。
 
-Docker 方案（未实际构建容器）：安装 Docker Compose v2 后执行 `docker compose up --build`，端口仅绑定 127.0.0.1，具名卷持久化 data/。复制 .env.example 到 .env 后配置可选 API，严禁将密钥提交仓库。
+Docker 方案（GitHub Actions 已实际构建镜像并通过容器健康检查）：安装 Docker Compose v2 后执行 `docker compose up --build`，端口仅绑定 127.0.0.1，具名卷持久化 data/。复制 .env.example 到 .env 后配置可选 API，严禁将密钥提交仓库。
 
 ## 2. 产品演示主线
 
@@ -85,7 +89,7 @@ flowchart TD
 - [版本历史](docs/版本历史_V1.x.md)
 - [发布操作说明](docs/发布操作指南_V2.0.md)
 
-**不应声称：** 这些开发集通过率是模型泛化准确率、真实门店运营成果、真实销售/利润、客户验证或商业收入。本版已用真实 Dify Service API 联通视觉与两阶段 Agent，视觉指标未达上线门槛，不能自动替代人工；Docker、GitHub CI 及 Pages 工作流尚需在目标环境实际运行。可选本地认证与租户隔离已通过专项检查；生产安全评审、跨设备测试及客户试点仍待完成。
+**不应声称：** 这些开发集通过率是模型泛化准确率、真实门店运营成果、真实销售/利润、客户验证或商业收入。本版已用真实 Dify Service API 联通视觉与两阶段 Agent，视觉指标未达上线门槛，不能自动替代人工；GitHub Actions CI 和 Docker 构建/容器健康检查已经通过；GitHub Pages 工作流尚未启用。公开静态演示已独立部署。可选本地认证与租户隔离已通过专项检查；生产安全评审、跨设备测试及客户试点仍待完成。
 
 ### V3.0 新增验收
 - [视觉独立种子留出](benchmark/eval_v24/report.json)：144 格，门控精确率 87.84%、召回 60.19%、目录外误接受 16.67%；未达上线要求。仅原创合成，同渲染域。
@@ -107,7 +111,7 @@ node tests/offline_logic.mjs release-output/demo.html
 python scripts/release_check.py --demo release-output/demo.html --output release-output/preflight.json
 ```
 
-.github/workflows/verify.yml 提供 Python 3.12、Node 22、OCR 依赖安装、回归、离线构建与发布预检。portfolio-pages.yml 为人工触发静态演示部署；不部署可写 Python API。两份工作流尚未在 GitHub Actions 实际运行过，首次运行可能需调整依赖兼容性或托管配置。
+.github/workflows/verify.yml 提供 Python 3.12、Node 22、OCR 依赖安装、回归、离线构建与发布预检。portfolio-pages.yml 为人工触发静态演示部署；不部署可写 Python API。verify.yml 已在 GitHub Actions 实际执行成功（[运行记录](https://github.com/Gladiia8221/StoreLens/actions/runs/52708831577)），包括 Docker 镜像构建与容器健康检查。portfolio-pages.yml 尚未启用；公开演示使用独立静态站点。
 
 ## 6. Dify 可选接入
 
